@@ -42,6 +42,8 @@ export default function UpdatedHeader() {
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
+    { href: "/contact", label: "Contact" },
+
   ];
 
   const servicesDropdown = [
@@ -51,7 +53,7 @@ export default function UpdatedHeader() {
     { href: "/services/mobile-patrols", label: "Mobile Patrols" },
     { href: "/services/construction-security", label: "Construction Security" },
     { href: "/services/event-security", label: "Event Security" },
-    {href: "/services/temporary-staff", label: "Temporary staff support services",},
+    {href: "/services/temporary-staff", label: "Temporary Staff Support",},
   ];
 
   const moreDropdown = [
