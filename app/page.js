@@ -8,7 +8,7 @@ import PremiumCities from "../components/home-components/PremiumCities";
 import PremiumClientSuccess from "../components/home-components/PremiumClientSuccess";
 import PremiumBlogSection from "../components/home-components/PremiumBlogSection";
 import PremiumHero from "../components/home-components/PremiumHero";
-import PremiumAboutCTALight from "../components/common-components/PremiumAboutCTALight";
+import PremiumAboutCTALight from "../components/common-components/AboutCTALight";
 
 export default function Home() {
   return (

@@ -4,7 +4,7 @@ import CleaningStaffingHero from "../../../components/services-components/Cleani
 import CleaningStaffingDetailSection from "../../../components/services-components/CleaningStaffingDetailSection";
 import CleaningStaffingBenefits from "../../../components/services-components/CleaningStaffingBenefits";
 import CleaningStaffingFAQ from "../../../components/services-components/CleaningStaffingFAQ";
-import PremiumAboutCTALight from "../../../components/common-components/PremiumAboutCTALight";
+import PremiumAboutCTALight from "../../../components/common-components/AboutCTALight";
 import Testimonials from "../../../components/common-components/Testimonials";
 
 export default function CleaningStaffingPage() {

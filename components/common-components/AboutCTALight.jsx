@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { FaShieldAlt, FaPhone, FaCommentDots } from 'react-icons/fa';
 
-export default function PremiumAboutCTALight() {
+export default function AboutCTALight() {
   const container = {
     hidden: { opacity: 0 },
     show: {

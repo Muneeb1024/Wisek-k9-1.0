@@ -1,5 +1,5 @@
 import "./globals.css";
-import Header from "../components/common-components/Header";
+import UpdatedHeader from "../components/common-components/UpdatedHeader";
 import Footer from "../components/common-components/Footer";
 
 export const metadata = {
@@ -12,11 +12,19 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+      <link rel="icon" type="image/png" href="/favicon1/favicon-96x96.png" sizes="96x96" />
+      <link rel="icon" type="image/svg+xml" href="/favicon1/favicon.svg" />
+      <link rel="shortcut icon" href="/favicon1/favicon.ico" />
+      <link rel="apple-touch-icon" sizes="180x180" href="/favicon1/apple-touch-icon.png" />
+      <meta name="apple-mobile-web-app-title" content="Wise-k9" />
+      <link rel="manifest" href="/favicon1/site.webmanifest" />
+{/* 
       <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
       <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
       <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
       <link rel="shortcut icon" href="/favicon.ico" />
-      <link rel="manifest" href="/site.webmanifest" />
+      <link rel="manifest" href="/site.webmanifest" /> */}
+
 
         {/* Google Fonts */}
         <link
@@ -41,7 +49,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <Header />
+        <UpdatedHeader />
         {children}
         <Footer />
       </body>

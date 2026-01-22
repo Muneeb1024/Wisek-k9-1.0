@@ -4,7 +4,7 @@ import ConstructionSecurityHero from "../../../components/services-components/Co
 import ConstructionSecurityDetailSection from "../../../components/services-components/ConstructionSecurityDetailSection";
 import ConstructionSecurityBenefits from "../../../components/services-components/ConstructionSecurityBenefits";
 import ConstructionSecurityFAQ from "../../../components/services-components/ConstructionSecurityFAQ";
-import PremiumAboutCTALight from "../../../components/common-components/PremiumAboutCTALight";
+import PremiumAboutCTALight from "../../../components/common-components/AboutCTALight";
 import Testimonials from "../../../components/common-components/Testimonials";
 
 export default function ConstructionSecurityPage() {
