@@ -9,6 +9,7 @@ import PremiumClientSuccess from "../components/home-components/PremiumClientSuc
 import PremiumBlogSection from "../components/home-components/PremiumBlogSection";
 import PremiumHero from "../components/home-components/PremiumHero";
 import PremiumAboutCTALight from "../components/common-components/AboutCTALight";
+import AccreditationsSlider from "../components/common-components/AccreditationsSlider";
 
 export default function Home() {
   return (
@@ -19,7 +20,8 @@ export default function Home() {
       <PremiumServicesSection />
       <PremiumExcellence />
       <PremiumWhyChooseUsLight />
-      <PremiumAccreditationSlider />
+      {/* <PremiumAccreditationSlider /> */}
+      <AccreditationsSlider/>
       <PremiumCities />
       <PremiumClientSuccess />
       <PremiumBlogSection />

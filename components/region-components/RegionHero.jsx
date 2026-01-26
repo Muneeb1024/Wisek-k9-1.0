@@ -8,7 +8,7 @@ export default function RegionHero() {
     <div className="relative py-20 md:py-32 overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-90"
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-70"
           style={{ backgroundImage: 'url(/regions/regions.jpg)' }}
         ></div>
       </div>
