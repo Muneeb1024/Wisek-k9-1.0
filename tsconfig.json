@@ -29,7 +29,7 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/dev/types/**/*.ts"
-  ],
+, "components/home-components/FeauturedBlogs.jsx"  ],
   "exclude": [
     "node_modules"
   ]

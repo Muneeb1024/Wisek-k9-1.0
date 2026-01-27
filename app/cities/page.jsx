@@ -41,7 +41,7 @@ export default function CitiesPage() {
           "Event Security",
           "Residential Security",
         ],
-        image: "/assets2/Location-01.jpg",
+        image: "/cities/city1.jpg",
         icon: <FaCity className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 350, officers: 120, coverage: "24/7" },
         specialties: [
@@ -64,7 +64,7 @@ export default function CitiesPage() {
           "Transport Hubs",
           "Shopping Centers",
         ],
-        image: "/assets2/Location-09.jpg",
+        image: "/cities/city2.jpg",
         icon: <FaBuilding className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 420, officers: 150, coverage: "24/7" },
         specialties: [
@@ -87,7 +87,7 @@ export default function CitiesPage() {
           "Event Security",
           "Tourism Protection",
         ],
-        image: "/assets2/Location-07.jpg",
+        image: "/cities/city3.jpg",
         icon: <FaCity className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 280, officers: 95, coverage: "24/7" },
         specialties: [
@@ -110,7 +110,7 @@ export default function CitiesPage() {
           "Retail Protection",
           "Event Security",
         ],
-        image: "/assets2/Location-08.jpg",
+        image: "/cities/city4.jpg",
         icon: <FaLandmark className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 220, officers: 80, coverage: "24/7" },
         specialties: [
@@ -133,7 +133,7 @@ export default function CitiesPage() {
           "Government Buildings",
           "Tourism Protection",
         ],
-        image: "/assets2/Location-05.jpg",
+        image: "/cities/city5.jpg",
         icon: <FaLandmark className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 260, officers: 90, coverage: "24/7" },
         specialties: [
@@ -156,7 +156,7 @@ export default function CitiesPage() {
           "Corporate Security",
           "Transport Hubs",
         ],
-        image: "/assets2/Location-04.jpg",
+        image: "/cities/city6.jpg",
         icon: <FaBuilding className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 320, officers: 110, coverage: "24/7" },
         specialties: [
@@ -179,7 +179,7 @@ export default function CitiesPage() {
           "Corporate Security",
           "Tourism Protection",
         ],
-        image: "/assets2/Location-06.jpg",
+        image: "/cities/city7.jpg",
         icon: <FaCity className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 290, officers: 100, coverage: "24/7" },
         specialties: [
@@ -202,7 +202,7 @@ export default function CitiesPage() {
           "Event Security",
           "VIP Protection",
         ],
-        image: "/assets2/Location-07.jpg",
+        image: "/cities/city8.jpg",
         icon: <FaCity className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 1200, officers: 350, coverage: "24/7" },
         specialties: [
@@ -225,7 +225,7 @@ export default function CitiesPage() {
           "Corporate Security",
           "Transport Hubs",
         ],
-        image: "/assets2/Location-09.jpg",
+        image: "/cities/city10.jpg",
         icon: <FaBuilding className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 380, officers: 130, coverage: "24/7" },
         specialties: [
@@ -248,7 +248,7 @@ export default function CitiesPage() {
           "Corporate Security",
           "Nightlife Security",
         ],
-        image: "/assets2/Location-04.jpg",
+        image: "/cities/city3.jpg",
         icon: <FaCity className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 240, officers: 85, coverage: "24/7" },
         specialties: [
@@ -271,7 +271,7 @@ export default function CitiesPage() {
           "Corporate Security",
           "Event Security",
         ],
-        image: "/assets2/Location-06.jpg",
+        image: "/cities/city6.jpg",
         icon: <FaBuilding className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 270, officers: 95, coverage: "24/7" },
         specialties: [
@@ -294,7 +294,7 @@ export default function CitiesPage() {
           "Retail Security",
           "Event Security",
         ],
-        image: "/assets2/Location-09.jpg",
+        image: "/cities/city1.jpg",
         icon: <FaLandmark className="text-4xl text-[#ED1C2A]" />,
         stats: { sites: 180, officers: 65, coverage: "24/7" },
         specialties: [

@@ -83,12 +83,12 @@ export default function CareerHero() {
       </div>
 
       {/* Static Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center">
+      {/* <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center">
         <span className="text-white/70 text-xs mb-2">Explore More</span>
         <div className="w-6 h-10 rounded-full border-2 border-white/50 flex justify-center p-1">
           <div className="w-1 h-1 bg-white rounded-full"></div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

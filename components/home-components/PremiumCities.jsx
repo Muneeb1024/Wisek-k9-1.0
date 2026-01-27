@@ -1,22 +1,81 @@
 "use client";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { FaMapMarkerAlt } from "react-icons/fa";
 
 export default function PremiumCities() {
   const cities = [
-    { name: "Surrey", description: "Premium security services" },
-    { name: "Birmingham", description: "UK's second city" },
-    { name: "Bristol", description: "South West hub" },
-    { name: "Cardiff", description: "Wales' capital" },
-    { name: "Edinburgh", description: "Scotland's capital" },
-    { name: "Glasgow", description: "Scotland's largest" },
-    { name: "Liverpool", description: "Maritime city" },
-    { name: "London", description: "Capital city" },
-    { name: "Manchester", description: "Industrial heritage" },
-    { name: "Newcastle", description: "North East" },
-    { name: "Sheffield", description: "Steel city" },
-    { name: "York", description: "Historic city" },
+    { 
+      name: "Surrey", 
+      description: "Premium security services",
+      image: "/cities/city1.jpg",
+      route: "/cities/surrey"
+    },
+    { 
+      name: "Birmingham", 
+      description: "UK's second city",
+      image: "/cities/city2.jpg",
+      route: "/cities/birmingham"
+    },
+    { 
+      name: "Bristol", 
+      description: "South West hub",
+      image: "/cities/city3.jpg",
+      route: "/cities/bristol"
+    },
+    { 
+      name: "Cardiff", 
+      description: "Wales' capital",
+      image: "/cities/city4.jpg",
+      route: "/cities/cardiff"
+    },
+    { 
+      name: "Edinburgh", 
+      description: "Scotland's capital",
+      image: "/cities/city5.jpg",
+      route: "/cities/edinburgh"
+    },
+    { 
+      name: "Glasgow", 
+      description: "Scotland's largest",
+      image: "/cities/city6.jpg",
+      route: "/cities/glasgow"
+    },
+    { 
+      name: "Liverpool", 
+      description: "Maritime city",
+      image: "/cities/city7.jpg",
+      route: "/cities/liverpool"
+    },
+    { 
+      name: "London", 
+      description: "Capital city",
+      image: "/cities/city8.jpg",
+      route: "/cities/london"
+    },
+    { 
+      name: "Manchester", 
+      description: "Industrial heritage",
+      image: "/cities/city9.jpg",
+      route: "/cities/manchester"
+    },
+    { 
+      name: "Newcastle", 
+      description: "North East",
+      image: "/cities/city10.jpg",
+      route: "/cities/newcastle"
+    },
+    { 
+      name: "Sheffield", 
+      description: "Steel city",
+      image: "/cities/city2.jpg",
+      route: "/cities/sheffield"
+    },
+    { 
+      name: "York", 
+      description: "Historic city",
+      image: "/cities/city6.jpg",
+      route: "/cities/york"
+    },
   ];
 
   const container = {
@@ -46,7 +105,6 @@ export default function PremiumCities() {
     <section className="relative py-20 lg:py-28 bg-gradient-to-b from-gray-50 to-white overflow-hidden">
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
-      {/* <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-white to-[#ED1D2B] opacity-20"></div> */}
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -64,14 +122,12 @@ export default function PremiumCities() {
             </span>
             <div className="w-16 h-0.5 bg-[#ED1D2B]"></div>
           </div>
-
           <motion.h2
             variants={item}
             className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6"
           >
             UK Cities We <span className="text-[#ED1D2B]">Serve</span>
           </motion.h2>
-
           <motion.p
             variants={item}
             className="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed"
@@ -94,20 +150,29 @@ export default function PremiumCities() {
               key={index}
               variants={item}
               whileHover={{ y: -10, scale: 1.03 }}
-              className="group relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100"
+              className="group"
             >
-              {/* Gradient border effect */}
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-[#ED1D2B] to-[#c01522] opacity-0 group-hover:opacity-10 transition-opacity duration-500 -z-10 blur-sm"></div>
-
-              <div className="p-6 text-center">
-                <div className="w-14 h-14 mx-auto mb-4 rounded-full bg-gradient-to-r from-[#ED1D2B] to-[#c01522] flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300">
-                  <FaMapMarkerAlt className="text-white text-lg" />
+              <Link
+                href={city.route}
+                className="block relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100"
+              >
+                {/* Gradient border effect */}
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-[#ED1D2B] to-[#c01522] opacity-0 group-hover:opacity-10 transition-opacity duration-500 -z-10 blur-sm"></div>
+                
+                <div className="p-6 text-center">
+                  <div className="w-14 h-14 mx-auto mb-4 rounded-full overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                    <img
+                      src={city.image}
+                      alt={`${city.name} security services`}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-[#ED1D2B] transition-colors duration-300">
+                    {city.name}
+                  </h3>
+                  <p className="text-sm text-gray-600">{city.description}</p>
                 </div>
-                <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-[#ED1D2B] transition-colors duration-300">
-                  {city.name}
-                </h3>
-                <p className="text-sm text-gray-600">{city.description}</p>
-              </div>
+              </Link>
             </motion.div>
           ))}
         </motion.div>
@@ -117,7 +182,6 @@ export default function PremiumCities() {
           <div className="bg-gradient-to-r from-[#ED1D2B] to-[#c01522] rounded-3xl p-10 text-white shadow-xl hover:shadow-2xl transition-all duration-500 relative overflow-hidden">
             {/* Inner glow effect */}
             <div className="absolute inset-0 rounded-3xl bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-
             <div className="relative z-10">
               <h3 className="text-3xl font-bold mb-4">Don't See Your City?</h3>
               <p className="text-xl mb-6 text-white/90">

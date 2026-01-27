@@ -9,7 +9,7 @@ export default function CityHero() {
       <div className="absolute inset-0 z-0">
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url(/cities/city.jpg)" }}
+          style={{ backgroundImage: "url(/cities/city10.jpg)" }}
         ></div>
         {/* Dark overlay for better text contrast */}
         <div className="absolute inset-0 bg-black/50"></div>
