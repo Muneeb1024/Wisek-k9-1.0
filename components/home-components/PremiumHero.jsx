@@ -43,7 +43,7 @@ export default function PremiumHero() {
           className="w-full h-full object-cover"
           poster="/assets2/hero-fallback.jpg"
         >
-          <source src="/assets2/homebannervideo.mp4" type="video/mp4" />
+          <source src="/common/homebannervideo.mp4" type="video/mp4" />
         </video>
 
         {/* Premium gradient overlays */}

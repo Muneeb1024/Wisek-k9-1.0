@@ -11,7 +11,7 @@ export default function ContactHero() {
       <div className="absolute inset-0 z-0">
         <div
           className="w-full h-full bg-cover bg-center"
-          style={{ backgroundImage: "url('/assets2/coverage.jpg')" }}
+          style={{ backgroundImage: "url('/common/coverage.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-br from-[#ED1D2B]/80 via-black/70 to-[#ED1D2B]/80"></div>
       </div>

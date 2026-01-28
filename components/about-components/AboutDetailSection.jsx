@@ -36,7 +36,7 @@ export default function AboutDetailSection() {
           </div>
           <div className="rounded-xl overflow-hidden shadow-lg">
             <Image
-              src="/assets2/coverage.jpg"
+              src="/common/coverage.jpg"
               alt="Wise-K9 Security Team"
               width={600}
               height={400}

@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { FaPlay, FaShieldAlt, FaClock, FaMapMarkedAlt, FaStar } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 
-export default function PremiumAgencyBenefits() {
+export default function Excellence() {
   const container = {
     hidden: { opacity: 0 },
     show: {
@@ -116,7 +116,7 @@ export default function PremiumAgencyBenefits() {
               {/* Premium Image Container */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl group">
                 <Image
-                  src="/assets2/customSecurity.jpg"
+                  src="/common/customSecurity.jpg"
                   alt="Wise-K9 Professional Security Team in Action"
                   width={600}
                   height={400}

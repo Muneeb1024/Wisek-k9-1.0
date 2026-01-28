@@ -1,5 +1,5 @@
 import "./globals.css";
-import UpdatedHeader from "../components/common-components/UpdatedHeader";
+import UpdatedHeader from "../components/common-components/Header";
 import Footer from "../components/common-components/Footer";
 
 export const metadata = {

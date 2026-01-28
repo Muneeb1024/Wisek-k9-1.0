@@ -4,19 +4,19 @@ const testimonials = [
   {
     name: "John Smith",
     role: "CEO, SecureTech Ltd",
-    avatar: "/assets2/02.png",
+    avatar: "/testimonials/client2.png",
     content: "Professional and reliable security services. Their team has been instrumental in keeping our premises safe."
   },
   {
     name: "Sarah Williams",
     role: "Manager, Retail Solutions",
-    avatar: "/assets2/01.png",
+    avatar: "/testimonials/client1.png",
     content: "Excellent response time and highly trained staff. We've seen a significant improvement in our security."
   },
   {
     name: "Michael Brown",
     role: "Director, Corporate Services",
-    avatar: "/assets2/02.png",
+    avatar: "/testimonials/client2.png",
     content: "Outstanding service quality. Their attention to detail and professionalism sets them apart from competitors."
   }
 ];

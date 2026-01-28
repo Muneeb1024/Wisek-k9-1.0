@@ -18,7 +18,7 @@ export default function MobilePatrolsHero() {
           style={{ filter: "brightness(0.5) contrast(1.1)" }}
           aria-hidden="true"
         >
-          <source src="/assets2/homebannervideo.mp4" type="video/mp4" />
+          <source src="/common/homebannervideo.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         <div className="absolute inset-0 bg-gradient-to-br from-[#ED1D2B]/60 via-black/60 to-[#ED1D2B]/60"></div>

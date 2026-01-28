@@ -156,7 +156,7 @@ export default function NewHeader() {
             <div className="flex md:hidden justify-center">
               <div className="w-32 h-14 relative flex items-center">
                 <Image
-                  src="/assets2/logowhite.png"
+                  src="/common/logowhite.png"
                   width={160}
                   height={50}
                   alt="Wise-K9 Logo"
@@ -170,7 +170,7 @@ export default function NewHeader() {
             <div className="hidden md:block">
               <div className="w-32 h-14 relative flex items-center">
                 <Image
-                  src="/assets2/logowhite.png"
+                  src="/common/logowhite.png"
                   width={160}
                   height={50}
                   alt="Wise-K9 Logo"
@@ -403,7 +403,7 @@ export default function NewHeader() {
           <div className="flex items-center justify-between p-6 border-b border-white/10">
             <div className="w-36 h-20 relative">
               <Image
-                src="/assets2/logowhite.png"
+                src="/common/logowhite.png"
                 width={120}
                 height={60}
                 alt="Logo"

@@ -20,7 +20,7 @@ export default function CareerHero() {
           style={{ filter: "brightness(0.5) contrast(1.1)" }}
           aria-hidden="true"
         >
-          <source src="/assets2/homebannervideo.mp4" type="video/mp4" />
+          <source src="/common/homebannervideo.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         <div className="absolute inset-0 bg-gradient-to-br from-[#ED1D2B]/60 via-black/60 to-[#ED1D2B]/60"></div>
@@ -48,7 +48,8 @@ export default function CareerHero() {
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            Build Your <span className="text-[#ED1D2B]">Career</span> with Wise-K9
+            Build Your <span className="text-[#ED1D2B]">Career</span> with
+            Wise-K9
           </h1>
 
           {/* Subheading */}
@@ -59,8 +60,9 @@ export default function CareerHero() {
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              We're committed to developing careers, fostering an inclusive culture, and creating collaborative work environments.
-              Join our team and shape your future with Wise-K9.
+              We're committed to developing careers, fostering an inclusive
+              culture, and creating collaborative work environments. Join our
+              team and shape your future with Wise-K9.
             </p>
           </div>
 

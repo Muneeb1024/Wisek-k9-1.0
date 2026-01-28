@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { motion } from 'framer-motion'
 import Image from 'next/image'
 
-export default function PremiumServicesSection() {
+export default function PremiumServicesSolution() {
   const services = [
     {
       id: 1,
