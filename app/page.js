@@ -6,24 +6,31 @@ import PremiumWhyChooseUsLight from "../components/common-components/PremiumWhyC
 import PremiumCities from "../components/home-components/PremiumCities";
 import PremiumHero from "../components/home-components/PremiumHero";
 import PremiumAboutCTALight from "../components/common-components/AboutCTALight";
-import AccreditationSlider from "../components/home-components/AccreditationSlider";
+import AccreditationSlider from "../components/home-components/Accreditation";
 import Testimonials from "../components/common-components/Testimonials";
 import FeaturedBlogs from "../components/home-components/FeauturedBlogs";
-
+import SectorsWeCover from "../components/home-components/SectorsWeCover";
+import GlimpseOfInstagram from "../components/home-components/GlimpseOfInstagram";
+import FaqSection from "../components/home-components/FAQSECTION";
+import Map from "../components/common-components/MapAndContact";
 export default function Home() {
   return (
     <>
       <PremiumHero />
-      <MainServicesNew />
+      <AccreditationSlider />
       <PremiumAgencyBenefits />
+      <MainServicesNew />
       <PremiumServicesSection />
       <PremiumExcellence />
-      <PremiumWhyChooseUsLight />
-      <AccreditationSlider/>
+      <SectorsWeCover />
+      {/* <PremiumWhyChooseUsLight /> */}
       <PremiumCities />
-      <FeaturedBlogs/>
-      <Testimonials/>
-      <PremiumAboutCTALight />
+      <FeaturedBlogs />
+      {/* <GlimpseOfInstagram/> */}
+      <Testimonials />
+      <FaqSection />
+      {/* <PremiumAboutCTALight /> */}
+      <Map />
     </>
   );
 }

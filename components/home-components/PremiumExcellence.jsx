@@ -1,35 +1,40 @@
-'use client';
-import { motion } from 'framer-motion';
-import { FaShieldAlt, FaCertificate, FaMapMarkerAlt, FaClock } from 'react-icons/fa';
+"use client";
+import { motion } from "framer-motion";
+import {
+  FaShieldAlt,
+  FaCertificate,
+  FaMapMarkerAlt,
+  FaClock,
+} from "react-icons/fa";
 
 const achievements = [
   {
-    title: 'SIA Approved Contractor',
+    title: "SIA-Licensed Personnel",
     description:
-      'Officially recognized by the Security Industry Authority for maintaining the highest professional standards in security services.',
+      "Security officers and handlers meeting UK licensing requirements.",
     icon: <FaShieldAlt className="w-8 h-8" />,
-    color: 'from-[#ED1D2B] to-[#c01522]'
+    color: "from-[#ED1D2B] to-[#c01522]",
   },
   {
-    title: 'COP 119:2024 Certified',
+    title: "Operational Compliance",
     description:
-      'Accredited under the latest Code of Practice for security guarding, ensuring compliance with current industry regulations.',
+      "Services delivered in accordance with recognised UK security standards and procedures.",
     icon: <FaCertificate className="w-8 h-8" />,
-    color: 'from-[#ED1D2B] to-[#c01522]'
+    color: "from-[#ED1D2B] to-[#c01522]",
   },
   {
-    title: '87% UK Coverage',
+    title: "Nationwide Coverage",
     description:
-      'Extensive nationwide presence covering 87% of the UK, providing reliable security solutions across England, Scotland, and Wales.',
+      "Services delivered across multiple UK locations with coordinated deployment.",
     icon: <FaMapMarkerAlt className="w-8 h-8" />,
-    color: 'from-[#ED1D2B] to-[#c01522]'
+    color: "from-[#ED1D2B] to-[#c01522]",
   },
   {
-    title: '24/7 Operations',
+    title: "24/7 Operations",
     description:
-      'Round-the-clock security services with continuous monitoring and rapid response capabilities for complete peace of mind.',
+      "Round-the-clock security coverage and control room monitoring.",
     icon: <FaClock className="w-8 h-8" />,
-    color: 'from-[#ED1D2B] to-[#c01522]'
+    color: "from-[#ED1D2B] to-[#c01522]",
   },
 ];
 
@@ -39,30 +44,33 @@ export default function PremiumExcellence() {
     show: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1
-      }
-    }
-  }
+        staggerChildren: 0.1,
+      },
+    },
+  };
 
   const item = {
     hidden: { y: 50, opacity: 0 },
-    show: { 
-      y: 0, 
+    show: {
+      y: 0,
       opacity: 1,
       transition: {
         type: "spring",
         stiffness: 100,
-        damping: 15
-      }
-    }
-  }
+        damping: 15,
+      },
+    },
+  };
 
   return (
-    <section id="excellence" className="relative overflow-hidden bg-gradient-to-b from-white to-gray-50 py-20 lg:py-28">
+    <section
+      id="excellence"
+      className="relative overflow-hidden bg-gradient-to-b from-white to-gray-50 py-20 lg:py-28"
+    >
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
       {/* <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-white to-[#ED1D2B] opacity-20"></div> */}
-      
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         {/* Premium Heading */}
         <motion.div
@@ -74,21 +82,23 @@ export default function PremiumExcellence() {
         >
           <div className="inline-flex items-center justify-center mb-6">
             <div className="w-16 h-1 bg-[#ED1D2B] rounded-full"></div>
-            <span className="mx-4 text-[#ED1D2B] text-sm font-semibold tracking-widest uppercase">Our Credentials</span>
+            <span className="mx-4 text-[#ED1D2B] text-sm font-semibold tracking-widest uppercase">
+              Our commitment
+            </span>
             <div className="w-16 h-1 bg-[#ED1D2B] rounded-full"></div>
           </div>
-          
+
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Professional <span className="text-[#ED1D2B]">Excellence</span>
+            Why Choose <span className="text-[#ED1D2B]">Wise-K9</span>
           </h2>
-          
+
           <p className="text-md text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Our commitment to excellence is demonstrated through industry-leading certifications, nationwide coverage, and unwavering dedication to security standards.
+           Several years of industry experience and certified professional team, Wise-K9 delivers security solutions that go beyond basic guarding. We protect people, property, and assets with professionalism and precision.
           </p>
         </motion.div>
 
         {/* Achievements Grid with Premium Design */}
-        <motion.div 
+        <motion.div
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -103,14 +113,14 @@ export default function PremiumExcellence() {
             >
               {/* Gradient border effect */}
               <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-[#ED1D2B] to-[#c01522] opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10 blur-sm"></div>
-              
+
               <div className="h-full p-8 text-center">
                 {/* Icon Circle with Premium Gradient */}
-                <div className={`w-20 h-20 bg-gradient-to-r ${achievement.color} rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg transition-all duration-500 group-hover:scale-110 group-hover:shadow-xl`}>
+                <div
+                  className={`w-20 h-20 bg-gradient-to-r ${achievement.color} rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg transition-all duration-500 group-hover:scale-110 group-hover:shadow-xl`}
+                >
                   <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
-                    <div className="text-white">
-                      {achievement.icon}
-                    </div>
+                    <div className="text-white">{achievement.icon}</div>
                   </div>
                 </div>
 
@@ -120,7 +130,7 @@ export default function PremiumExcellence() {
                 <p className="text-gray-600 text-sm leading-relaxed">
                   {achievement.description}
                 </p>
-                
+
                 {/* Hover effect line */}
                 <div className="mt-6 h-0.5 bg-gradient-to-r from-transparent via-[#ED1D2B] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>

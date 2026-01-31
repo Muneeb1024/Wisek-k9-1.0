@@ -1,229 +1,289 @@
-'use client';
-import { useEffect } from 'react';
-import Link from 'next/link';
+"use client";
+import { useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
 import {
   FaFacebookF,
   FaInstagram,
   FaLinkedinIn,
-  FaTwitter,
   FaPhone,
+  FaWhatsapp,
   FaEnvelope,
   FaMapMarkerAlt,
-} from 'react-icons/fa';
+  FaArrowRight,
+  FaArrowUp,
+} from "react-icons/fa";
 
 export default function Footer() {
-  useEffect(() => {
-    // Enhanced scroll effect for header (if exists)
-    const handleScroll = () => {
-      const header = document.getElementById('header');
-      if (header) {
-        if (window.scrollY > 100) {
-          header.style.background = 'rgba(0, 0, 0, 0.95)';
-          header.style.backdropFilter = 'blur(10px)';
-        } else {
-          header.style.background = 'transparent';
-          header.style.backdropFilter = 'none';
-        }
-      }
-    };
+  const [showScrollTop, setShowScrollTop] = useState(false);
 
-    window.addEventListener('scroll', handleScroll);
+  // Handle scroll to top button visibility
+  if (typeof window !== "undefined") {
+    window.addEventListener("scroll", () => {
+      setShowScrollTop(window.scrollY > 300);
+    });
+  }
 
-    // Animated counters
-    const counters = document.querySelectorAll('[data-count]');
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const target = parseInt(entry.target.getAttribute('data-count') || '0');
-            const element = entry.target;
-            let count = 0;
-            const increment = target > 100 ? target / 80 : target / 50;
-            const timer = setInterval(() => {
-              count += increment;
-              if (count >= target) {
-                element.textContent = target + (target === 87 ? '%' : target === 1000 ? '+' : '');
-                clearInterval(timer);
-              } else {
-                element.textContent = Math.ceil(count) + (target === 87 ? '%' : target === 1000 ? '+' : '');
-              }
-            }, 30);
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.5 }
-    );
-
-    counters.forEach((counter) => observer.observe(counter));
-
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
 
   return (
-    <footer className="bg-gradient-to-b from-black to-gray-950 text-white py-16 border-t border-gray-500">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Stats Section */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 mb-16 text-center">
-          <div className="group">
-            <div
-              className="text-5xl md:text-6xl font-extrabold text-red-600 mb-3 group-hover:scale-110 transition-transform duration-500"
-              data-count="87"
-            >
-              0%
-            </div>
-            <p className="text-gray-300 font-medium">UK Coverage</p>
-          </div>
-          <div className="group">
-            <div
-              className="text-5xl md:text-6xl font-extrabold text-red-600 mb-3 group-hover:scale-110 transition-transform duration-500"
-              data-count="24"
-            >
-              0
-            </div>
-            <p className="text-gray-300 font-medium">Hours Service</p>
-          </div>
-          <div className="group">
-            <div
-              className="text-5xl md:text-6xl font-extrabold text-red-600 mb-3 group-hover:scale-110 transition-transform duration-500"
-              data-count="1000"
-            >
-              0+
-            </div>
-            <p className="text-gray-300 font-medium">Clients Protected</p>
-          </div>
-          <div className="group">
-            <div
-              className="text-5xl md:text-6xl font-extrabold text-red-600 mb-3 group-hover:scale-110 transition-transform duration-500"
-              data-count="15"
-            >
-              0
-            </div>
-            <p className="text-gray-300 font-medium">Years Experience</p>
-          </div>
+    <>
+      <footer className="relative bg-black text-white overflow-hidden">
+        {/* Subtle background pattern */}
+        <div className="absolute inset-0 opacity-5">
+          <div
+            className="absolute inset-0"
+            style={{
+              backgroundImage: `radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1px, transparent 0)`,
+              backgroundSize: "40px 40px",
+            }}
+          />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
-          {/* Company Info - Left Column */}
-          <div className="md:col-span-5">
-            <h2 className="text-4xl font-bold text-red-600 mb-6">Wise-K9</h2>
-            <p className="text-gray-300 leading-relaxed mb-6">
-              SIA-licensed Security Guard Supplier Company dedicated to protecting your assets with professionalism and vigilance.
-            </p>
-            <p className="text-gray-400 text-sm leading-relaxed mb-8">
-              Serving retail, corporate, construction, healthcare, and public sectors with highly trained, SIA-approved security officers.
-            </p>
-
-            {/* Contact Info */}
-            <div className="space-y-4">
-              <div className="flex items-center gap-4 text-gray-300">
-                <FaMapMarkerAlt className="text-red-500 text-xl" />
-                <span className="text-sm">United Kingdom</span>
-              </div>
-              <div className="flex items-center gap-4 text-gray-300">
-                <FaPhone className="text-red-500 text-xl" />
-                <span className="text-sm">Contact via Website</span>
-              </div>
-              <div className="flex items-center gap-4 text-gray-300">
-                <FaEnvelope className="text-red-500 text-xl" />
-                <span className="text-sm">info@wisek9.co.uk</span>
-              </div>
-            </div>
-
-            {/* Legal Info */}
-            <div className="mt-8 pt-8 border-t border-gray-800">
-              <p className="text-xs text-gray-500">Company No. 13043701</p>
-              <p className="text-xs text-gray-500">VAT No. 430 2828 22</p>
-            </div>
-          </div>
-
-          {/* Quick Links */}
-          <div className="md:col-span-3">
-            <h3 className="text-2xl font-bold text-red-600 mb-6">Quick Links</h3>
-            <ul className="space-y-4">
-              {[
-                { href: '/about', label: 'About Us' },
-                { href: '/services', label: 'Our Services' },
-                { href: '/careers', label: 'Careers' },
-                { href: '/contact', label: 'Contact Us' },
-                { href: '/quote', label: 'Get a Quote' },
-              ].map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="relative text-gray-300 hover:text-red-500 transition-colors duration-300 after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-red-500 after:transition-all after:duration-300 hover:after:w-full"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* CTA + Social */}
-          <div className="md:col-span-4">
-            <h3 className="text-2xl font-bold text-red-600 mb-6">Stay Connected</h3>
-
-            {/* Main CTA */}
-            <Link
-              href="https://wisek9.co.uk"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold text-lg py-5 px-10 rounded-full shadow-2xl transition-all duration-500 transform hover:scale-105 hover:shadow-red-500/30 mb-10"
-            >
-              Visit wisek9.co.uk
+        <div className="relative max-w-[1400px] mx-auto px-6 lg:px-12 py-12">
+          {/* Header Section - Logo and Social */}
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-12 pb-10 border-b border-gray-800/50">
+            {/* Logo */}
+            <Link href={"/"}>
+              <Image
+                src="/logos/wisek9-logo1.gif"
+                width={160}
+                height={50}
+                alt="Wise-K9 Logo"
+              />
             </Link>
 
-            {/* Social Icons */}
-            <div className="flex gap-4">
+            {/* Social Media Icons */}
+            <div className="flex gap-3">
               <a
-                href="#"
-                className="w-12 h-12 bg-gray-800 hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
+                href="https://www.facebook.com/Wisek9Ltd"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-11 h-11 bg-white hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300 group shadow-md"
                 aria-label="Facebook"
               >
-                <FaFacebookF />
+                <FaFacebookF className="text-red-600 group-hover:text-white text-base transition-colors duration-300" />
               </a>
               <a
-                href="#"
-                className="w-12 h-12 bg-gray-800 hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
+                href="https://www.instagram.com/wisek9ltd/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-11 h-11 bg-white hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300 group shadow-md"
                 aria-label="Instagram"
               >
-                <FaInstagram />
+                <FaInstagram className="text-red-600 group-hover:text-white text-base transition-colors duration-300" />
               </a>
               <a
-                href="#"
-                className="w-12 h-12 bg-gray-800 hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
+                href="https://www.linkedin.com/company/wisek9-security/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-11 h-11 bg-white hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300 group shadow-md"
                 aria-label="LinkedIn"
               >
-                <FaLinkedinIn />
-              </a>
-              <a
-                href="#"
-                className="w-12 h-12 bg-gray-800 hover:bg-red-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
-                aria-label="Twitter"
-              >
-                <FaTwitter />
+                <FaLinkedinIn className="text-red-600 group-hover:text-white text-base transition-colors duration-300" />
               </a>
             </div>
           </div>
-        </div>
 
-        {/* Bottom Bar */}
-        <div className="mt-16 pt-10 border-t border-gray-800 text-center">
-          <p className="text-sm text-gray-500">
-            © {new Date().getFullYear()} Wise-K9 Security Services. All rights reserved. 
-            <span className="mx-2">|</span>
-            Your Safety, Our Mission
-            <span className="mx-2">|</span>
-            Developed with ❤️ by{' '}
-            <a href="https://irisxoft.com" className="text-red-500 hover:underline">
-              irisxoft.com
-            </a>
-          </p>
+          {/* Main Footer Content - 4 Columns */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 mb-12">
+            {/* Column 1 - Contact Information */}
+            <div className="lg:col-span-3 space-y-5">
+              {/* Head Office Address */}
+              <div className="flex items-start gap-3 group">
+                <FaMapMarkerAlt className="text-white text-lg mt-1 flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <div className="text-sm text-gray-300 leading-relaxed">
+                  <Link
+                    href={
+                      "https://www.google.com/maps/place/Regus+-+Camberley+Frimley+Rd/@51.316345,-0.747453,10z/data=!4m6!3m5!1s0x4875d533afe0a42b:0xc62652e32d3c74e7!8m2!3d51.3163452!4d-0.7474529!16s%2Fg%2F1tgwrq_b?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D"
+                    }
+                    target="_blank"
+                  >
+                    <span className="block">
+                      Head Office -&gt; Regus – Camberley Frimley Rd,
+                    </span>
+                    <span className="block">
+                      Frimley Road, Frimley, Camberley, GU16 7ER
+                    </span>
+                  </Link>
+                </div>
+              </div>
+
+              {/* Phone */}
+              <a
+                href="tel:03300434152"
+                className="flex items-center gap-3 group hover:translate-x-1 transition-transform duration-300"
+              >
+                <FaPhone className="text-white text-lg flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <span className="text-sm text-gray-300 group-hover:text-white transition-colors duration-300">
+                  0330 043 4152
+                </span>
+              </a>
+
+              {/* WhatsApp */}
+              <a
+                href="https://wa.me/447415274698"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 group hover:translate-x-1 transition-transform duration-300"
+              >
+                <FaWhatsapp className="text-white text-lg flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <span className="text-sm text-gray-300 group-hover:text-white transition-colors duration-300">
+                  +44 7415 274698
+                </span>
+              </a>
+
+              {/* Email */}
+              <a
+                href="mailto:info@wisek9.co.uk"
+                className="flex items-center gap-3 group hover:translate-x-1 transition-transform duration-300"
+              >
+                <FaEnvelope className="text-white text-lg flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <span className="text-sm text-gray-300 group-hover:text-white transition-colors duration-300">
+                  info@wisek9.co.uk
+                </span>
+              </a>
+
+              {/* Services Link */}
+              <Link
+                href="/services"
+                className="flex items-center gap-3 group hover:translate-x-1 transition-transform duration-300 pt-2"
+              >
+                <FaArrowRight className="text-white text-lg flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <span className="text-sm text-gray-300 group-hover:text-white transition-colors duration-300">
+                  services
+                </span>
+              </Link>
+            </div>
+
+            {/* Column 2 - Useful Links */}
+            <div className="lg:col-span-3">
+              <h3 className="text-xl font-semibold text-white mb-3">
+                Useful links
+              </h3>
+              <div className="flex gap-2 mb-6">
+                <div className="w-12 h-0.5 bg-red-600"></div>
+                <div className="w-12 h-0.5 bg-white"></div>
+              </div>
+              <ul className="space-y-3">
+                <li>
+                  <Link
+                    href="/"
+                    className="text-red-600 hover:text-red-500 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                  >
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/about"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                  >
+                    About Us
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/services"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                  >
+                    Services
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/career"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                  >
+                    Career
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/contact"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                  >
+                    Contact Us
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Column 3 - What We Do */}
+            <div className="lg:col-span-3">
+              <h3 className="text-xl font-semibold text-white mb-3">
+                What We Do
+              </h3>
+              <div className="flex gap-2 mb-6">
+                <div className="w-12 h-0.5 bg-red-600"></div>
+                <div className="w-12 h-0.5 bg-white"></div>
+              </div>
+              <ul className="space-y-3">
+                <li className="text-gray-300 text-base">Manned guarding</li>
+                <li className="text-gray-300 text-base">
+                  Construction Security
+                </li>
+                <li className="text-gray-300 text-base">
+                  Temporary staff support services
+                </li>
+              </ul>
+            </div>
+
+            {/* Column 4 - Threat Levels */}
+            <div className="lg:col-span-3">
+              <h3 className="text-xl font-semibold text-white mb-3">
+                Threat Levels
+              </h3>
+              <div className="flex gap-2 mb-6">
+                <div className="w-12 h-0.5 bg-red-600"></div>
+                <div className="w-12 h-0.5 bg-white"></div>
+              </div>
+
+              <div className="mb-6">
+                <p className="text-lg font-semibold text-white mb-3">
+                  MI5- The Security Service
+                </p>
+                <p className="text-sm text-gray-300 leading-relaxed mb-6">
+                  Citizens should stay alert as the current national threat
+                  level is substantial
+                </p>
+              </div>
+
+              <a
+                href="https://www.mi5.gov.uk/threat-levels"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-red-600 font-bold text-base py-3 px-6 rounded transition-all duration-300 shadow-md hover:shadow-lg hover:scale-105 transform"
+              >
+                Substantial
+                <FaArrowRight className="text-sm" />
+              </a>
+            </div>
+          </div>
+
+          {/* Bottom Copyright Bar */}
+          <div className="pt-8 border-t border-gray-800/50">
+            <p className="text-xs text-gray-500 text-center leading-relaxed">
+              © {new Date().getFullYear()} Your Safety with Wise-K9 -Wise
+              Security Guard Service. Company registered in England and Wales
+              with a company number 13043701. VAT Reg No. 430 2828 22
+            </p>
+          </div>
         </div>
-      </div>
-    </footer>
+      </footer>
+
+      {/* Scroll to Top Button - Fixed Position */}
+      {showScrollTop && (
+        <button
+          onClick={scrollToTop}
+          className="fixed bottom-6 right-6 w-12 h-12 bg-white hover:bg-red-600 rounded-full flex items-center justify-center shadow-lg transition-all duration-300 group z-50 hover:scale-110 transform"
+          aria-label="Scroll to top"
+        >
+          <FaArrowUp className="text-red-600 group-hover:text-white text-base transition-colors duration-300" />
+        </button>
+      )}
+    </>
   );
 }

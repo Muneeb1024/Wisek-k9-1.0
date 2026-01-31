@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useRef } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import Image from 'next/image'
@@ -10,56 +10,100 @@ export default function PremiumServicesSolution() {
       id: 1,
       title: 'Canine Security',
       image: '/services/canine.jpg',
-      description:
-        'Specially trained dogs for personal protection, property protection, and building searches, providing enhanced detection capabilities and a powerful deterrent presence for maximum security.',
+      description: 'Trained security dogs handled by SIA-licensed personnel, operating under NASDU-recognised standards.',
       ctaText: 'Learn More',
+      link: '/services/canine-security',
     },
     {
       id: 2,
       title: 'Manned Guarding',
       image: '/services/guards.jpg',
-      description:
-        'SIA-licensed security guards providing professional manned guarding services with focus on visibility, prevention, and rapid response to ensure your business remains secure.',
+      description: 'Professional security officers providing visible deterrence, access control, and on-site presence',
       ctaText: 'Secure Your Premises',
+      link: '/services/manned-guards',
     },
     {
       id: 3,
-      title: 'Mobile Patrols',
-      image: '/services/mobile-patrol.jpg',
-      description:
-        'Mobile patrol security involving security officers driving around areas to ensure everything runs smoothly, with 24/7 protection and dog-assisted patrol options available.',
-      ctaText: 'Get Protected',
+      title: 'Construction Security',
+      image: '/services/construction-security.jpg',
+      description: 'Security solutions designed to protect construction sites, materials, and equipment throughout all project phases.',
+      ctaText: 'Protect Your Site',
+      link: '/services/construction-security',
     },
     {
       id: 4,
       title: 'Event Security',
       image: '/services/event-security.jpg',
-      description:
-        'Professional event security services with crowd management expertise, access control, VIP protection, and first aid trained personnel for all types of events.',
+      description: 'Licensed security personnel supporting crowd control, access management, and on-site safety for events, festivals, and temporary venues.',
       ctaText: 'Secure Your Event',
+      link: '/services/event-security',
+    },
+    {
+      id: 5,
+      title: 'Mobile Patrols',
+      image: '/services/mobile-patrol.jpg',
+      description: 'Mobile security patrols delivering scheduled and responsive site checks across multiple locations.',
+      ctaText: 'Get Protected',
+      link: '/services/mobile-patrols',
+    },
+    {
+      id: 6,
+      title: 'Temporary Staff Support',
+      image: '/services/temporary-staff.jpg',
+      description: 'Flexible security staffing solutions for short-term projects, events, and operational peaks.',
+      ctaText: 'Get Support',
+      link: '/services/temporary-staff',
+    },
+    {
+      id: 7,
+      title: 'Cleaning & Staffing',
+      image: '/services/cleaning.jpg',
+      description: 'Support staff assisting with site cleanliness, stewarding, and operational support.',
+      ctaText: 'Learn More',
+      link: '/services/cleaning-staffing',
     },
   ]
 
-  const containerRef = useRef(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [isAutoPlaying, setIsAutoPlaying] = useState(true);
+  const timeoutRef = useRef(null);
 
-  // Enhanced scroll-based animation using framer-motion
+  // Auto-scroll every 5 seconds
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('animate-fade-in-up')
-          }
-        })
-      },
-      { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
-    )
+    if (!isAutoPlaying) return;
 
-    const cards = containerRef.current?.querySelectorAll('.service-card')
-    cards?.forEach((card) => observer.observe(card))
+    timeoutRef.current = setTimeout(() => {
+      handleNext();
+    }, 5000);
 
-    return () => observer.disconnect()
-  }, [])
+    return () => {
+      if (timeoutRef.current) {
+        clearTimeout(timeoutRef.current);
+      }
+    };
+  }, [currentIndex, isAutoPlaying]);
+
+  const handleNext = () => {
+    const nextIndex = currentIndex + 3;
+    if (nextIndex >= services.length) {
+      setCurrentIndex(0); // Loop back to start
+    } else {
+      setCurrentIndex(nextIndex);
+    }
+  };
+
+  const handlePrev = () => {
+    if (currentIndex === 0) {
+      // If at the start, go to the last possible starting index
+      setCurrentIndex(Math.floor((services.length - 1) / 3) * 3);
+    } else {
+      setCurrentIndex(Math.max(currentIndex - 3, 0));
+    }
+  };
+
+  const goToSlide = (index) => {
+    setCurrentIndex(index);
+  };
 
   const container = {
     hidden: { opacity: 0 },
@@ -85,10 +129,13 @@ export default function PremiumServicesSolution() {
   }
 
   return (
-    <section className="relative py-20 lg:py-28 overflow-hidden bg-gradient-to-b from-gray-50 to-white">
+    <section 
+      className="relative py-20 lg:py-28 overflow-hidden bg-gradient-to-b from-gray-50 to-white"
+      onMouseEnter={() => setIsAutoPlaying(false)}
+      onMouseLeave={() => setIsAutoPlaying(true)}
+    >
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
-      {/* <div className="absolute bottom-0 left-0 w-full h-2 bg-gradient-to-r from-white to-[#ED1D2B] opacity-20"></div> */}
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Premium Heading */}
@@ -110,100 +157,121 @@ export default function PremiumServicesSolution() {
           </h2>
 
           <p className="text-md text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Discover how Wise-K9 delivers top-tier security solutions tailored to your needs across 87% of the UK.
+            We take pride in being a reliable and trustworthy managed security service provider, offering advanced guarding solutions to guarantee your safety
           </p>
         </motion.div>
 
-        {/* Services Grid with Framer Motion */}
-        <motion.div
-          ref={containerRef}
-          variants={container}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, margin: "-100px" }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
-        >
-          {services.map((service, index) => (
-            <motion.div
-              key={service.id}
-              variants={item}
-              className="service-card group relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#ED1D2B]/30"
+        {/* Services Slider */}
+        <div className="relative overflow-hidden">
+          {/* Slides Container */}
+          <div 
+            className="flex transition-transform duration-700 ease-in-out"
+            style={{ transform: `translateX(-${currentIndex * (100 / 3)}%)` }}
+          >
+            {services.map((service, index) => (
+              <motion.div
+                key={service.id}
+                variants={item}
+                className="w-full sm:w-1/2 lg:w-1/3 flex-shrink-0 px-2"
+              >
+                <div className="service-card group relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#ED1D2B]/30 h-full">
+                  {/* Image with overlay */}
+                  <div className="relative h-56 overflow-hidden">
+                    <Image
+                      src={service.image}
+                      alt={`${service.title} service`}
+                      width={400}
+                      height={224}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      priority={index === 0}
+                    />
+
+                    {/* Gradient overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#ED1D2B]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+
+                    {/* Hover content */}
+                    <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                      <Link
+                        href={service.link}
+                        className="bg-white text-[#ED1D2B] px-6 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                      >
+                        {service.ctaText}
+                      </Link>
+                    </div>
+                  </div>
+
+                  {/* Content */}
+                  <div className="p-6">
+                    <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-[#ED1D2B] transition-colors duration-300">
+                      <Link href={service.link}>
+                        {service.title}
+                      </Link>
+                    </h4>
+                    <p className="text-gray-600 mb-4 text-sm leading-relaxed">
+                      {service.description}
+                    </p>
+
+                    <div className="flex justify-between items-center">
+                      <Link
+                        href={service.link}
+                        className="text-[#ED1D2B] font-semibold text-sm hover:text-[#c01522] transition-colors duration-300 flex items-center"
+                      >
+                        Learn more
+                        <svg
+                          className="ml-1 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                      </Link>
+
+                      <div className="w-8 h-0.5 bg-[#ED1D2B] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+
+          {/* Dot Indicators */}
+          <div className="flex justify-center mt-8 space-x-2">
+            {Array.from({ length: Math.ceil(services.length / 3) }).map((_, pageIndex) => (
+              <button
+                key={pageIndex}
+                onClick={() => goToSlide(pageIndex * 3)}
+                className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                  currentIndex === pageIndex * 3 ? 'bg-[#ED1D2B] w-6' : 'bg-gray-300 hover:bg-gray-400'
+                }`}
+                aria-label={`Go to page ${pageIndex + 1}`}
+              />
+            ))}
+          </div>
+
+          {/* Navigation Arrows */}
+          <div className="flex justify-center mt-8">
+            <button
+              onClick={handlePrev}
+              className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-[#ED1D2B] hover:bg-[#c01522] text-white flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#ED1D2B] focus:ring-offset-2 mr-4"
+              aria-label="Previous service"
             >
-              {/* Image with overlay */}
-              <div className="relative h-56 overflow-hidden">
-                <Image
-                  src={service.image}
-                  alt={`${service.title} service`}
-                  width={400}
-                  height={224}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  priority={index < 2}
-                />
-
-                {/* Gradient overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#ED1D2B]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-
-                {/* Hover content */}
-                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                  <Link
-                    href={`/services/${service.title.toLowerCase().replace(/ /g, '-')}`}
-                    className="bg-white text-[#ED1D2B] px-6 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
-                  >
-                    {service.ctaText}
-                  </Link>
-                </div>
-              </div>
-
-              {/* Content */}
-              <div className="p-6">
-                <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-[#ED1D2B] transition-colors duration-300">
-                  <Link href={`/services/${service.title.toLowerCase().replace(/ /g, '-')}`}>
-                    {service.title}
-                  </Link>
-                </h4>
-                <p className="text-gray-600 mb-4 text-sm leading-relaxed">
-                  {service.description}
-                </p>
-
-                <div className="flex justify-between items-center">
-                  <Link
-                    href={`/services/${service.title.toLowerCase().replace(/ /g, '-')}`}
-                    className="text-[#ED1D2B] font-semibold text-sm hover:text-[#c01522] transition-colors duration-300 flex items-center"
-                  >
-                    Learn more
-                    <svg
-                      className="ml-1 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                  </Link>
-
-                  <div className="w-8 h-0.5 bg-[#ED1D2B] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </motion.div>
-
-        {/* Center CTA Button */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5, duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mt-16"
-        >
-          <Link href="/services">
-            <button className="relative inline-flex items-center justify-center bg-[#ED1D2B] hover:bg-[#c01522] text-white px-8 py-4 rounded-full font-bold text-md shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 group overflow-hidden">
-              <span className="relative z-10">View All Services</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-[#ED1D2B] to-[#c01522] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 19l-7-7 7-7"></path>
+              </svg>
             </button>
-          </Link>
-        </motion.div>
+
+            <button
+              onClick={handleNext}
+              className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-[#ED1D2B] hover:bg-[#c01522] text-white flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#ED1D2B] focus:ring-offset-2"
+              aria-label="Next service"
+            >
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
       </div>
 
       {/* Subtle background elements */}

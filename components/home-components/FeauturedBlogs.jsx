@@ -45,13 +45,13 @@ export default function FeaturedBlogs() {
           <div className="flex items-center justify-center mb-4">
             <div className="h-px w-12 md:w-16 bg-[#ED1C2A]"></div>
             <span className="mx-4 text-[#ED1C2A] font-semibold text-sm md:text-base tracking-widest uppercase">
-              Latest Insights
+              Latest Stories
             </span>
             <div className="h-px w-12 md:w-16 bg-[#ED1C2A]"></div>
           </div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-gray-900">
-            Featured <span className="text-[#ED1C2A]">Stories</span>
+            Security <span className="text-[#ED1C2A]">Insights</span>
           </h2>
 
           <p className="text-base md:text-lg text-gray-600 max-w-3xl mx-auto">

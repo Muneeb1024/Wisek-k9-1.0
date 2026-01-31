@@ -6,73 +6,73 @@ export default function PremiumCities() {
   const cities = [
     { 
       name: "Surrey", 
-      description: "Premium security services",
+      // description: "Premium security services",
       image: "/cities/city1.jpg",
       route: "/cities/surrey"
     },
     { 
       name: "Birmingham", 
-      description: "UK's second city",
+      // description: "UK's second city",
       image: "/cities/city2.jpg",
       route: "/cities/birmingham"
     },
     { 
       name: "Bristol", 
-      description: "South West hub",
+      // description: "South West hub",
       image: "/cities/city3.jpg",
       route: "/cities/bristol"
     },
     { 
       name: "Cardiff", 
-      description: "Wales' capital",
+      // description: "Wales' capital",
       image: "/cities/city4.jpg",
       route: "/cities/cardiff"
     },
     { 
       name: "Edinburgh", 
-      description: "Scotland's capital",
+      // description: "Scotland's capital",
       image: "/cities/city5.jpg",
       route: "/cities/edinburgh"
     },
     { 
       name: "Glasgow", 
-      description: "Scotland's largest",
+      // description: "Scotland's largest",
       image: "/cities/city6.jpg",
       route: "/cities/glasgow"
     },
     { 
       name: "Liverpool", 
-      description: "Maritime city",
+      // description: "Maritime city",
       image: "/cities/city7.jpg",
       route: "/cities/liverpool"
     },
     { 
       name: "London", 
-      description: "Capital city",
+      // description: "Capital city",
       image: "/cities/city8.jpg",
       route: "/cities/london"
     },
     { 
       name: "Manchester", 
-      description: "Industrial heritage",
+      // description: "Industrial heritage",
       image: "/cities/city9.jpg",
       route: "/cities/manchester"
     },
     { 
       name: "Newcastle", 
-      description: "North East",
+      // description: "North East",
       image: "/cities/city10.jpg",
       route: "/cities/newcastle"
     },
     { 
       name: "Sheffield", 
-      description: "Steel city",
+      // description: "Steel city",
       image: "/cities/city2.jpg",
       route: "/cities/sheffield"
     },
     { 
       name: "York", 
-      description: "Historic city",
+      // description: "Historic city",
       image: "/cities/city6.jpg",
       route: "/cities/york"
     },

@@ -1,5 +1,5 @@
-'use client';
-import Link from 'next/link';
+"use client";
+import Link from "next/link";
 import {
   FaDog,
   FaBroom,
@@ -8,17 +8,53 @@ import {
   FaHardHat,
   FaUsers,
   FaUserTie,
-} from 'react-icons/fa';
-
+} from "react-icons/fa";
+import Image from "next/image";
 export default function Services() {
   const services = [
-    { icon: FaDog, label: 'Canine Security', description: 'Specially trained dogs for personal and property protection', href: '/services/canine-security' },
-    { icon: FaBroom, label: 'Cleaning & Staffing', description: 'Professional cleaning services for offices and properties', href: '/services/cleaning-staffing' },
-    { icon: FaUserShield, label: 'Manned Guarding', description: 'SIA-licensed security guards for on-site protection', href: '/services/manned-guards' },
-    { icon: FaCar, label: 'Mobile Patrols', description: 'Mobile security patrols with 24/7 surveillance', href: '/services/mobile-patrols' },
-    { icon: FaHardHat, label: 'Construction Security', description: 'Comprehensive security for construction sites', href: '/services/construction-security' },
-    { icon: FaUsers, label: 'Event Security', description: 'Professional security for events and crowd management', href: '/services/event-security' },
-    { icon: FaUserTie, label: 'Temporary Staff', description: 'Flexible staffing solutions for short to medium-term needs', href: '/services/temporary-staff' },
+    {
+      icon: FaDog,
+      label: "Canine Security",
+      description:
+        "Specially trained dogs for personal and property protection",
+      href: "/services/canine-security",
+    },
+    {
+      icon: FaBroom,
+      label: "Cleaning & Staffing",
+      description: "Professional cleaning services for offices and properties",
+      href: "/services/cleaning-staffing",
+    },
+    {
+      icon: FaUserShield,
+      label: "Manned Guarding",
+      description: "SIA-licensed security guards for on-site protection",
+      href: "/services/manned-guards",
+    },
+    {
+      icon: FaCar,
+      label: "Mobile Patrols",
+      description: "Mobile security patrols with 24/7 surveillance",
+      href: "/services/mobile-patrols",
+    },
+    {
+      icon: FaHardHat,
+      label: "Construction Security",
+      description: "Comprehensive security for construction sites",
+      href: "/services/construction-security",
+    },
+    {
+      icon: FaUsers,
+      label: "Event Security",
+      description: "Professional security for events and crowd management",
+      href: "/services/event-security",
+    },
+    {
+      icon: FaUserTie,
+      label: "Temporary Staff",
+      description: "Flexible staffing solutions for short to medium-term needs",
+      href: "/services/temporary-staff",
+    },
   ];
 
   return (
@@ -62,6 +98,7 @@ export default function Services() {
               View All Services
             </button>
           </Link>
+          
         </div>
       </div>
     </section>
