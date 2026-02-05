@@ -6,24 +6,24 @@ import { FaHardHat, FaWarehouse, FaShoppingCart, FaUniversity, FaHome, FaHotel, 
 
 export default function SectorsWeCover() {
   const sectors = [
-    { id: 1, name: 'Construction Security', icon: FaHardHat, image: '/services/canine.jpg' },
-    { id: 2, name: 'Warehouse Security', icon: FaWarehouse, image: '/services/guards.jpg' },
-    { id: 3, name: 'Retail Security', icon: FaShoppingCart, image: '/services/mobile-patrol.jpg' },
-    { id: 4, name: 'Student Accommodation Security', icon: FaUniversity, image: '/services/event-security.jpg' },
-    { id: 5, name: 'Gatehouse Security', icon: FaHome, image: '/services/construction-security.jpg' },
-    { id: 6, name: 'Hotel Security', icon: FaHotel, image: '/services/temp-staff.jpg' },
-    { id: 7, name: 'Care Home Security', icon: FaHospital, image: '/services/cleaning-staff.jpg' },
-    { id: 8, name: 'Airport Security', icon: FaPlane, image: '/services/canine.jpg' },
-    { id: 9, name: 'Concierge Security', icon: FaUserCircle, image: '/services/guards.jpg' },
-    { id: 10, name: 'University Security', icon: FaGraduationCap, image: '/services/mobile-patrol.jpg' },
-    { id: 11, name: 'Holiday Park Security', icon: FaTree, image: '/services/event-security.jpg' },
-    { id: 12, name: 'Car Park Security', icon: FaParking, image: '/services/construction-security.jpg' },
-    { id: 13, name: 'Public Sector Security', icon: FaBuilding, image: '/services/temp-staff.jpg' },
-    { id: 14, name: 'Leisure Services Security', icon: FaSwimmingPool, image: '/services/cleaning-staff.jpg' },
-    { id: 15, name: 'Business Park Security', icon: FaBuilding, image: '/services/canine.jpg' },
-    { id: 16, name: 'Factory Security', icon: FaIndustry, image: '/services/guards.jpg' },
-    { id: 17, name: 'Vacant Property Security', icon: FaLock, image: '/services/mobile-patrol.jpg' },
-    { id: 18, name: 'Logistics Security', icon: FaShippingFast, image: '/services/event-security.jpg' },
+    { id: 1, name: 'Construction Security', icon: FaHardHat, image: '/sectors/construction-security.jpg' },
+    { id: 2, name: 'Warehouse Security', icon: FaWarehouse, image: '/sectors/warehouse-security.jpg' },
+    { id: 3, name: 'Retail Security', icon: FaShoppingCart, image: '/sectors/retail-security.jpg' },
+    { id: 4, name: 'Student Accommodation Security', icon: FaUniversity, image: '/sectors/student-accommodation-security.jpg' },
+    { id: 5, name: 'Gatehouse Security', icon: FaHome, image: '/sectors/gatehouse-security.jpg' },
+    { id: 6, name: 'Hotel Security', icon: FaHotel, image: '/sectors/hotel-security.jpg' },
+    { id: 7, name: 'Care Home Security', icon: FaHospital, image: '/sectors/care-home-security.jpg' },
+    { id: 8, name: 'Airport Security', icon: FaPlane, image: '/sectors/airport-security.jpg' },
+    { id: 9, name: 'Concierge Security', icon: FaUserCircle, image: '/sectors/concierge-security.jpg' },
+    { id: 10, name: 'University Security', icon: FaGraduationCap, image: '/sectors/university-security.jpg' },
+    { id: 11, name: 'Holiday Park Security', icon: FaTree, image: '/sectors/holiday-park-security.jpg' },
+    { id: 12, name: 'Car Park Security', icon: FaParking, image: '/sectors/car-park-security.jpg' },
+    { id: 13, name: 'Public Sector Security', icon: FaBuilding, image: '/sectors/public-sector-security.jpg' },
+    { id: 14, name: 'Leisure Services Security', icon: FaSwimmingPool, image: '/sectors/leisure-services-security.jpg' },
+    { id: 15, name: 'Business Park Security', icon: FaBuilding, image: '/sectors/business-park-security.jpg' },
+    { id: 16, name: 'Factory Security', icon: FaIndustry, image: '/sectors/factory-security.jpg' },
+    { id: 17, name: 'Vacant Property Security', icon: FaLock, image: '/sectors/vacant-property-security.jpg' },
+    { id: 18, name: 'Logistics Security', icon: FaShippingFast, image: '/sectors/logistics-security.jpg' },
   ]
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -178,7 +178,7 @@ export default function SectorsWeCover() {
           </div>
 
           {/* Navigation Arrows */}
-          <div className="flex justify-center mt-8">
+          <div className="flex justify-center mt-8 mb-8">
             <button
               onClick={handlePrev}
               className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-[#ED1D2B] hover:bg-[#c01522] text-white flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#ED1D2B] focus:ring-offset-2 mr-4"

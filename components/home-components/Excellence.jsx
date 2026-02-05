@@ -29,7 +29,7 @@ export default function Excellence() {
   }
 
   return (
-    <section className="relative py-20 lg:py-28 bg-gradient-to-br from-gray-50 via-white to-gray-50">
+    <section className="relative py-20 lg:py-28 bg-gradient-to-br from-gray-50 via-white to-gray-50 overflow-hidden">
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
       {/* <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-white to-[#ED1D2B] opacity-20"></div> */}
@@ -51,15 +51,17 @@ export default function Excellence() {
               {/* Enhanced heading with premium styling */}
               <div className="mb-8">
                 <div className="inline-flex items-center justify-center mb-4">
-                  <div className="w-12 h-0.5 bg-[#ED1D2B]"></div>
-                  <span className="mx-3 text-[#ED1D2B] text-sm font-semibold tracking-widest uppercase flex items-center">
+                  <div className="w-8 sm:w-12 h-0.5 bg-[#ED1D2B]"></div>
+                  <span className="mx-2 sm:mx-3 text-[#ED1D2B] text-xs sm:text-sm font-semibold tracking-widest uppercase flex items-center whitespace-nowrap">
                      {/* 21 Years of Excellence */}
                      Who We Are
                   </span>
-                  <div className="w-12 h-0.5 bg-[#ED1D2B]"></div>
+                  <div className="w-8 sm:w-12 h-0.5 bg-[#ED1D2B]"></div>
                 </div>
                 
-<h3 className="text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-bold text-gray-900 leading-tight"><span className="text-[#ED1D2B]">Wise-K9 </span>is a trusted UK security services provider with high standards for quality control.</h3>
+                <h3 className="text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-bold text-gray-900 leading-tight">
+                  <span className="text-[#ED1D2B]">Wise-K9 </span>is a trusted UK security services provider with high standards for quality control.
+                </h3>
 
                 {/* <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 leading-tight">
                   We Have <span className="text-[#ED1D2B]">21 Years</span><br className="hidden sm:block" />
@@ -73,7 +75,7 @@ export default function Excellence() {
               </p>
 
               {/* Enhanced Trust Badges */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-8">
                 {[
                   { icon: FaShieldAlt, title: 'SIA Licensed', subtitle: 'Fully certified', color: 'bg-[#ED1D2B]' },
                   { icon: FaClock, title: '24/7 Service', subtitle: 'Always available', color: 'bg-[#ED1D2B]' },
@@ -82,14 +84,14 @@ export default function Excellence() {
                   <motion.div
                     key={index}
                     whileHover={{ y: -5, scale: 1.02 }}
-                    className="flex items-center space-x-3 p-4 rounded-xl bg-white shadow-sm hover:shadow-md transition-all duration-300 border border-gray-100"
+                    className="flex items-center space-x-3 p-3 sm:p-4 rounded-xl bg-white shadow-sm hover:shadow-md transition-all duration-300 border border-gray-100"
                   >
-                    <div className={`${badge.color} p-3 rounded-full text-white`}>
-                      <badge.icon className="text-lg" />
+                    <div className={`${badge.color} p-2 sm:p-3 rounded-full text-white flex-shrink-0`}>
+                      <badge.icon className="text-base sm:text-lg" />
                     </div>
-                    <div>
-                      <div className="text-sm font-bold text-gray-900">{badge.title}</div>
-                      <div className="text-xs text-gray-600">{badge.subtitle}</div>
+                    <div className="min-w-0">
+                      <div className="text-xs sm:text-sm font-bold text-gray-900 truncate">{badge.title}</div>
+                      <div className="text-xs text-gray-600 truncate">{badge.subtitle}</div>
                     </div>
                   </motion.div>
                 ))}
@@ -97,13 +99,13 @@ export default function Excellence() {
 
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center bg-gradient-to-r from-[#ED1D2B] to-[#c01522] hover:from-[#c01522] hover:to-[#a0101c] text-white font-bold text-base lg:text-md py-4 px-7 lg:px-8 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 overflow-hidden"
+                className="group relative inline-flex items-center bg-gradient-to-r from-[#ED1D2B] to-[#c01522] hover:from-[#c01522] hover:to-[#a0101c] text-white font-bold text-sm sm:text-base lg:text-md py-3 sm:py-4 px-6 sm:px-7 lg:px-8 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 overflow-hidden"
               >
                 <span className="relative z-10">
                   Explore our services
                   {/* Contact Us Today */}
-                  </span>
-                <span className="ml-3 relative z-10 group-hover:translate-x-2 transition-transform duration-300">→</span>
+                </span>
+                <span className="ml-2 sm:ml-3 relative z-10 group-hover:translate-x-2 transition-transform duration-300">→</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-[#ED1D2B] to-[#c01522] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
               </Link>
@@ -115,7 +117,7 @@ export default function Excellence() {
             variants={item}
             className="order-1 lg:order-2 relative"
           >
-            <div className="relative">
+            <div className="relative px-4 sm:px-0">
               {/* Premium Image Container */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl group">
                 <Image
@@ -140,22 +142,22 @@ export default function Excellence() {
                 >
                   <div className="relative group/play">
                     <div className="absolute inset-0 bg-[#ED1D2B] rounded-full opacity-20 animate-ping scale-150"></div>
-                    <div className="relative bg-white/90 backdrop-blur-sm p-6 rounded-full shadow-2xl transition-all duration-300 group-hover/play:scale-110 group-hover/play:shadow-red-500/30">
-                      <div className="flex items-center justify-center w-10 h-10 bg-[#ED1D2B] rounded-full">
-                        <FaPlay className="text-white text-sm ml-1" />
+                    <div className="relative bg-white/90 backdrop-blur-sm p-4 sm:p-6 rounded-full shadow-2xl transition-all duration-300 group-hover/play:scale-110 group-hover/play:shadow-red-500/30">
+                      <div className="flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 bg-[#ED1D2B] rounded-full">
+                        <FaPlay className="text-white text-xs sm:text-sm ml-1" />
                       </div>
                     </div>
                   </div>
                 </a>
                 
                 {/* Premium corner accents */}
-                <div className="absolute top-4 left-4 w-16 h-1 bg-gradient-to-r from-[#ED1D2B] to-white rounded-full"></div>
-                <div className="absolute bottom-4 right-4 w-16 h-1 bg-gradient-to-l from-[#ED1D2B] to-white rounded-full"></div>
+                <div className="absolute top-4 left-4 w-12 sm:w-16 h-1 bg-gradient-to-r from-[#ED1D2B] to-white rounded-full"></div>
+                <div className="absolute bottom-4 right-4 w-12 sm:w-16 h-1 bg-gradient-to-l from-[#ED1D2B] to-white rounded-full"></div>
               </div>
 
-              {/* Decorative premium elements */}
-              <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-br from-[#ED1D2B]/10 to-white/10 rounded-full blur-xl -z-10"></div>
-              <div className="absolute -bottom-6 -left-6 w-40 h-40 bg-gradient-to-tr from-[#ED1D2B]/10 to-white/10 rounded-full blur-xl -z-10"></div>
+              {/* Decorative premium elements - Hidden on mobile */}
+              <div className="hidden sm:block absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-br from-[#ED1D2B]/10 to-white/10 rounded-full blur-xl -z-10"></div>
+              <div className="hidden sm:block absolute -bottom-6 -left-6 w-40 h-40 bg-gradient-to-tr from-[#ED1D2B]/10 to-white/10 rounded-full blur-xl -z-10"></div>
             </div>
           </motion.div>
         </motion.div>

@@ -51,7 +51,7 @@ export default function FeaturedBlogs() {
           </div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-gray-900">
-            Security <span className="text-[#ED1C2A]">Insights</span>
+            Featured <span className="text-[#ED1C2A]">Blogs</span>
           </h2>
 
           <p className="text-base md:text-lg text-gray-600 max-w-3xl mx-auto">

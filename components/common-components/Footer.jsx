@@ -147,7 +147,7 @@ export default function Footer() {
               </a>
 
               {/* Services Link */}
-              <Link
+              {/* <Link
                 href="/services"
                 className="flex items-center gap-3 group hover:translate-x-1 transition-transform duration-300 pt-2"
               >
@@ -155,7 +155,7 @@ export default function Footer() {
                 <span className="text-sm text-gray-300 group-hover:text-white transition-colors duration-300">
                   services
                 </span>
-              </Link>
+              </Link> */}
             </div>
 
             {/* Column 2 - Useful Links */}
@@ -171,7 +171,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/"
-                    className="text-red-600 hover:text-red-500 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                    className="text-red-600 hover:text-red-500 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
                   >
                     Home
                   </Link>
@@ -179,7 +179,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/about"
-                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
                   >
                     About Us
                   </Link>
@@ -187,7 +187,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/services"
-                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
                   >
                     Services
                   </Link>
@@ -195,7 +195,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/career"
-                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
                   >
                     Career
                   </Link>
@@ -203,7 +203,7 @@ export default function Footer() {
                 <li>
                   <Link
                     href="/contact"
-                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform transition-transform"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
                   >
                     Contact Us
                   </Link>
@@ -216,18 +216,34 @@ export default function Footer() {
               <h3 className="text-xl font-semibold text-white mb-3">
                 What We Do
               </h3>
+
               <div className="flex gap-2 mb-6">
                 <div className="w-12 h-0.5 bg-red-600"></div>
                 <div className="w-12 h-0.5 bg-white"></div>
               </div>
+
               <ul className="space-y-3">
-                <li className="text-gray-300 text-base">Manned guarding</li>
-                <li className="text-gray-300 text-base">
-                  Construction Security
-                </li>
-                <li className="text-gray-300 text-base">
-                  Temporary staff support services
-                </li>
+                {/* <Link
+                  href="/services"
+                  className="flex items-center gap-3 group hover:translate-x-1 transition-transform duration-300 pt-2"
+                >
+                  <FaArrowRight className="text-white text-lg flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                  <span className="text-sm text-gray-300 group-hover:text-white transition-colors duration-300">
+                    services
+                  </span>
+                </Link> */}
+
+                <li className="text-gray-300 text-base"><Link href={"/services"}>Services</Link></li>
+                <li className="text-gray-300 text-base"><Link href={"/services/manned-guards"}>Manned guarding</Link></li>
+                <li className="text-gray-300 text-base"><Link href={"/services/construction-security"}>Construction Security</Link></li>
+                <li className="text-gray-300 text-base"><Link href={"/services/temporary-staff"}>Temporary staff support services</Link></li>
+                
+
+                <Link href={"/construction-security"}>
+                </Link>
+
+                <Link href={"/temporary-staff"}>
+                </Link>
               </ul>
             </div>
 

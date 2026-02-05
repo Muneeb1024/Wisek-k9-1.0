@@ -250,7 +250,7 @@ export default function PremiumServicesSolution() {
           </div>
 
           {/* Navigation Arrows */}
-          <div className="flex justify-center mt-8">
+          <div className="flex justify-center mt-8 mb-8">
             <button
               onClick={handlePrev}
               className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-[#ED1D2B] hover:bg-[#c01522] text-white flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#ED1D2B] focus:ring-offset-2 mr-4"
@@ -275,8 +275,8 @@ export default function PremiumServicesSolution() {
       </div>
 
       {/* Subtle background elements */}
-      <div className="absolute top-1/4 left-10 w-32 h-32 bg-[#ED1D2B]/5 rounded-full blur-2xl -z-10"></div>
-      <div className="absolute bottom-1/4 right-10 w-48 h-48 bg-[#ED1D2B]/5 rounded-full blur-2xl -z-10"></div>
+      {/* <div className="absolute top-1/4 left-10 w-32 h-32 bg-[#ED1D2B]/5 rounded-full blur-2xl -z-10"></div>
+      <div className="absolute bottom-1/4 right-10 w-48 h-48 bg-[#ED1D2B]/5 rounded-full blur-2xl -z-10"></div> */}
     </section>
   )
 }

@@ -8,22 +8,22 @@ const faqs = [
   {
     id: 1,
     question: 'Are Wise-K9 security officers SIA licensed?',
-    answer: 'Yes. Wise-K9 provides SIA-licensed security personnel operating in line with UK industry standards.'
+    answer: 'Yes, Wise-K9 provides SIA-licensed security personnel who operate in strict compliance with all UK security industry standards and regulations.'
   },
   {
     id: 2,
     question: 'Do you provide nationwide coverage?',
-    answer: 'Yes. Wise-K9 delivers security services across the UK.'
+    answer: ' Yes, Wise-K9 delivers comprehensive security services throughout the United Kingdom, guaranteeing consistent, reliable protection at every client site.'
   },
   {
     id: 3,
-    question: 'Can services be tailored to site requirements?',
-    answer: 'Yes. Security services are planned around site-specific risks and operational needs.'
+    question: 'Can services be personalized to site requirements?',
+    answer: 'Yes, Security services are planned around site-specific risks and operational needs.'
   },
   {
     id: 4,
     question: 'Do you offer short-term security support?',
-    answer: 'Yes. Wise-K9 provides flexible short-term and temporary security support where required.'
+    answer: 'Yes, Wise-K9 provides flexible short-term and temporary security support where required.'
   }
 ];
 
@@ -83,7 +83,7 @@ export default function FaqSection() {
                   openId === faq.id ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
                 }`}
               >
-                <div className="px-6 pb-5 pt-0">
+                <div className="px-6 py-5 ">
                   <p className="text-gray-600 leading-relaxed">
                     {faq.answer}
                   </p>
@@ -94,7 +94,7 @@ export default function FaqSection() {
         </div>
 
         {/* Main CTA Section */}
-        <div className="mt-20 bg-gradient-to-r from-[#ED1D2B] to-[#c01522] rounded-3xl p-10 text-center">
+        {/* <div className="mt-20 bg-gradient-to-r from-[#ED1D2B] to-[#c01522] rounded-3xl p-10 text-center">
           <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
             Looking for professional, compliant security services?
           </h3>
@@ -108,7 +108,7 @@ export default function FaqSection() {
               Speak to Our Team
             </Link>
           </div>
-        </div>
+        </div> */}
       </div>
 
       {/* Subtle background elements */}
