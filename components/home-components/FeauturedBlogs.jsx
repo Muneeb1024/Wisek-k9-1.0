@@ -32,7 +32,7 @@ export default function FeaturedBlogs() {
   };
 
   return (
-    <section className="py-16 md:py-20 bg-gradient-to-b from-gray-50 to-white">
+    <section className="py-16 bg-gradient-to-b from-gray-50 to-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
@@ -45,7 +45,7 @@ export default function FeaturedBlogs() {
           <div className="flex items-center justify-center mb-4">
             <div className="h-px w-12 md:w-16 bg-[#ED1C2A]"></div>
             <span className="mx-4 text-[#ED1C2A] font-semibold text-sm md:text-base tracking-widest uppercase">
-              Latest Stories
+              Latest Blog
             </span>
             <div className="h-px w-12 md:w-16 bg-[#ED1C2A]"></div>
           </div>
@@ -134,7 +134,7 @@ export default function FeaturedBlogs() {
         >
           <Link href="/blogs">
             <button className="relative inline-flex items-center justify-center bg-[#ED1C2A] hover:bg-[#c01522] text-white px-8 py-4 rounded-full font-bold text-md shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 group overflow-hidden">
-              <span className="relative z-10">Explore All Stories</span>
+              <span className="relative z-10">Explore All Blogs</span>
               <div className="absolute inset-0 bg-gradient-to-r from-[#ED1C2A] to-[#c01522] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
             </button>

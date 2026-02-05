@@ -28,11 +28,33 @@ export default function SectorsWeCover() {
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
+  const [visibleCards, setVisibleCards] = useState(4); // Default to desktop view
   const timeoutRef = useRef(null);
+
+  // Determine visible cards based on screen size
+  useEffect(() => {
+    const updateVisibleCards = () => {
+      const width = window.innerWidth;
+      if (width < 640) { // Mobile
+        setVisibleCards(1);
+      } else if (width < 1024) { // Tablet
+        setVisibleCards(2);
+      } else { // Desktop
+        setVisibleCards(4);
+      }
+    };
+
+    updateVisibleCards();
+    window.addEventListener('resize', updateVisibleCards);
+    
+    return () => {
+      window.removeEventListener('resize', updateVisibleCards);
+    };
+  }, []);
 
   // Auto-scroll every 5 seconds
   useEffect(() => {
-    if (!isAutoPlaying) return;
+    if (!isAutoPlaying || visibleCards === 0) return;
 
     timeoutRef.current = setTimeout(() => {
       handleNext();
@@ -43,10 +65,10 @@ export default function SectorsWeCover() {
         clearTimeout(timeoutRef.current);
       }
     };
-  }, [currentIndex, isAutoPlaying]);
+  }, [currentIndex, isAutoPlaying, visibleCards]);
 
   const handleNext = () => {
-    const nextIndex = currentIndex + 4;
+    const nextIndex = currentIndex + visibleCards;
     if (nextIndex >= sectors.length) {
       setCurrentIndex(0); // Loop back to start
     } else {
@@ -57,9 +79,9 @@ export default function SectorsWeCover() {
   const handlePrev = () => {
     if (currentIndex === 0) {
       // If at the start, go to the last possible starting index
-      setCurrentIndex(Math.floor((sectors.length - 1) / 4) * 4);
+      setCurrentIndex(Math.floor((sectors.length - 1) / visibleCards) * visibleCards);
     } else {
-      setCurrentIndex(Math.max(currentIndex - 4, 0));
+      setCurrentIndex(Math.max(currentIndex - visibleCards, 0));
     }
   };
 
@@ -92,7 +114,7 @@ export default function SectorsWeCover() {
 
   return (
     <section 
-      className="relative py-20 lg:py-28 overflow-hidden bg-gradient-to-b from-gray-50 to-white"
+      className="relative py-16 overflow-hidden bg-gradient-to-b from-gray-50 to-white"
       onMouseEnter={() => setIsAutoPlaying(false)}
       onMouseLeave={() => setIsAutoPlaying(true)}
     >
@@ -126,15 +148,15 @@ export default function SectorsWeCover() {
         {/* Sectors Slider */}
         <div className="relative overflow-hidden">
           {/* Slides Container */}
-          <div 
+          <div
             className="flex transition-transform duration-700 ease-in-out"
-            style={{ transform: `translateX(-${currentIndex * (100 / 4)}%)` }}
+            style={{ transform: `translateX(-${currentIndex * (100 / visibleCards)}%)` }}
           >
             {sectors.map((sector, index) => (
               <motion.div
                 key={sector.id}
                 variants={item}
-                className="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 flex-shrink-0 px-2"
+                className={`w-full flex-shrink-0 px-2 ${visibleCards === 1 ? 'w-full' : visibleCards === 2 ? 'w-1/2' : 'w-1/4'}`}
               >
                 <div className="sector-card group relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#ED1D2B]/30 h-64">
                   {/* Background Image */}
@@ -165,12 +187,12 @@ export default function SectorsWeCover() {
 
           {/* Dot Indicators */}
           <div className="flex justify-center mt-8 space-x-2">
-            {Array.from({ length: Math.ceil(sectors.length / 4) }).map((_, pageIndex) => (
+            {Array.from({ length: Math.ceil(sectors.length / visibleCards) }).map((_, pageIndex) => (
               <button
                 key={pageIndex}
-                onClick={() => goToSlide(pageIndex * 4)}
+                onClick={() => goToSlide(pageIndex * visibleCards)}
                 className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                  currentIndex === pageIndex * 4 ? 'bg-[#ED1D2B] w-6' : 'bg-gray-300 hover:bg-gray-400'
+                  currentIndex === pageIndex * visibleCards ? 'bg-[#ED1D2B] w-6' : 'bg-gray-300 hover:bg-gray-400'
                 }`}
                 aria-label={`Go to page ${pageIndex + 1}`}
               />
@@ -207,7 +229,7 @@ export default function SectorsWeCover() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mt-16"
+          className="text-center mt-8"
         >
           <Link href="/sectors">
             <button className="relative inline-flex items-center justify-center bg-[#ED1D2B] hover:bg-[#c01522] text-white px-8 py-4 rounded-full font-bold text-md shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 group overflow-hidden">

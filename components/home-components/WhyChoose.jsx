@@ -65,7 +65,7 @@ export default function PremiumExcellence() {
   return (
     <section
       id="excellence"
-      className="relative overflow-hidden bg-gradient-to-b from-white to-gray-50 py-20 lg:py-28"
+      className="relative overflow-hidden bg-gradient-to-b from-white to-gray-50 py-16"
     >
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>

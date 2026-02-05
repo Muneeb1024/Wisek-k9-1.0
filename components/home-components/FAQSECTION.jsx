@@ -35,7 +35,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section className="py-20 lg:py-28 bg-gradient-to-b from-gray-50 to-white">
+    <section className="py-16 bg-gradient-to-b from-gray-50 to-white">
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
 

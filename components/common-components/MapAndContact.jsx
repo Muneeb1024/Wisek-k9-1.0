@@ -101,7 +101,7 @@ export default function MapAndContact() {
   };
 
   return (
-    <section className="relative py-20 lg:py-28 bg-gradient-to-br from-gray-50 via-white to-gray-100 overflow-hidden">
+    <section className="relative py-16 bg-gradient-to-br from-gray-50 via-white to-gray-100 overflow-hidden">
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
 
@@ -145,7 +145,7 @@ export default function MapAndContact() {
                       <h3 className="font-bold text-gray-900 text-base mb-1">
                         Wise-K9 Security Ltd
                       </h3>
-                      <p className="text-gray-600 text-xs mb-2">
+                      <p className="text-gray-600 text-sm mb-2">
                         Regus, Frimley Rd, Frimley, Camberley GU16 7ER
                       </p>
 

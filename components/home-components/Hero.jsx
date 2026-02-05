@@ -39,7 +39,7 @@ export default function PremiumHero() {
   return (
     <section
       id="premium-hero"
-      className="relative min-h-[calc(100vh-120px)] sm:min-h-[calc(100vh-120px)] md:min-h-[calc(100vh-120px)] lg:min-h-[calc(100vh-120px)] xl:min-h-[calc(100vh-120px)] flex items-center justify-center overflow-hidden"
+      className="relative min-h-[calc(100vh-40px)] sm:min-h-[calc(100vh-40px)] md:min-h-[calc(100vh-40px)] lg:min-h-[calc(100vh-40px)] xl:min-h-[calc(100vh-60px)] flex items-center justify-center overflow-hidden"
       aria-label="Premium Hero Section"
     >
       {/* Background Video with Premium Effects */}
@@ -75,7 +75,7 @@ export default function PremiumHero() {
           className="space-y-6 sm:space-y-8 h-full flex flex-col justify-center"
         >
           {/* Trust Tagline with Premium Animation */}
-          <motion.div variants={item} className="inline-block">
+          <motion.div variants={item} className="inline-block mb-6">
             <motion.span
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -88,8 +88,8 @@ export default function PremiumHero() {
 
           {/* Main Headline */}
           <motion.div variants={item} className="space-y-3 sm:space-y-4">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-white leading-tight tracking-tight">
-              <span className="block">
+            <h1 className="text-lg md:text-2xl lg:text-3xl xl:text-4xl font-extrabold text-white leading-tight tracking-tight">
+              <span className="block flex-shrink-0">
                 Trusted and Licensed Operatives Securing
               </span>
 
@@ -101,7 +101,7 @@ export default function PremiumHero() {
 
           {/* Subtitle */}
           <motion.div variants={item} className="max-w-md sm:max-w-lg md:max-w-xl lg:max-w-2xl xl:max-w-3xl mx-auto">
-            <p className="text-sm sm:text-base md:text-lg text-gray-200 max-w-md sm:max-w-lg md:max-w-xl lg:max-w-2xl xl:max-w-3xl mx-auto leading-relaxed font-light">
+            <p className="text-xs sm:text-base md:text-lg text-gray-200 max-w-md sm:max-w-lg md:max-w-xl  xl:max-w-2xl mx-auto leading-relaxed font-light">
               {/* Trusted nationwide security officers delivering proactive protection for retail,
               corporate, construction, healthcare, and public sectors. */}
               Wise-K9 provides a comprehensive range of business security

@@ -15,7 +15,7 @@ export default function TopBar() {
 
           <div className="flex items-center space-x-4 text-sm">
             <div className="flex items-center">
-              <FaWhatsapp className="text-[#ED1C2B] mr-2" />
+              <FaWhatsapp className="text-[#ED1C2B] mr-2 text-lg" />
               <span>WhatsApp: <a href="https://wa.me/447415274698" target="_blank" rel="noopener noreferrer" className="hover:text-[#ED1C2B] transition-colors">+44 7415 274698</a></span>
             </div>
           </div>

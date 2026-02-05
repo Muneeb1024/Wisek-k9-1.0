@@ -29,7 +29,7 @@ export default function Excellence() {
   }
 
   return (
-    <section className="relative py-20 lg:py-28 bg-gradient-to-br from-gray-50 via-white to-gray-50 overflow-hidden">
+    <section className="relative py-16 bg-gradient-to-br from-gray-50 via-white to-gray-50 overflow-hidden">
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
       {/* <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-white to-[#ED1D2B] opacity-20"></div> */}
@@ -90,15 +90,15 @@ export default function Excellence() {
                       <badge.icon className="text-base sm:text-lg" />
                     </div>
                     <div className="min-w-0">
-                      <div className="text-xs sm:text-sm font-bold text-gray-900 truncate">{badge.title}</div>
-                      <div className="text-xs text-gray-600 truncate">{badge.subtitle}</div>
+                      <div className="text-[10px] sm:text-sm font-bold text-gray-900 flex-shrink-0">{badge.title}</div>
+                      <div className="text-[10px] text-gray-600 flex-shrink-0">{badge.subtitle}</div>
                     </div>
                   </motion.div>
                 ))}
               </div>
 
               <Link
-                href="/contact"
+                href="/services"
                 className="group relative inline-flex items-center bg-gradient-to-r from-[#ED1D2B] to-[#c01522] hover:from-[#c01522] hover:to-[#a0101c] text-white font-bold text-sm sm:text-base lg:text-md py-3 sm:py-4 px-6 sm:px-7 lg:px-8 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 overflow-hidden"
               >
                 <span className="relative z-10">
