@@ -74,13 +74,14 @@ export default function PremiumHero() {
           animate="show"
           className="space-y-6 sm:space-y-8 h-full flex flex-col justify-center"
         >
+
           {/* Trust Tagline with Premium Animation */}
           <motion.div variants={item} className="inline-block mb-6">
             <motion.span
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="inline-block px-4 py-1.5 bg-gradient-to-r from-[#ED1D2B] to-[#c01522] text-white text-xs sm:text-sm font-bold tracking-widest uppercase rounded-full shadow-lg"
+              className="inline-block px-4 py-2 bg-gradient-to-r from-[#ED1D2B] to-[#c01522] text-white text-xs sm:text-sm font-bold tracking-widest uppercase rounded-full shadow-lg"
             >
               Security You Can Trust
             </motion.span>
@@ -88,7 +89,7 @@ export default function PremiumHero() {
 
           {/* Main Headline */}
           <motion.div variants={item} className="space-y-3 sm:space-y-4">
-            <h1 className="text-lg md:text-2xl lg:text-3xl xl:text-4xl font-extrabold text-white leading-tight tracking-tight">
+            <h1 className="text-[17px] md:text-2xl lg:text-3xl xl:text-4xl font-extrabold text-white leading-tight tracking-tight">
               <span className="block flex-shrink-0">
                 Trusted and Licensed Operatives Securing
               </span>
@@ -151,7 +152,7 @@ export default function PremiumHero() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center justify-center overflow-hidden rounded-full bg-gradient-to-r from-[#ED1D2B] to-[#c01522] hover:from-[#c01522] hover:to-[#a0101c] px-6 sm:px-8 py-3 sm:py-4 text-sm sm:text-base font-bold text-white shadow-2xl transition-all duration-500 hover:shadow-[#ED1D2B]/50 transform hover:scale-105"
+              className="group relative inline-flex items-center justify-center overflow-hidden rounded-full bg-gradient-to-r from-[#ED1D2B] to-[#c01522] hover:from-[#c01522] hover:to-[#a0101c] px-6 py-3 text-sm sm:text-base font-bold text-white shadow-2xl transition-all duration-500 hover:shadow-[#ED1D2B]/50 transform hover:scale-105"
             >
               <span className="relative z-10">
                 {/* Get Free Security Consultation */}
@@ -175,7 +176,7 @@ export default function PremiumHero() {
 
             <Link
               href="tel:03300434152"
-              className="relative inline-flex items-center justify-center rounded-full border-2 border-white/50 bg-white/10 backdrop-blur-sm px-6 sm:px-8 py-3 sm:py-4 text-sm sm:text-base font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white/20 hover:shadow-xl hover:scale-105 group"
+              className="relative inline-flex items-center justify-center rounded-full border-2 border-white/50 bg-white/10 backdrop-blur-sm px-6  py-3 text-sm sm:text-base font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white/20 hover:shadow-xl hover:scale-105 group"
             >
               <span className="relative z-10">
                 {/* View Our Services */}

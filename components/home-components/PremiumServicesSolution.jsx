@@ -208,7 +208,8 @@ export default function PremiumServicesSolution() {
               <motion.div
                 key={service.id}
                 variants={item}
-                className={`w-full flex-shrink-0 px-2 ${visibleCards === 1 ? 'w-full' : visibleCards === 2 ? 'w-1/2' : 'w-1/3'}`}
+                className="w-full flex-shrink-0 px-2"
+                style={{ width: `${100 / visibleCards}%` }}
               >
                 <div className="service-card group relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#ED1D2B]/30 h-full">
                   {/* Image with overlay */}
