@@ -3,9 +3,11 @@ import TopBar from "../components/common-components/TopBar";
 import Header from "../components/common-components/Header";
 import Footer from "../components/common-components/Footer";
 
+
 export const metadata = {
   title: "Security Service | Certified SIA Security Licence Guards",
-  description: "Security service with SIA security licence certified guards and security guard services. 24/7 patrols, rapid incident response.",
+  description:
+    "Security service with SIA security licence certified guards and security guard services. 24/7 patrols, rapid incident response.",
 };
 
 export default function RootLayout({ children }) {
@@ -55,6 +57,11 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
         />
+        {/* <script
+          src="https://cdn.commoninja.com/sdk/latest/commonninja.js"
+          defer
+          async
+        /> */}
       </head>
       <body>
         <TopBar />

@@ -1,6 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
-import { usePathname } from 'next/navigation';
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -63,14 +63,14 @@ export default function NewHeader() {
 
   const servicesDropdown = [
     {
+      href: "/services/canine-security",
+      label: "Canine Security",
+      icon: FaDog,
+    },
+    {
       href: "/services/manned-guards",
       label: "Manned Guarding",
       icon: FaShieldAlt,
-    },
-    {
-      href: "/services/event-security",
-      label: "Event Security",
-      icon: FaUsers,
     },
     {
       href: "/services/construction-security",
@@ -78,16 +78,18 @@ export default function NewHeader() {
       icon: FaHardHat,
     },
     {
+      href: "/services/event-security",
+      label: "Event Security",
+      icon: FaUsers,
+    },
+
+    { href: "/services/mobile-patrols", label: "Mobile Patrols", icon: FaCar },
+    {
       href: "/services/temporary-staff",
       label: "Temporary Staff Support",
       icon: FaUserTie,
     },
-    {
-      href: "/services/canine-security",
-      label: "Canine Security",
-      icon: FaDog,
-    },
-    { href: "/services/mobile-patrols", label: "Mobile Patrols", icon: FaCar },
+
     {
       href: "/services/cleaning-staffing",
       label: "Cleaning & Staffing",
@@ -127,26 +129,97 @@ export default function NewHeader() {
     { href: "/cities/york", label: "York", icon: FaBuilding },
   ];
 
-
   const sectorsDropdown = [
-    { href: "/sectors/construction-security", label: "Construction Security", icon: FaHardHat },
-    { href: "/sectors/warehouse-security", label: "Warehouse Security", icon: FaBuilding },
-    { href: "/sectors/retail-security", label: "Retail Security", icon: FaBuilding },
-    { href: "/sectors/student-accommodation-security", label: "Student Accommodation Security", icon: FaBuilding },
-    { href: "/sectors/gatehouse-security", label: "Gatehouse Security", icon: FaBuilding },
-    { href: "/sectors/hotel-security", label: "Hotel Security", icon: FaBuilding },
-    { href: "/sectors/care-home-security", label: "Care Home Security", icon: FaBuilding },
-    { href: "/sectors/airport-security", label: "Airport Security", icon: FaBuilding },
-    { href: "/sectors/concierge-security", label: "Concierge Security", icon: FaBuilding },
-    { href: "/sectors/university-security", label: "University Security", icon: FaBuilding },
-    { href: "/sectors/holiday-park-security", label: "Holiday Park Security", icon: FaBuilding },
-    { href: "/sectors/car-park-security", label: "Car Park Security", icon: FaBuilding },
-    { href: "/sectors/public-sector-security", label: "Public Sector Security", icon: FaBuilding },
-    { href: "/sectors/leisure-services-security", label: "Leisure Services Security", icon: FaBuilding },
-    { href: "/sectors/business-park-security", label: "Business Park Security", icon: FaBuilding },
-    { href: "/sectors/factory-security", label: "Factory Security", icon: FaBuilding },
-    { href: "/sectors/vacant-property-security", label: "Vacant Property Security", icon: FaBuilding },
-    { href: "/sectors/logistics-security", label: "Logistics Security", icon: FaBuilding },
+    {
+      href: "/sectors/construction-security",
+      label: "Construction Security",
+      icon: FaHardHat,
+    },
+    {
+      href: "/sectors/warehouse-security",
+      label: "Warehouse Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/retail-security",
+      label: "Retail Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/student-accommodation-security",
+      label: "Student Accommodation Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/gatehouse-security",
+      label: "Gatehouse Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/hotel-security",
+      label: "Hotel Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/care-home-security",
+      label: "Care Home Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/airport-security",
+      label: "Airport Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/concierge-security",
+      label: "Concierge Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/university-security",
+      label: "University Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/holiday-park-security",
+      label: "Holiday Park Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/car-park-security",
+      label: "Car Park Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/public-sector-security",
+      label: "Public Sector Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/leisure-services-security",
+      label: "Leisure Services Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/business-park-security",
+      label: "Business Park Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/factory-security",
+      label: "Factory Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/vacant-property-security",
+      label: "Vacant Property Security",
+      icon: FaBuilding,
+    },
+    {
+      href: "/sectors/logistics-security",
+      label: "Logistics Security",
+      icon: FaBuilding,
+    },
   ];
 
   const moreDropdown = [
@@ -221,7 +294,7 @@ export default function NewHeader() {
                       key={item.href}
                       href={item.href}
                       className={`group relative px-4 py-2 text-sm font-bold transition-all ${
-                        isActive ? 'text-[#ED1C2A]' : 'hover:text-[#ED1C2A]'
+                        isActive ? "text-[#ED1C2A]" : "hover:text-[#ED1C2A]"
                       }`}
                     >
                       <div className="flex flex-col items-center">
@@ -230,9 +303,11 @@ export default function NewHeader() {
                           {item.label}
                         </span>
                       </div>
-                      <span className={`absolute bottom-0 left-0 w-full h-0.5 bg-[#ED1C2A] transform ${
-                        isActive ? 'scale-x-100' : 'scale-x-0'
-                      } group-hover:scale-x-100 transition-transform origin-left`} />
+                      <span
+                        className={`absolute bottom-0 left-0 w-full h-0.5 bg-[#ED1C2A] transform ${
+                          isActive ? "scale-x-100" : "scale-x-0"
+                        } group-hover:scale-x-100 transition-transform origin-left`}
+                      />
                     </Link>
                   );
                 })}
@@ -242,23 +317,30 @@ export default function NewHeader() {
                   <Link href={"/services"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
-                        pathname === '/services' || pathname.startsWith('/services/')
-                          ? 'text-[#ED1C2A]'
-                          : 'hover:text-[#ED1C2A]'
+                        pathname === "/services" ||
+                        pathname.startsWith("/services/")
+                          ? "text-[#ED1C2A]"
+                          : "hover:text-[#ED1C2A]"
                       }`}
                       onMouseEnter={() => setOpenServices(true)}
                       onMouseLeave={() => setOpenServices(false)}
                     >
-                      <FaConciergeBell className={`mb-1 text-lg transition-colors ${
-                        pathname === '/services' || pathname.startsWith('/services/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`} />
-                      <span className={`flex items-center transition-colors ${
-                        pathname === '/services' || pathname.startsWith('/services/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`}>
+                      <FaConciergeBell
+                        className={`mb-1 text-lg transition-colors ${
+                          pathname === "/services" ||
+                          pathname.startsWith("/services/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      />
+                      <span
+                        className={`flex items-center transition-colors ${
+                          pathname === "/services" ||
+                          pathname.startsWith("/services/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      >
                         Services
                         <FaChevronDown className="ml-1 text-xs transition-transform group-hover:rotate-180" />
                       </span>
@@ -299,23 +381,30 @@ export default function NewHeader() {
                   <Link href={"/sectors"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
-                        pathname === '/sectors' || pathname.startsWith('/sectors/')
-                          ? 'text-[#ED1C2A]'
-                          : 'hover:text-[#ED1C2A]'
+                        pathname === "/sectors" ||
+                        pathname.startsWith("/sectors/")
+                          ? "text-[#ED1C2A]"
+                          : "hover:text-[#ED1C2A]"
                       }`}
                       onMouseEnter={() => setOpenSectors(true)}
                       onMouseLeave={() => setOpenSectors(false)}
                     >
-                      <FaBuilding className={`mb-1 text-lg transition-colors ${
-                        pathname === '/sectors' || pathname.startsWith('/sectors/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`} />
-                      <span className={`flex items-center transition-colors ${
-                        pathname === '/sectors' || pathname.startsWith('/sectors/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`}>
+                      <FaBuilding
+                        className={`mb-1 text-lg transition-colors ${
+                          pathname === "/sectors" ||
+                          pathname.startsWith("/sectors/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      />
+                      <span
+                        className={`flex items-center transition-colors ${
+                          pathname === "/sectors" ||
+                          pathname.startsWith("/sectors/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      >
                         Sectors
                         <FaChevronDown className="ml-1 text-xs transition-transform group-hover:rotate-180" />
                       </span>
@@ -356,23 +445,30 @@ export default function NewHeader() {
                   <Link href={"/regions"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
-                        pathname === '/regions' || pathname.startsWith('/regions/')
-                          ? 'text-[#ED1C2A]'
-                          : 'hover:text-[#ED1C2A]'
+                        pathname === "/regions" ||
+                        pathname.startsWith("/regions/")
+                          ? "text-[#ED1C2A]"
+                          : "hover:text-[#ED1C2A]"
                       }`}
                       onMouseEnter={() => setOpenRegions(true)}
                       onMouseLeave={() => setOpenRegions(false)}
                     >
-                      <FaMapMarkedAlt className={`mb-1 text-lg transition-colors ${
-                        pathname === '/regions' || pathname.startsWith('/regions/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`} />
-                      <span className={`flex items-center transition-colors ${
-                        pathname === '/regions' || pathname.startsWith('/regions/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`}>
+                      <FaMapMarkedAlt
+                        className={`mb-1 text-lg transition-colors ${
+                          pathname === "/regions" ||
+                          pathname.startsWith("/regions/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      />
+                      <span
+                        className={`flex items-center transition-colors ${
+                          pathname === "/regions" ||
+                          pathname.startsWith("/regions/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      >
                         Regions
                         <FaChevronDown className="ml-1 text-xs transition-transform group-hover:rotate-180" />
                       </span>
@@ -412,23 +508,30 @@ export default function NewHeader() {
                   <Link href={"/cities"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
-                        pathname === '/cities' || pathname.startsWith('/cities/')
-                          ? 'text-[#ED1C2A]'
-                          : 'hover:text-[#ED1C2A]'
+                        pathname === "/cities" ||
+                        pathname.startsWith("/cities/")
+                          ? "text-[#ED1C2A]"
+                          : "hover:text-[#ED1C2A]"
                       }`}
                       onMouseEnter={() => setOpenCities(true)}
                       onMouseLeave={() => setOpenCities(false)}
                     >
-                      <FaCity className={`mb-1 text-lg transition-colors ${
-                        pathname === '/cities' || pathname.startsWith('/cities/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`} />
-                      <span className={`flex items-center transition-colors ${
-                        pathname === '/cities' || pathname.startsWith('/cities/')
-                          ? 'text-[#ED1C2A]'
-                          : 'group-hover:text-[#ED1C2A]'
-                      }`}>
+                      <FaCity
+                        className={`mb-1 text-lg transition-colors ${
+                          pathname === "/cities" ||
+                          pathname.startsWith("/cities/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      />
+                      <span
+                        className={`flex items-center transition-colors ${
+                          pathname === "/cities" ||
+                          pathname.startsWith("/cities/")
+                            ? "text-[#ED1C2A]"
+                            : "group-hover:text-[#ED1C2A]"
+                        }`}
+                      >
                         Cities
                         <FaChevronDown className="ml-1 text-xs transition-transform group-hover:rotate-180" />
                       </span>
@@ -468,23 +571,33 @@ export default function NewHeader() {
                 <div className="relative group">
                   <button
                     className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
-                      pathname === '/accreditations' || pathname === '/blogs' || pathname === '/careers'
-                        ? 'text-[#ED1C2A]'
-                        : 'hover:text-[#ED1C2A]'
+                      pathname === "/accreditations" ||
+                      pathname === "/blogs" ||
+                      pathname === "/careers"
+                        ? "text-[#ED1C2A]"
+                        : "hover:text-[#ED1C2A]"
                     }`}
                     onMouseEnter={() => setOpenMore(true)}
                     onMouseLeave={() => setOpenMore(false)}
                   >
-                    <FaEllipsisH className={`mb-1 text-lg transition-colors ${
-                      pathname === '/accreditations' || pathname === '/blogs' || pathname === '/careers'
-                        ? 'text-[#ED1C2A]'
-                        : 'group-hover:text-[#ED1C2A]'
-                    }`} />
-                    <span className={`flex items-center transition-colors ${
-                      pathname === '/accreditations' || pathname === '/blogs' || pathname === '/careers'
-                        ? 'text-[#ED1C2A]'
-                        : 'group-hover:text-[#ED1C2A]'
-                    }`}>
+                    <FaEllipsisH
+                      className={`mb-1 text-lg transition-colors ${
+                        pathname === "/accreditations" ||
+                        pathname === "/blogs" ||
+                        pathname === "/careers"
+                          ? "text-[#ED1C2A]"
+                          : "group-hover:text-[#ED1C2A]"
+                      }`}
+                    />
+                    <span
+                      className={`flex items-center transition-colors ${
+                        pathname === "/accreditations" ||
+                        pathname === "/blogs" ||
+                        pathname === "/careers"
+                          ? "text-[#ED1C2A]"
+                          : "group-hover:text-[#ED1C2A]"
+                      }`}
+                    >
                       More
                       <FaChevronDown className="ml-1 text-xs transition-transform group-hover:rotate-180" />
                     </span>
@@ -583,7 +696,7 @@ export default function NewHeader() {
                   href={item.href}
                   onClick={() => setMobileMenuOpen(false)}
                   className={`flex items-center space-x-4 text-lg font-semibold transition-colors group ${
-                    isActive ? 'text-[#ED1C2A]' : 'hover:text-[#ED1C2A]'
+                    isActive ? "text-[#ED1C2A]" : "hover:text-[#ED1C2A]"
                   }`}
                 >
                   <Icon className="text-2xl group-hover:scale-110 transition-transform" />
@@ -597,17 +710,20 @@ export default function NewHeader() {
               <button
                 onClick={() => setOpenServices(!openServices)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
-                  pathname === '/services' || pathname.startsWith('/services/')
-                    ? 'text-[#ED1C2A]'
-                    : 'hover:text-[#ED1C2A]'
+                  pathname === "/services" || pathname.startsWith("/services/")
+                    ? "text-[#ED1C2A]"
+                    : "hover:text-[#ED1C2A]"
                 }`}
               >
                 <div className="flex items-center space-x-4">
-                  <FaConciergeBell className={`text-2xl ${
-                    pathname === '/services' || pathname.startsWith('/services/')
-                      ? 'text-[#ED1C2A]'
-                      : ''
-                  }`} />
+                  <FaConciergeBell
+                    className={`text-2xl ${
+                      pathname === "/services" ||
+                      pathname.startsWith("/services/")
+                        ? "text-[#ED1C2A]"
+                        : ""
+                    }`}
+                  />
                   <span>Services</span>
                 </div>
                 <FaChevronDown
@@ -642,17 +758,20 @@ export default function NewHeader() {
               <button
                 onClick={() => setOpenSectors(!openSectors)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
-                  pathname === '/sectors' || pathname.startsWith('/sectors/')
-                    ? 'text-[#ED1C2A]'
-                    : 'hover:text-[#ED1C2A]'
+                  pathname === "/sectors" || pathname.startsWith("/sectors/")
+                    ? "text-[#ED1C2A]"
+                    : "hover:text-[#ED1C2A]"
                 }`}
               >
                 <div className="flex items-center space-x-4">
-                  <FaBuilding className={`text-2xl ${
-                    pathname === '/sectors' || pathname.startsWith('/sectors/')
-                      ? 'text-[#ED1C2A]'
-                      : ''
-                  }`} />
+                  <FaBuilding
+                    className={`text-2xl ${
+                      pathname === "/sectors" ||
+                      pathname.startsWith("/sectors/")
+                        ? "text-[#ED1C2A]"
+                        : ""
+                    }`}
+                  />
                   <span>Sectors</span>
                 </div>
                 <FaChevronDown
@@ -687,17 +806,20 @@ export default function NewHeader() {
               <button
                 onClick={() => setOpenRegions(!openRegions)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
-                  pathname === '/regions' || pathname.startsWith('/regions/')
-                    ? 'text-[#ED1C2A]'
-                    : 'hover:text-[#ED1C2A]'
+                  pathname === "/regions" || pathname.startsWith("/regions/")
+                    ? "text-[#ED1C2A]"
+                    : "hover:text-[#ED1C2A]"
                 }`}
               >
                 <div className="flex items-center space-x-4">
-                  <FaMapMarkedAlt className={`text-2xl ${
-                    pathname === '/regions' || pathname.startsWith('/regions/')
-                      ? 'text-[#ED1C2A]'
-                      : ''
-                  }`} />
+                  <FaMapMarkedAlt
+                    className={`text-2xl ${
+                      pathname === "/regions" ||
+                      pathname.startsWith("/regions/")
+                        ? "text-[#ED1C2A]"
+                        : ""
+                    }`}
+                  />
                   <span>Regions</span>
                 </div>
                 <FaChevronDown
@@ -732,17 +854,19 @@ export default function NewHeader() {
               <button
                 onClick={() => setOpenCities(!openCities)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
-                  pathname === '/cities' || pathname.startsWith('/cities/')
-                    ? 'text-[#ED1C2A]'
-                    : 'hover:text-[#ED1C2A]'
+                  pathname === "/cities" || pathname.startsWith("/cities/")
+                    ? "text-[#ED1C2A]"
+                    : "hover:text-[#ED1C2A]"
                 }`}
               >
                 <div className="flex items-center space-x-4">
-                  <FaCity className={`text-2xl ${
-                    pathname === '/cities' || pathname.startsWith('/cities/')
-                      ? 'text-[#ED1C2A]'
-                      : ''
-                  }`} />
+                  <FaCity
+                    className={`text-2xl ${
+                      pathname === "/cities" || pathname.startsWith("/cities/")
+                        ? "text-[#ED1C2A]"
+                        : ""
+                    }`}
+                  />
                   <span>Cities</span>
                 </div>
                 <FaChevronDown
@@ -777,17 +901,23 @@ export default function NewHeader() {
               <button
                 onClick={() => setOpenMore(!openMore)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
-                  pathname === '/accreditations' || pathname === '/blogs' || pathname === '/careers'
-                    ? 'text-[#ED1C2A]'
-                    : 'hover:text-[#ED1C2A]'
+                  pathname === "/accreditations" ||
+                  pathname === "/blogs" ||
+                  pathname === "/careers"
+                    ? "text-[#ED1C2A]"
+                    : "hover:text-[#ED1C2A]"
                 }`}
               >
                 <div className="flex items-center space-x-4">
-                  <FaEllipsisH className={`text-2xl ${
-                    pathname === '/accreditations' || pathname === '/blogs' || pathname === '/careers'
-                      ? 'text-[#ED1C2A]'
-                      : ''
-                  }`} />
+                  <FaEllipsisH
+                    className={`text-2xl ${
+                      pathname === "/accreditations" ||
+                      pathname === "/blogs" ||
+                      pathname === "/careers"
+                        ? "text-[#ED1C2A]"
+                        : ""
+                    }`}
+                  />
                   <span>More</span>
                 </div>
                 <FaChevronDown
@@ -846,7 +976,9 @@ export default function NewHeader() {
                 className={`flex flex-col items-center justify-center py-2 transition-colors group ${
                   scrolled ? "text-gray-200" : "text-gray-200"
                 } ${
-                  pathname === item.href ? "text-[#ED1C2A]" : "hover:text-[#ED1C2A]"
+                  pathname === item.href
+                    ? "text-[#ED1C2A]"
+                    : "hover:text-[#ED1C2A]"
                 }`}
               >
                 <Icon className="text-xl mb-1 group-hover:scale-110 transition-transform" />

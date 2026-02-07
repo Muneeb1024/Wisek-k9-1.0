@@ -13,7 +13,7 @@ import MainServicesNew from "../components/common-components/Service";
 import PremiumWhyChooseUsLight from "../components/common-components/PremiumWhyChooseUsLight";
 import PremiumAboutCTALight from "../components/common-components/AboutCTALight";
 import Testimonials from "../components/common-components/Testimonials";
-import GlimpseOfInstagram from "../components/home-components/GlimpseOfInstagram";
+import GlimpseOfInstagram from "../components/home-components/GlimpseOfInstagramscopy";
 export default function Home() {
   return (
     <>

@@ -6,8 +6,18 @@ import Image from "next/image";
 
 export default function PremiumServicesSolution() {
   const services = [
-    {
+     {
       id: 1,
+      title: "Canine Security",
+      image: "/services/canine.jpg",
+      description:
+        "Trained security dogs handled by SIA-licensed personnel, operating under NASDU-recognised standards.",
+      ctaText: "Learn More",
+      link: "/services/canine-security",
+    },
+
+    {
+      id: 2,
       title: "Manned Guarding",
       image: "/services/guards.jpg",
       description:
@@ -15,16 +25,7 @@ export default function PremiumServicesSolution() {
       ctaText: "Secure Your Premises",
       link: "/services/manned-guards",
     },
-    {
-      id: 2,
-      title: "Event Security",
-      image: "/services/event-security.jpg",
-      description:
-        "Licensed security personnel supporting crowd control, access management, and on-site safety for events, festivals, and temporary venues.",
-      ctaText: "Secure Your Event",
-      link: "/services/event-security",
-    },
-    {
+     {
       id: 3,
       title: "Construction Security",
       image: "/services/construction-security.jpg",
@@ -35,6 +36,25 @@ export default function PremiumServicesSolution() {
     },
     {
       id: 4,
+      title: "Event Security",
+      image: "/services/event-security.jpg",
+      description:
+        "Licensed security personnel supporting crowd control, access management, and on-site safety for events, festivals, and temporary venues.",
+      ctaText: "Secure Your Event",
+      link: "/services/event-security",
+    },
+     {
+      id: 5,
+      title: "Mobile Patrols",
+      image: "/services/mobile-patrol.jpg",
+      description:
+        "Mobile security patrols delivering scheduled and responsive site checks across multiple locations.",
+      ctaText: "Get Protected",
+      link: "/services/mobile-patrols",
+    },
+   
+    {
+      id: 6,
       title: "Temporary Staff Support",
       image: "/services/temporary-staff.jpg",
       description:
@@ -43,26 +63,7 @@ export default function PremiumServicesSolution() {
       link: "/services/temporary-staff",
     },
 
-    {
-      id: 5,
-      title: "Canine Security",
-      image: "/services/canine.jpg",
-      description:
-        "Trained security dogs handled by SIA-licensed personnel, operating under NASDU-recognised standards.",
-      ctaText: "Learn More",
-      link: "/services/canine-security",
-    },
-
-    {
-      id: 6,
-      title: "Mobile Patrols",
-      image: "/services/mobile-patrol.jpg",
-      description:
-        "Mobile security patrols delivering scheduled and responsive site checks across multiple locations.",
-      ctaText: "Get Protected",
-      link: "/services/mobile-patrols",
-    },
-
+  
     {
       id: 7,
       title: "Cleaning & Staffing",

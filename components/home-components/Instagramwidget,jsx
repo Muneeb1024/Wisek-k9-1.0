@@ -1,0 +1,20 @@
+'use client';
+
+import Script from 'next/script';
+import type { JSX } from 'react';
+
+export default function InstagramWidget(): JSX.Element {
+  return (
+    <>
+      <Script
+        src="https://cdn.commoninja.com/sdk/latest/commonninja.js"
+        strategy="afterInteractive"
+      />
+
+      <div
+        className="commonninja_component pid-89ec07aa-a491-45df-95ca-ad961338b2b1 w-full"
+        style={{ minHeight: '600px' }}
+      />
+    </>
+  );
+}
