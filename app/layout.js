@@ -3,7 +3,6 @@ import TopBar from "../components/common-components/TopBar";
 import Header from "../components/common-components/Header";
 import Footer from "../components/common-components/Footer";
 
-
 export const metadata = {
   title: "Security Service | Certified SIA Security Licence Guards",
   description:

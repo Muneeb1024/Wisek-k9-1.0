@@ -7,6 +7,7 @@ import {
   FaInstagram,
   FaLinkedinIn,
   FaPhone,
+  FaPhoneAlt,
   FaWhatsapp,
   FaEnvelope,
   FaMapMarkerAlt,
@@ -114,7 +115,7 @@ export default function Footer() {
                 href="tel:03300434152"
                 className="flex items-center gap-3 group hover:translate-x-1 transition-transform duration-300"
               >
-                <FaPhone className="text-white text-lg flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <FaPhoneAlt className="text-white text-lg flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
                 <span className="text-sm text-gray-300 group-hover:text-white transition-colors duration-300">
                   0330 043 4152
                 </span>
@@ -176,7 +177,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link
-                    href="/about"
+                    href="/about-us"
                     className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
                   >
                     About Us

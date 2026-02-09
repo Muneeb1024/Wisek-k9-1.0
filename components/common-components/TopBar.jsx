@@ -1,4 +1,4 @@
-import { FaPhone, FaWhatsapp, FaEnvelope } from 'react-icons/fa';
+import {  FaPhoneAlt, FaWhatsapp, FaEnvelope } from 'react-icons/fa';
 
 export default function TopBar() {
 
@@ -8,7 +8,8 @@ export default function TopBar() {
         <div className="hidden md:flex justify-between items-center">
           <div className="flex items-center space-x-4 text-sm">
             <div className="flex items-center">
-              <FaPhone className="text-[#ED1C2B] mr-2" />
+  
+              <FaPhoneAlt className="text-[#ED1C2B] mr-2" />
               <span>Phone No: <a href="tel:03300434152" className="hover:text-[#ED1C2B] transition-colors">0330 043 4152</a></span>
             </div>
           </div>

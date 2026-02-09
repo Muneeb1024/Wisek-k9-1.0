@@ -57,7 +57,7 @@ export default function NewHeader() {
 
   const navItems = [
     { href: "/", label: "Home", icon: FaHome },
-    { href: "/about", label: "About", icon: FaInfoCircle },
+    { href: "/about-us", label: "About", icon: FaInfoCircle },
     { href: "/contact", label: "Contact", icon: FaEnvelope },
   ];
 
@@ -231,7 +231,7 @@ export default function NewHeader() {
   // Mobile bottom navigation items
   const bottomNavItems = [
     { href: "/", label: "Home", icon: FaHome },
-    { href: "/about", label: "About", icon: FaInfoCircle },
+    { href: "/about-us", label: "About", icon: FaInfoCircle },
     { href: "/contact", label: "Contact", icon: FaEnvelope },
     { href: "/services", label: "Services", icon: FaConciergeBell },
     { href: "/sectors", label: "Sectors", icon: FaBuilding },
