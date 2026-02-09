@@ -8,6 +8,8 @@ import ClientSuccess from "../../components/common-components/ClientSuccess";
 import AboutFaqSection from "../../components/about-components/AboutFaqSection";
 import MapAndContact from "../../components/common-components/MapAndContact";
 import OurCommitment from "../../components/about-components/OurCommitment";
+import SectorsWeCover from "../../components/home-components/SectorsWeCover";
+import GlimpseOfInstagram from "../../components/common-components/GlimpseOfInstagram";
 
 export default function AboutPage() {
   return (
@@ -19,7 +21,9 @@ export default function AboutPage() {
         <OurCommitment/>
         <PremiumServicesSolution/>
         <Accreditation/>
+        <SectorsWeCover/>
         <WhyChooseUs />
+        <GlimpseOfInstagram/>
         <ClientSuccess/>
         <AboutFaqSection/>
         <MapAndContact/>
