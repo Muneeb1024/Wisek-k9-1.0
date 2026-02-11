@@ -10,6 +10,7 @@ import MapAndContact from "../../components/common-components/MapAndContact";
 import OurCommitment from "../../components/about-components/OurCommitment";
 import SectorsWeCover from "../../components/home-components/SectorsWeCover";
 import GlimpseOfInstagram from "../../components/common-components/GlimpseOfInstagram";
+// import ContactForm from "../../components/Contactform";
 
 export default function AboutPage() {
   return (
@@ -27,6 +28,7 @@ export default function AboutPage() {
         <ClientSuccess/>
         <AboutFaqSection/>
         <MapAndContact/>
+        {/* <ContactForm/> */}
       </main>
     </>
   );

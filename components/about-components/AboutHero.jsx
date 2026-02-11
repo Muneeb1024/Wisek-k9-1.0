@@ -77,6 +77,7 @@ export default function AboutHero() {
             SIA-Licensed Security Experts
           </p>
 
+
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">

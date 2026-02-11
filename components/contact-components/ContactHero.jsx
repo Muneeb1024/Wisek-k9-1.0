@@ -1,7 +1,8 @@
 import Link from 'next/link';
-import { FaPhone, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 
 export default function ContactHero() {
+
   return (
     <section 
       className="relative w-full h-[70vh] flex items-center justify-center overflow-hidden"
@@ -35,37 +36,36 @@ export default function ContactHero() {
       <div className="relative z-10 w-full max-w-6xl mx-auto px-4">
         <div className="space-y-6 text-center">
           {/* Contact Information */}
-          <div className="flex flex-wrap justify-center gap-8 mb-6">
-            <div className="flex items-center text-white/90 text-sm">
-              <FaPhone className="text-[#ED1D2B] mr-2" /> 0330 043 4152
+          <div className="flex flex-wrap justify-center gap-3 sm:gap-6 mb-6">
+            <div className="flex items-center text-white/90 text-[10px] sm:text-xs md:text-sm whitespace-nowrap">
+              <FaPhoneAlt className="text-[#ED1D2B] mr-1 text-[10px] sm:text-xs" /> 0330 043 4152
             </div>
-            <div className="flex items-center text-white/90 text-sm">
-              <FaEnvelope className="text-[#ED1D2B] mr-2" /> info@wisek9.co.uk
+            <div className="flex items-center text-white/90 text-[10px] sm:text-xs md:text-sm whitespace-nowrap">
+              <FaEnvelope className="text-[#ED1D2B] mr-1 text-[10px] sm:text-xs" /> info@wisek9.co.uk
             </div>
-            <div className="flex items-center text-white/90 text-sm">
-              <FaMapMarkerAlt className="text-[#ED1D2B] mr-2" /> UK Wide Coverage
+            <div className="flex items-center text-white/90 text-[10px] sm:text-xs md:text-sm whitespace-nowrap">
+              <FaMapMarkerAlt className="text-[#ED1D2B] mr-1 text-[10px] sm:text-xs" /> UK Wide Coverage
             </div>
           </div>
 
           {/* Main Heading */}
-          <h1 
-            className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight"
+          <h1
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight"
           >
-            Contact <span className="text-[#ED1D2B]">Wise-K9</span>
+            Get in Touch <span className="text-[#ED1D2B]">with Wise-K9</span>
           </h1>
 
           {/* Subheading */}
-          <p 
-            className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed"
+          <p
+            className="text-xs md:text-lg text-white max-w-3xl mx-auto leading-relaxed"
           >
-            Get in Touch with Our Security Experts
+            Speak to Wise-K9 for Security Services You Can Trust
           </p>
 
           {/* Description */}
-          <div className="max-w-4xl mx-auto">
-            <p className="text-white/90 text-base md:text-lg">
-              Have questions about our security services? Reach out to our team for a free consultation. 
-              We're available 24/7 to discuss your security needs.
+          <div className="max-w-4xl mx-auto px-2">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base">
+              Have questions about our security services? Contact our team for a free consultation. We're available 24/7 to discuss your security requirements.
             </p>
           </div>
 
@@ -75,10 +75,10 @@ export default function ContactHero() {
               href="tel:03300434152"
               className="px-8 py-3 bg-[#ED1D2B] hover:bg-[#c01522] text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2"
             >
-              <FaPhone /> Call Us Now
+              <FaPhoneAlt /> Call Us Now
             </Link>
             <Link
-              href="/contact"
+              href="/contact-us"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2"
             >
               <FaEnvelope /> Send Message

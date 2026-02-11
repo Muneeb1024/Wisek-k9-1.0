@@ -44,7 +44,7 @@ const MissionSection = () => {
       title: 'Our Mission',
       content: (
         <p className="text-white text-base md:text-lg lg:text-xl leading-relaxed">
-          Wise-K9’s core mission is to deliver reliable, high-performance manned guarding and canine security services, enabling businesses to maintain secure, compliant, and disruption-free construction sites and events across the UK. 
+          Wise-K9’s core mission is to deliver reliable, high-performance manned guarding and canine security services, enabling businesses to maintain secure, compliant, and disruption-free construction sites and events across the UK.
 Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust environments where projects advance seamlessly and events proceed without incident, supported by proactive patrols, access controls, fencing, alarms, and 24/7 control room oversight.
 
         </p>
@@ -87,29 +87,32 @@ Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust 
   };
 
   return (
-    <div className="relative min-h-64 w-full bg-gradient-to-br from-[#ED1C2A] via-[#d32f2f] to-[#b71c1c] overflow-hidden">
-      {/* Decorative background elements */}
-      <div className="absolute top-10 right-10 md:top-20 md:right-20">
-        <div className="border-2 border-[#ED1C2A]/40 px-4 py-2 md:px-6 md:py-3 text-[#ED1C2A]/60 text-sm md:text-base lg:text-lg font-semibold tracking-wider">
-          SECURITY
-        </div>
+    <section
+      className="relative w-full min-h-[70vh] flex items-center justify-center overflow-hidden"
+      aria-label="Our Commitment Section"
+    >
+      {/* Background Image with Overlay */}
+      <div className="absolute inset-0 z-0">
+         <div
+           className="w-full h-full bg-cover bg-center"
+           style={{ backgroundImage: "url('/common/customSecurity.jpg')" }}
+         />
+         <div className="absolute inset-0 bg-gradient-to-br from-[#ED1D2B]/80 via-black/70 to-[#ED1D2B]/80"></div>       
       </div>
 
-      {/* Abstract shapes for background decoration */}
-      <div className="absolute bottom-0 right-0 w-1/2 h-1/2 opacity-20">
-        <div className="absolute bottom-20 right-40 w-64 h-64 bg-[#ED1C2A]/20 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-[#ED1C2A]/10 rounded-full blur-3xl"></div>
-      </div>
+      {/* Static Background Elements */}
+      <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-[#ED1D2B]/5 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-white/5 rounded-full blur-3xl"></div>
 
       {/* Main content container */}
-      <div className="relative z-10 container mx-auto px-4 py-12 md:py-20 lg:py-24">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-4 py-12 md:py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Left side - Tabs */}
-          <div className="flex flex-col md:flex-col lg:flex-row lg:flex-wrap gap-4">
+          <div className="flex flex-col gap-4">
             {/* Our Commitment Tab */}
             <button
               onClick={() => handleTabClick('commitment')}
-              className={`group flex-1 min-w-[200px] flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
+              className={`group flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
                 activeTab === 'commitment'
                   ? 'bg-[#ED1C2A] text-white shadow-lg hover:shadow-xl scale-[1.02]'
                   : 'bg-white/10 text-white hover:bg-white/20 hover:scale-[1.02] border border-white/20'
@@ -126,7 +129,7 @@ Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust 
             {/* Policies Tab */}
             <button
               onClick={() => handleTabClick('policies')}
-              className={`group flex-1 min-w-[200px] flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
+              className={`group flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
                 activeTab === 'policies'
                   ? 'bg-[#ED1C2A] text-white shadow-lg hover:shadow-xl scale-[1.02]'
                   : 'bg-white/10 text-white hover:bg-white/20 hover:scale-[1.02] border border-white/20'
@@ -143,7 +146,7 @@ Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust 
             {/* Vision Tab */}
             <button
               onClick={() => handleTabClick('vision')}
-              className={`group flex-1 min-w-[200px] flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
+              className={`group flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
                 activeTab === 'vision'
                   ? 'bg-[#ED1C2A] text-white shadow-lg hover:shadow-xl scale-[1.02]'
                   : 'bg-white/10 text-white hover:bg-white/20 hover:scale-[1.02] border border-white/20'
@@ -160,7 +163,7 @@ Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust 
             {/* Mission Tab */}
             <button
               onClick={() => handleTabClick('mission')}
-              className={`group flex-1 min-w-[200px] flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
+              className={`group flex items-center justify-between px-6 py-4 md:px-8 md:py-5 rounded-xl text-base md:text-lg lg:text-xl font-bold transition-all duration-300 ${
                 activeTab === 'mission'
                   ? 'bg-[#ED1C2A] text-white shadow-lg hover:shadow-xl scale-[1.02]'
                   : 'bg-white/10 text-white hover:bg-white/20 hover:scale-[1.02] border border-white/20'
@@ -176,18 +179,7 @@ Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust 
           </div>
 
           {/* Right side container with background image */}
-          <div 
-            className="relative overflow-hidden rounded-2xl min-h-[300px] md:min-h-[400px]"
-            style={{
-              backgroundImage: `url('/services/temporary-staff.jpg')`,
-              backgroundSize: 'cover',
-              backgroundPosition: 'center',
-              backgroundRepeat: 'no-repeat'
-            }}
-          >
-            {/* Overlay for the right section to maintain text readability */}
-            <div className="absolute inset-0 bg-[#ED1C2A]/70 backdrop-blur-sm"></div>
-            
+          <div className="relative overflow-hidden rounded-2xl min-h-[300px] md:min-h-[400px]">
             {/* Content stays on top - no card styling */}
             <div
               className="p-6 md:p-8 lg:p-12 min-h-[300px] md:min-h-[400px] flex flex-col justify-center relative z-10"
@@ -204,7 +196,7 @@ Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust 
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

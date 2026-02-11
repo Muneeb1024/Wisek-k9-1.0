@@ -121,7 +121,7 @@ export default function PremiumServicesSolution() {
           {/* <!-- Elfsight Instagram Feed | Untitled Instagram Feed --> */}
           <script src="https://elfsightcdn.com/platform.js" async></script>
           <div
-            class="elfsight-app-005641b6-60b6-4238-b19e-dd199e558624"
+            className="elfsight-app-005641b6-60b6-4238-b19e-dd199e558624"
             data-elfsight-app-lazy
           ></div>
         </motion.div>

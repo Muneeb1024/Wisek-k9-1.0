@@ -36,7 +36,7 @@ export default function NotFound() {
           </Link>
 
           <Link
-            href="/contact"
+            href="/contact-us"
             className="group inline-flex items-center bg-white border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white font-bold text-lg py-4 px-10 rounded-full shadow-xl transition-all duration-500 hover:scale-105"
           >
             <FaEnvelope className="mr-3 text-xl" />

@@ -1,4 +1,4 @@
-import { FaUser, FaEnvelope, FaPhone, FaComment, FaPaperPlane,FaMapMarkerAlt } from 'react-icons/fa';
+import { FaUser, FaEnvelope, FaPhoneAlt, FaComment, FaPaperPlane,FaMapMarkerAlt } from 'react-icons/fa';
 
 export default function ContactFormSection() {
   return (
@@ -6,11 +6,13 @@ export default function ContactFormSection() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Send Us a Message
+            Start the Conversation
           </h2>
           <div className="w-20 h-1 bg-[#ED1D2B] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Have questions about our security services? Fill out the form below and our team will get back to you within 24 hours.
+           Let's talk about security, your ideas, your concerns, and your next steps. We'll provide the expertise to help you move forward with confidence.
+
+
           </p>
         </div>
 
@@ -21,7 +23,7 @@ export default function ContactFormSection() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="relative">
                   <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                    Full Name *
+                    Full Name 
                   </label>
                   <div className="relative">
                     <input
@@ -29,7 +31,7 @@ export default function ContactFormSection() {
                       id="name"
                       name="name"
                       required
-                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors"
+                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-1 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors outline-none"
                       placeholder="Enter your name"
                     />
                     <FaUser className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
@@ -38,7 +40,7 @@ export default function ContactFormSection() {
 
                 <div className="relative">
                   <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                    Email Address *
+                    Email Address 
                   </label>
                   <div className="relative">
                     <input
@@ -46,7 +48,7 @@ export default function ContactFormSection() {
                       id="email"
                       name="email"
                       required
-                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors"
+                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-1 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors outline-none"
                       placeholder="Enter your email"
                     />
                     <FaEnvelope className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
@@ -64,16 +66,16 @@ export default function ContactFormSection() {
                       type="tel"
                       id="phone"
                       name="phone"
-                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors"
+                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-1 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors outline-none"
                       placeholder="Enter your phone"
                     />
-                    <FaPhone className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
+                    <FaPhoneAlt className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
                   </div>
                 </div>
 
                 <div className="relative">
                   <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-2">
-                    Subject *
+                    Subject 
                   </label>
                   <div className="relative">
                     <input
@@ -81,7 +83,7 @@ export default function ContactFormSection() {
                       id="subject"
                       name="subject"
                       required
-                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors"
+                      className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-1 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors outline-none"
                       placeholder="What is this regarding?"
                     />
                     <FaComment className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
@@ -99,7 +101,7 @@ export default function ContactFormSection() {
                     name="message"
                     rows={5}
                     required
-                    className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors resize-vertical"
+                    className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-1 focus:ring-[#ED1D2B] focus:border-[#ED1D2B] transition-colors resize-vertical outline-none"
                     placeholder="Tell us about your security needs..."
                   ></textarea>
                   <FaComment className="absolute left-4 top-4 text-gray-400" />
@@ -125,7 +127,7 @@ export default function ContactFormSection() {
               <div className="space-y-6">
                 <div className="flex items-start">
                   <div className="flex-shrink-0 w-12 h-12 bg-[#ED1D2B]/10 rounded-lg flex items-center justify-center">
-                    <FaPhone className="text-[#ED1D2B] text-xl" />
+                    <FaPhoneAlt className="text-[#ED1D2B] text-xl" />
                   </div>
                   <div className="ml-4">
                     <h4 className="font-semibold text-gray-900">Phone</h4>

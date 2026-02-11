@@ -58,7 +58,7 @@ export default function NewHeader() {
   const navItems = [
     { href: "/", label: "Home", icon: FaHome },
     { href: "/about-us", label: "About", icon: FaInfoCircle },
-    { href: "/contact", label: "Contact", icon: FaEnvelope },
+    { href: "/contact-us", label: "Contact", icon: FaEnvelope },
   ];
 
   const servicesDropdown = [
@@ -232,7 +232,7 @@ export default function NewHeader() {
   const bottomNavItems = [
     { href: "/", label: "Home", icon: FaHome },
     { href: "/about-us", label: "About", icon: FaInfoCircle },
-    { href: "/contact", label: "Contact", icon: FaEnvelope },
+    { href: "/contact-us", label: "Contact", icon: FaEnvelope },
     { href: "/services", label: "Services", icon: FaConciergeBell },
     { href: "/sectors", label: "Sectors", icon: FaBuilding },
   ];
@@ -635,7 +635,7 @@ export default function NewHeader() {
 
               {/* Get a Quote Button - Far Right */}
               <Link
-                href="/contact"
+                href="/contact-us"
                 className="ml-6 px-8 py-3 bg-[#ED1C2A] text-white text-base font-bold rounded-full border-2 border-transparent hover:bg-transparent hover:border-[#ED1C2A] transition-all duration-300"
               >
                 Get a Quote

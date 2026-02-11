@@ -5,7 +5,7 @@ export const metadata = {
     "Learn about our SIA-approved security company in London, offering professional security services, trained guards, and trusted private security solutions.",
 };
 
-export default function RootLayout({ children }) {
+export default function AboutLayout({ children }) {
   return (
     <html lang="en">
       <body>
