@@ -7,7 +7,7 @@ import Link from 'next/link';
 const faqs = [
   {
     id: 1,
-    question: "What's the best way to contact you",
+    question: "What's the best way to contact you?",
     answer: "You can reach us via phone for immediate assistance, email for detailed enquiries, or our online contact form. For urgent security requirements, call us for the fastest response."
   },
   {
