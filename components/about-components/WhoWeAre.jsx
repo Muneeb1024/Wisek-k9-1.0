@@ -12,19 +12,19 @@ export default function WhoWeAre() {
             Who We Are
           </h2>
           <div className="w-24 h-1 bg-[#ED1D2B] mx-auto mb-8"></div>
-          <p className="text-sm sm:text-lg text-gray-700 max-w-4xl mx-auto leading-relaxed">
+          {/* <p className="text-sm sm:text-lg text-gray-700 max-w-4xl mx-auto leading-relaxed">
             At Wise-K9, we pride ourselves on delivering exceptional security
             services tailored to meet the unique needs of each client. Our team
             of highly trained professionals is committed to providing peace of
             mind through reliable, discreet, and effective security solutions.
-          </p>
+          </p> */}
         </div>
 
         {/* Our Story Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center ">
           <div className="rounded-xl overflow-hidden shadow-lg">
             <Image
-              src="/common/coverage.jpg"
+              src="/common/whowe.jpeg"
               alt="Wise-K9 Security Team"
               width={600}
               height={400}

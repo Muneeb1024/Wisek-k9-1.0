@@ -1,8 +1,8 @@
 import NewAboutHero from "../../components/about-components/AboutHero";
+import Accreditation from "../../components/common-components/Accreditation";
 import WhoWeAre from "../../components/about-components/WhoWeAre";
 import HowWeWork from "../../components/about-components/HowWeWork";
 import PremiumServicesSolution from "../../components/common-components/PremiumServicesSolution";
-import Accreditation from "../../components/common-components/Accreditation";
 import WhyChooseUs from "../../components/common-components/WhyChoose";
 import ClientSuccess from "../../components/common-components/ClientSuccess";
 import AboutFaqSection from "../../components/about-components/AboutFaqSection";
@@ -17,16 +17,16 @@ export default function AboutPage() {
     <>
       <main className="overflow-hidden">
         <NewAboutHero />
+        <Accreditation/>
         <WhoWeAre />
         <HowWeWork/>
-        <OurCommitment/>
-        <PremiumServicesSolution/>
-        <Accreditation/>
-        <SectorsWeCover/>
         <WhyChooseUs />
-        <GlimpseOfInstagram/>
         <ClientSuccess/>
+        <PremiumServicesSolution/>
+        <OurCommitment/>
+        <SectorsWeCover/>
         <AboutFaqSection/>
+        <GlimpseOfInstagram/>
         <MapAndContact/>
         {/* <ContactForm/> */}
       </main>

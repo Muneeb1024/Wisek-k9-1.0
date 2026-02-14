@@ -98,7 +98,7 @@ export default function PremiumServicesSolution() {
 
   return (
     <section
-      className="relative py-16 overflow-hidden bg-gradient-to-b from-gray-50 to-white"
+      className="relative pt-16 overflow-hidden bg-gradient-to-b from-gray-50 to-white"
       onMouseEnter={() => setIsAutoPlaying(false)}
       onMouseLeave={() => setIsAutoPlaying(true)}
     >

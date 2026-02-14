@@ -20,11 +20,11 @@ export default function Home() {
       <PremiumServicesSection />
       <SectorsWeCover />
       <WhyChoose />
-      <GlimpseOfInstagram/>
       <PremiumCities />
       <ClientSuccess />
       <FeaturedBlogs />
       <FaqSection />
+      <GlimpseOfInstagram/>
       <Map />
     </>
   );

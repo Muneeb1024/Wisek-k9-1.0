@@ -45,7 +45,7 @@ const MissionSection = () => {
       content: (
         <p className="text-white text-base md:text-lg lg:text-xl leading-relaxed">
           Wise-K9’s core mission is to deliver reliable, high-performance manned guarding and canine security services, enabling businesses to maintain secure, compliant, and disruption-free construction sites and events across the UK.
-Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates robust environments where projects advance seamlessly and events proceed without incident, supported by proactive patrols, access controls, fencing, alarms, and 24/7 control room oversight.
+Leveraging SIA-licensed guards and specialized K9 units, Wise-K9 creates protected environments where projects advance seamlessly and events proceed without incident, supported by proactive patrols, access controls, fencing, alarms, and 24/7 control room oversight.
 
         </p>
       ),
