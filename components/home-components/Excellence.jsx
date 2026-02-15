@@ -133,7 +133,7 @@ export default function Excellence() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
                 
                 {/* Premium Play Button */}
-                <a
+                {/* <a
                   href="https://www.youtube.com/watch?v=G_G8SdXktHg"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -148,7 +148,7 @@ export default function Excellence() {
                       </div>
                     </div>
                   </div>
-                </a>
+                </a> */}
                 
                 {/* Premium corner accents */}
                 <div className="absolute top-4 left-4 w-12 sm:w-16 h-1 bg-gradient-to-r from-[#ED1D2B] to-white rounded-full"></div>

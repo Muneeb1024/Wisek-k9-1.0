@@ -150,19 +150,21 @@ export default function PremiumHero() {
             variants={item}
             className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mt-6 sm:mt-8"
           >
-            <Link
-              href="/contact"
+           
+           <a
+              href="mailto:info@wisek9.co.uk"
               className="group relative inline-flex items-center justify-center overflow-hidden rounded-full bg-gradient-to-r from-[#ED1D2B] to-[#c01522] hover:from-[#c01522] hover:to-[#a0101c] px-6 py-3 text-sm sm:text-base font-bold text-white shadow-2xl transition-all duration-500 hover:shadow-[#ED1D2B]/50 transform hover:scale-105"
             >
               <span className="relative z-10">
-                {/* Get Free Security Consultation */}
                 Connect with a Security Professional
               </span>
+
               <motion.div
                 className="absolute inset-0 bg-gradient-to-r from-[#ED1D2B] to-[#c01522]"
                 whileHover={{ scale: 1.1 }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
               />
+
               <motion.div
                 animate={{ scale: shouldReduceMotion ? 1 : [1, 1.3, 1] }}
                 transition={{
@@ -172,7 +174,8 @@ export default function PremiumHero() {
                 }}
                 className="absolute inset-0 bg-[#ED1D2B]/30 rounded-full"
               />
-            </Link>
+            </a>
+
 
             <Link
               href="tel:03300434152"

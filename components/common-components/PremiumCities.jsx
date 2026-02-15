@@ -152,8 +152,8 @@ export default function PremiumCities() {
               whileHover={{ y: -10, scale: 1.03 }}
               className="group"
             >
-              <Link
-                href={city.route}
+              <div
+                // href={city.route}
                 className="block relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100"
               >
                 {/* Gradient border effect */}
@@ -172,7 +172,7 @@ export default function PremiumCities() {
                   </h3>
                   <p className="text-sm text-gray-600">{city.description}</p>
                 </div>
-              </Link>
+              </div>
             </motion.div>
           ))}
         </motion.div>
@@ -188,12 +188,12 @@ export default function PremiumCities() {
                 We cover 87% of the UK. Contact us to discuss tailored security
                 solutions.
               </p>
-              <Link
-                href="/contact"
-                className="inline-block bg-white text-[#ED1D2B] hover:bg-gray-100 font-bold py-4 px-10 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
-              >
-                Contact Us Today
-              </Link>
+                  <a
+                  href="mailto:info@wisek9.co.uk?subject=Security Service Inquiry&body=Hello, I would like to discuss security services in my area."
+                  className="inline-block bg-white text-[#ED1D2B] hover:bg-gray-100 font-bold py-4 px-10 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
+                >
+                  Contact Us Today
+                </a>
             </div>
           </div>
         </motion.div>

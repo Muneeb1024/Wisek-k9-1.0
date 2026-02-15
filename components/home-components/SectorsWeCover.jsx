@@ -225,7 +225,7 @@ export default function SectorsWeCover() {
         </div>
 
         {/* Center CTA Button */}
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.8 }}
@@ -239,7 +239,7 @@ export default function SectorsWeCover() {
               <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
             </button>
           </Link>
-        </motion.div>
+        </motion.div> */}
       </div>
 
       {/* Subtle background elements */}

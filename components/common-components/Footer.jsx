@@ -110,6 +110,59 @@ export default function Footer() {
                 </div>
               </div>
 
+               {/* <div className="flex items-start gap-3 group">
+                <FaMapMarkerAlt className="text-white text-lg mt-1 flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <div className="text-sm text-gray-300 leading-relaxed">
+                  <Link
+                    href={
+                      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2493.7162146736955!2d-0.7500331874937569!3d51.31634517165279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4875d533afe0a42b%3A0xc62652e32d3c74e7!2sRegus%20-%20Camberley%20Frimley%20Rd!5e0!3m2!1sen!2s!4v1770245709456!5m2!1sen!2s"
+                    }
+                    target="_blank"
+                  >
+                    
+                    <span className="block">
+                    Regional Office -&gt; Regus - Plymouth Sutton Harbour  4th Floor, Sutton Harbour, 6 North East Quay Salt Quay House, Plymouth PL4 0HP
+                    </span>
+                  </Link>
+                </div>
+              </div> */}
+
+               <div className="flex items-start gap-3 group">
+                <FaMapMarkerAlt className="text-white text-lg mt-1 flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <div className="text-sm text-gray-300 leading-relaxed">
+                  <Link
+                    href={
+                      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2493.7162146736955!2d-0.7500331874937569!3d51.31634517165279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4875d533afe0a42b%3A0xc62652e32d3c74e7!2sRegus%20-%20Camberley%20Frimley%20Rd!5e0!3m2!1sen!2s!4v1770245709456!5m2!1sen!2s"
+                    }
+                    target="_blank"
+                  >
+                    
+                    <span className="block">
+                    Regional Office -&gt; 1 Macdowall Street, Paisley PA3 2NB, Scotland
+                    </span>
+                  </Link>
+                </div>
+              </div>
+
+               {/* <div className="flex items-start gap-3 group">
+                <FaMapMarkerAlt className="text-white text-lg mt-1 flex-shrink-0 group-hover:text-red-600 transition-colors duration-300" />
+                <div className="text-sm text-gray-300 leading-relaxed">
+                  <Link
+                    href={
+                      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2493.7162146736955!2d-0.7500331874937569!3d51.31634517165279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4875d533afe0a42b%3A0xc62652e32d3c74e7!2sRegus%20-%20Camberley%20Frimley%20Rd!5e0!3m2!1sen!2s!4v1770245709456!5m2!1sen!2s"
+                    }
+                    target="_blank"
+                  >
+                    
+                    <span className="block">
+                    Regional Office -&gt; Blake House, 18 Blake Street, York, YO1 8QG
+                    </span>
+                  </Link>
+                </div>
+              </div> */}
+
+              
+
               {/* Phone */}
               <a
                 href="tel:03300434152"

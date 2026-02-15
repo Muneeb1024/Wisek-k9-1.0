@@ -115,7 +115,7 @@ export default function PremiumServicesSolution() {
           className="text-center mb-16 lg:mb-20"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-12 leading-tight">
-            Glimpse <span className="text-[#ED1D2B]">Of Instagram</span>
+            Glimpses <span className="text-[#ED1D2B]">Of Instagram</span>
           </h2>
 
           {/* <!-- Elfsight Instagram Feed | Untitled Instagram Feed --> */}

@@ -21,8 +21,8 @@ export default function Home() {
       <SectorsWeCover />
       <WhyChoose />
       <PremiumCities />
-      <ClientSuccess />
-      <FeaturedBlogs />
+      {/* <ClientSuccess /> */}
+      {/* <FeaturedBlogs /> */}
       <FaqSection />
       <GlimpseOfInstagram/>
       <Map />
