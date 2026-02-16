@@ -7,24 +7,18 @@ export default function CanineSecurityFAQ() {
   const faqs = [
     {
       question: "What is K9 in security?",
-      answer: "K9 refers to canine security units with dogs and handlers specifically trained for detection purposes. These units excel at identifying suspicious things, persons, or activities that might go unnoticed by traditional security methods."
+      answer: "Canine security unit has dogs and their handlers. Dogs are used to detect and sense any suspicious thing, person, or activity happening."
     },
     {
       question: "What are security guard services?",
-      answer: "Security guard services involve the protection of premises, people, and assets. This includes risk assessment, monitoring, patrolling, and responding to security threats. Our services encompass both traditional guarding and specialized canine security."
+      answer: "Security guards provide essential services, including protecting premises, assessing potential security risks, and taking steps to minimize them."
     },
+    
     {
-      question: "How effective is canine security compared to traditional methods?",
-      answer: "Canine security is often more effective than traditional manned guarding due to dogs' superior senses. Their natural abilities to detect suspicious activity, combined with professional training, make them invaluable assets in security operations."
+      question: "How to sell security guard services?",
+      answer: "When selling security guard services, there are several key factors to consider. First, ensure that the guards are properly uniformed, physically fit, and well-prepared for the job. Second, they should be good listeners, attentive to the client’s needs, and act accordingly."
     },
-    {
-      question: "What areas do you serve?",
-      answer: "We provide canine security services across 87% of the UK, including London and other major cities. Our coverage extends to various sectors including commercial, residential, industrial, and event venues."
-    },
-    {
-      question: "Are your dog handlers professionally trained?",
-      answer: "Yes, all our dog handlers are police-trained professionals who meet the highest standards. We provide mandatory training programs and apprenticeships to ensure our handlers maintain excellence in their field."
-    }
+    
   ];
 
   const toggleFAQ = (index) => {

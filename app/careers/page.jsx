@@ -7,8 +7,8 @@ import CareerBenefitsSection from "../../components/career-components/CareerBene
 // import ApplicationProcessSection from "../../components/career-components/ApplicationProcessSection";
 // import CompanyOfficesSection from "../../components/career-components/CompanyOfficesSection";
 import CareerContactSection from "../../components/career-components/CareerContactSection";
-import Testimonials from "../../components/common-components/Testimonials";
-import PremiumAboutCTALight from "../../components/common-components/AboutCTALight";
+import Testimonials from "../../components/extra-components/Testimonials";
+import PremiumAboutCTALight from "../../components/extra-components/AboutCTALight";
 
 export default function CareersPage() {
   return (

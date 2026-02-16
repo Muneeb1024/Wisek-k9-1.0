@@ -4,18 +4,17 @@ import CleaningStaffingHero from "../../../components/services-components/Cleani
 import CleaningStaffingDetailSection from "../../../components/services-components/CleaningStaffingDetailSection";
 import CleaningStaffingBenefits from "../../../components/services-components/CleaningStaffingBenefits";
 import CleaningStaffingFAQ from "../../../components/services-components/CleaningStaffingFAQ";
-import PremiumAboutCTALight from "../../../components/common-components/AboutCTALight";
-import Testimonials from "../../../components/common-components/Testimonials";
+import MapAndContact from "../../../components/common-components/MapAndContact";
+
 
 export default function CleaningStaffingPage() {
   return (
     <>
       <CleaningStaffingHero />
       <CleaningStaffingDetailSection />
-      <CleaningStaffingBenefits />
+      {/* <CleaningStaffingBenefits /> */}
       <CleaningStaffingFAQ />
-      <Testimonials />
-      <PremiumAboutCTALight />
+      <MapAndContact/>
     </>
   );
 }

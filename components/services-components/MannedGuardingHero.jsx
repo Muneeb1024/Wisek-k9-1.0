@@ -49,7 +49,7 @@ export default function MannedGuardingHero() {
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            MANNED GUARDING
+            MANNED <span className='text-[#ED1D2B]'>GUARDING</span>
           </h1>
 
           {/* Subheading */}
@@ -68,13 +68,13 @@ export default function MannedGuardingHero() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
             <Link
-              href="/contact"
+              href="/contact-us"
               className="px-8 py-3 bg-[#ED1D2B] hover:bg-[#c01522] text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2"
             >
               <FaShieldAlt /> Get Free Case Evaluation
             </Link>
             <Link
-              href="/about"
+              href="/about-us"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
               Learn More
@@ -84,12 +84,12 @@ export default function MannedGuardingHero() {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center">
+      {/* <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center">
         <span className="text-white/70 text-xs mb-2">Explore Services</span>
         <div className="w-6 h-10 rounded-full border-2 border-white/50 flex justify-center p-1">
           <div className="w-1 h-1 bg-white rounded-full"></div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

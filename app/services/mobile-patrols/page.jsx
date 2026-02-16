@@ -4,18 +4,18 @@ import MobilePatrolsHero from "../../../components/services-components/MobilePat
 import MobilePatrolsDetailSection from "../../../components/services-components/MobilePatrolsDetailSection";
 import MobilePatrolsBenefits from "../../../components/services-components/MobilePatrolsBenefits";
 import MobilePatrolsFAQ from "../../../components/services-components/MobilePatrolsFAQ";
-import PremiumAboutCTALight from "../../../components/common-components/AboutCTALight";
-import Testimonials from "../../../components/common-components/Testimonials";
+import Testimonials from "../../../components/extra-components/Testimonials";
+import MapAndContact from "../../../components/common-components/MapAndContact";
+
 
 export default function MobilePatrolsPage() {
   return (
     <>
       <MobilePatrolsHero />
       <MobilePatrolsDetailSection />
-      <MobilePatrolsBenefits />
+      {/* <MobilePatrolsBenefits /> */}
       <MobilePatrolsFAQ />
-      <Testimonials />
-      <PremiumAboutCTALight />
+      <MapAndContact />
     </>
   );
 }

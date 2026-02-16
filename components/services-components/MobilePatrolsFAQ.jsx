@@ -7,19 +7,19 @@ export default function MobilePatrolsFAQ() {
   const faqs = [
     {
       question: "How do mobile patrols work?",
-      answer: "Mobile patrol security involves security officers driving around designated areas to ensure everything runs smoothly. Guards operate 24/7 to protect assigned areas, preventing trespassing, violence, or vandalism, and checking doors/windows that may have been left open."
+      answer: "Trained Security officers use vehicles to conduct regular surveillance. Their vehicles are always marked with the company’s logo."
     },
     {
-      question: "What kind of reporting do you provide?",
-      answer: "We provide detailed incident reports documenting any suspicious activities, security breaches, or maintenance issues discovered during patrols. Reports include timestamps, locations, and recommended actions."
+      question: "Can you provide incident reports?",
+      answer: "Yes, we provide detailed reports regarding the incidents. "
     },
     {
-      question: "Do you offer dog-assisted mobile patrols?",
-      answer: "Yes, mobile patrol services with dogs are available. Our K9 units enhance surveillance capabilities and provide additional security benefits including superior detection abilities and powerful deterrent presence."
+      question: "Are your vehicles equipped for security?",
+      answer: "Yes, our vehicles are equipped with a tracking system, door locks, and immobilizers. It also depends upon the model and year of the vehicle."
     },
     {
-      question: "How do mobile patrols integrate with other security services?",
-      answer: "Mobile patrols complement other security services by providing dynamic coverage that moves throughout your property. They can respond to alarms, conduct random checks, and provide additional security during peak times."
+      question: "Do mobile patrols work alongside other security services?",
+      answer: "Mobile patrols are designed to cover specific areas that are larger and when manned guarding is not sufficient."
     }
   ];
 

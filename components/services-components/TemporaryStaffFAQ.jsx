@@ -6,25 +6,22 @@ export default function TemporaryStaffFAQ() {
 
   const faqs = [
     {
-      question: "What types of temporary staff do you provide?",
-      answer: "We provide support service officers, help desk officers, security guards, and other specialized staff for door services, in-store support, event security, and construction site security."
+      question: "Do I need to be home during the cleaning?",
+      answer: "Its completely up to you. You can book cleaning weekly or biweekly. We can assist you in deciding what will work best."
     },
     {
-      question: "How quickly can you deploy temporary staff?",
-      answer: "We maintain a pool of pre-screened candidates ready for last-minute deployments, allowing us to respond quickly to urgent staffing needs."
+      question: "What if I’m not happy with the cleaning?",
+      answer: "You will inform us immediately; we will do our best to help you."
     },
     {
-      question: "What is your staff vetting process?",
-      answer: "All our temporary staff undergo rigorous screening including background checks, SIA licensing verification, and reference validation to ensure reliability and trustworthiness."
+      question: "Do you clean after builders or renovations?",
+      answer: "Yes, we remove debris, dust and any mess created during construction."
     },
     {
-      question: "Do you provide on-site training for temporary staff?",
-      answer: "Yes, we provide comprehensive on-site training to ensure temporary staff integrate seamlessly with your existing team and understand specific operational requirements."
+      question: "Do I need to provide cleaning supplies?",
+      answer: "Not really, we will bring our own cleaning equipment. But you think you want us to use something specific we will be happy to use it."
     },
-    {
-      question: "What contract terms do you offer?",
-      answer: "We specialize in short to medium-term contracts that provide flexibility for your changing business needs, with options for extension based on your requirements."
-    }
+    
   ];
 
   const toggleFAQ = (index) => {

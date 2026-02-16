@@ -4,18 +4,16 @@ import ConstructionSecurityHero from "../../../components/services-components/Co
 import ConstructionSecurityDetailSection from "../../../components/services-components/ConstructionSecurityDetailSection";
 import ConstructionSecurityBenefits from "../../../components/services-components/ConstructionSecurityBenefits";
 import ConstructionSecurityFAQ from "../../../components/services-components/ConstructionSecurityFAQ";
-import PremiumAboutCTALight from "../../../components/common-components/AboutCTALight";
-import Testimonials from "../../../components/common-components/Testimonials";
+import MapAndContact from "../../../components/common-components/MapAndContact";
 
 export default function ConstructionSecurityPage() {
   return (
     <>
       <ConstructionSecurityHero />
       <ConstructionSecurityDetailSection />
-      <ConstructionSecurityBenefits />
+      {/* <ConstructionSecurityBenefits /> */}
       <ConstructionSecurityFAQ />
-      <Testimonials />
-      <PremiumAboutCTALight />
+      <MapAndContact />
     </>
   );
 }

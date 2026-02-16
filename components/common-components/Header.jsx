@@ -234,7 +234,7 @@ export default function NewHeader() {
     { href: "/about-us", label: "About", icon: FaInfoCircle },
     { href: "/contact-us", label: "Contact", icon: FaEnvelope },
     { href: "/services", label: "Services", icon: FaConciergeBell },
-    { href: "/sectors", label: "Sectors", icon: FaBuilding },
+    // { href: "/sectors", label: "Sectors", icon: FaBuilding },
   ];
 
   return (
@@ -255,7 +255,7 @@ export default function NewHeader() {
               <div className="w-40 h-16 relative flex items-center">
                 <Link href={"/"}>
                   <Image
-                    src="/logos/wisek9-logo1.gif"
+                    src="/logos/wise-k9-logo1.gif"
                     width={200}
                     height={60}
                     alt="Wise-K9 Logo"
@@ -271,7 +271,7 @@ export default function NewHeader() {
               <div className="w-40 h-16 relative flex items-center">
                 <Link href={"/"}>
                   <Image
-                    src="/logos/wisek9-logo1.gif"
+                    src="/logos/wise-k9-logo1.gif"
                     width={200}
                     height={60}
                     alt="Wise-K9 Logo"
@@ -350,7 +350,7 @@ export default function NewHeader() {
                   <div
                     className={`absolute left-0 md:left-1/2 md:-translate-x-1/2 top-full mt-2 w-64 rounded-xl shadow-2xl overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 ${
                       scrolled
-                        ? "bg-white/10 backdrop-blur-lg border border-white/20"
+                        ? "bg-white border border-gray-200"
                         : "bg-white border border-gray-200"
                     } z-50`}
                     onMouseEnter={() => setOpenServices(true)}
@@ -377,7 +377,7 @@ export default function NewHeader() {
                 </div>
 
                 {/* Sectors Dropdown */}
-                <div className="relative group">
+                {/* <div className="relative group">
                   <Link href={"/sectors"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
@@ -414,7 +414,7 @@ export default function NewHeader() {
                   <div
                     className={`absolute left-0 md:left-1/2 md:-translate-x-1/2 top-full mt-2 w-64 rounded-xl shadow-2xl overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 ${
                       scrolled
-                        ? "bg-white/10 backdrop-blur-lg border border-white/20"
+                        ? "bg-white border border-gray-200"
                         : "bg-white border border-gray-200"
                     } z-50`}
                     onMouseEnter={() => setOpenSectors(true)}
@@ -438,10 +438,10 @@ export default function NewHeader() {
                       })}
                     </div>
                   </div>
-                </div>
+                </div> */}
 
                 {/* Regions Dropdown */}
-                <div className="relative group">
+                {/* <div className="relative group">
                   <Link href={"/regions"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
@@ -477,7 +477,7 @@ export default function NewHeader() {
                   <div
                     className={`absolute left-0 md:left-1/2 md:-translate-x-1/2 top-full mt-2 w-64 rounded-xl shadow-2xl overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 ${
                       scrolled
-                        ? "bg-white/10 backdrop-blur-lg border border-white/20"
+                        ? "bg-white border border-gray-200"
                         : "bg-white border border-gray-200"
                     } z-50`}
                     onMouseEnter={() => setOpenRegions(true)}
@@ -501,10 +501,10 @@ export default function NewHeader() {
                       })}
                     </div>
                   </div>
-                </div>
+                </div> */}
 
                 {/* Cities Dropdown */}
-                <div className="relative group">
+                {/* <div className="relative group">
                   <Link href={"/cities"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
@@ -541,7 +541,7 @@ export default function NewHeader() {
                   <div
                     className={`absolute left-0 md:left-1/2 md:-translate-x-1/2 top-full mt-2 w-64 rounded-xl shadow-2xl overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 ${
                       scrolled
-                        ? "bg-white/10 backdrop-blur-lg border border-white/20"
+                        ? "bg-white border border-gray-200"
                         : "bg-white border border-gray-200"
                     } z-50`}
                     onMouseEnter={() => setOpenCities(true)}
@@ -565,7 +565,7 @@ export default function NewHeader() {
                       })}
                     </div>
                   </div>
-                </div>
+                </div> */}
 
                 {/* More Dropdown */}
                 <div className="relative group">
@@ -606,7 +606,7 @@ export default function NewHeader() {
                   <div
                     className={`absolute left-0 md:left-1/2 md:-translate-x-1/2 top-full mt-2 w-56 rounded-xl shadow-2xl overflow-hidden opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 ${
                       scrolled
-                        ? "bg-white/10 backdrop-blur-lg border border-white/20"
+                        ? "bg-white border border-gray-200"
                         : "bg-white border border-gray-200"
                     } z-50`}
                     onMouseEnter={() => setOpenMore(true)}
@@ -636,7 +636,7 @@ export default function NewHeader() {
               {/* Get a Quote Button - Far Right */}
               <Link
                 href="/contact-us"
-                className="ml-6 px-8 py-3 bg-[#ED1C2A] text-white text-base font-bold rounded-full border-2 border-transparent hover:bg-transparent hover:border-[#ED1C2A] transition-all duration-300"
+                className="ml-20 px-8 py-3 bg-[#ED1C2A] text-white text-base font-bold rounded-full border-2 border-transparent hover:bg-transparent hover:border-[#ED1C2A] transition-all duration-300"
               >
                 Get a Quote
               </Link>
@@ -667,7 +667,7 @@ export default function NewHeader() {
             <div className="w-44 h-24 relative">
               <Link href={"/"}>
                 <Image
-                  src="/logos/wisek9-logo1.gif"
+                  src="/logos/wise-k9-logo1.gif"
                   width={180}
                   height={70}
                   alt="Logo"

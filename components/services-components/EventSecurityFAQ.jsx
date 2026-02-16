@@ -6,20 +6,20 @@ export default function EventSecurityFAQ() {
 
   const faqs = [
     {
-      question: "How do you handle crowd management at events?",
-      answer: "Our security team uses proven crowd management techniques including strategic positioning, clear communication, and coordination to ensure orderly movement and prevent overcrowding in sensitive areas."
+      question: "How do you ensure crowd management at events?",
+      answer: "We conduct a thorough risk assessment, monitor crowd density and make an effective emergency plan to avoid any damage."
     },
     {
-      question: "Do you provide bag checks and access control?",
-      answer: "Yes, we provide comprehensive access control services including bag checks, ID verification, and screening of attendees at entrances to ensure only authorized individuals enter the event."
+      question: "Can you provide bag checks and access control?",
+      answer: "Yes, we provide bag checks and establish a strong access control system."
     },
     {
-      question: "Can you handle VIP security?",
-      answer: "Absolutely. We provide specialized security services for VIP guests and high-profile attendees, including discrete protection and dedicated security personnel."
+      question: "Do you handle VIP security?",
+      answer: "Yes, our special trained security officers handle VIP security with holistic approach."
     },
     {
       question: "Are your guards trained in first aid?",
-      answer: "Yes, our event security guards receive first aid training to handle medical emergencies and provide care for sick attendees during events."
+      answer: "Yes, they are trained in providing first aid."
     }
   ];
 

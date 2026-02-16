@@ -17,8 +17,8 @@ import {
 import CityCard from "../../components/city-components/CityCard";
 import CityStats from "../../components/city-components/CityStats";
 import CityHero from "../../components/city-components/CityHero";
-import Testimonials from "../../components/common-components/Testimonials";
-import AboutCTALight from "../../components/common-components/AboutCTALight";
+import Testimonials from "../../components/extra-components/Testimonials";
+import AboutCTALight from "../../components/extra-components/AboutCTALight";
 
 export default function CitiesPage() {
   const [cities, setCities] = useState([]);

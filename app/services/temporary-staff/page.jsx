@@ -4,18 +4,17 @@ import TemporaryStaffHero from "../../../components/services-components/Temporar
 import TemporaryStaffDetailSection from "../../../components/services-components/TemporaryStaffDetailSection";
 import TemporaryStaffBenefits from "../../../components/services-components/TemporaryStaffBenefits";
 import TemporaryStaffFAQ from "../../../components/services-components/TemporaryStaffFAQ";
-import PremiumAboutCTALight from "../../../components/common-components/AboutCTALight";
-import Testimonials from "../../../components/common-components/Testimonials";
+import MapAndContact from "../../../components/common-components/MapAndContact";
+
 
 export default function TemporaryStaffPage() {
   return (
     <>
       <TemporaryStaffHero />
       <TemporaryStaffDetailSection />
-      <TemporaryStaffBenefits />
+      {/* <TemporaryStaffBenefits /> */}
       <TemporaryStaffFAQ />
-      <Testimonials />
-      <PremiumAboutCTALight />
+      <MapAndContact />
     </>
   );
 }

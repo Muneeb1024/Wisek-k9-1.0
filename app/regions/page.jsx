@@ -6,8 +6,8 @@ import { FaShieldAlt, FaMapMarkerAlt, FaChevronRight, FaGlobeEurope, FaLandmark,
 import RegionCard from '../../components/region-components/RegionCard';
 import RegionStats from '../../components/region-components/RegionStats';
 import RegionHero from '../../components/region-components/RegionHero';
-import AboutCTALight from '../../components/common-components/AboutCTALight';
-import Testimonials from '../../components/common-components/Testimonials';
+import AboutCTALight from '../../components/extra-components/AboutCTALight';
+import Testimonials from '../../components/extra-components/Testimonials';
 
 export default function RegionsPage() {
   const [regions, setRegions] = useState([]);

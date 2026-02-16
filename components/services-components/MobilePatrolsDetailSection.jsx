@@ -1,116 +1,168 @@
-import Link from 'next/link';
-import { FaCheckCircle, FaStar, FaShieldAlt, FaClock, FaCar, FaDog, FaEye } from 'react-icons/fa';
+import Image from "next/image";
+import { Check } from "lucide-react";
 
-export default function MobilePatrolsDetailSection() {
+export default function MobilePatrolSection() {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
-          {/* Image Section */}
-          <div className="relative">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="/services/mobile-patrol.jpg"
-                alt="Mobile Patrol Services"
-                className="w-full h-auto object-cover transition-transform duration-700 hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-            </div>
+    <section className="relative w-full bg-white py-24 overflow-hidden">
 
-            {/* Stats Badge */}
-            <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
-              <div className="flex items-center">
-                <div className="mr-4">
-                  <FaCar className="text-[#ED1D2B] text-2xl" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-gray-900">Patrol</div>
-                  <div className="text-sm text-gray-600">Secure</div>
-                </div>
-              </div>
+      {/* Decorative background */}
+      <div className="absolute -left-20 top-40 w-72 h-72 bg-[#DA1A27]/5 rounded-full blur-3xl"></div>
+
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+
+        {/* Top Grid Section */}
+        <div className="grid md:grid-cols-2 gap-16 items-center">
+
+          {/* Image */}
+          <div className="relative group">
+            <div className="absolute -inset-2 bg-[#DA1A27]/10 rounded-2xl blur-xl group-hover:bg-[#DA1A27]/20 transition duration-500"></div>
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <Image
+                src="/services/mobile-patrol.jpg" // Replace with correct path
+                alt="Wise-K9 Mobile Patrol"
+                width={800}
+                height={600}
+                className="w-full h-full object-cover hover:scale-105 transition duration-700"
+              />
             </div>
           </div>
 
-          {/* Content Section */}
-          <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              Professional <span className="text-[#ED1D2B]">Mobile Patrol</span> Solutions
+          {/* Content */}
+          <div>
+            <h2 className="text-4xl font-bold text-gray-900 leading-tight mb-6">
+              Strategic approach to mobile patrol security
             </h2>
 
-            <p className="text-gray-600 text-lg leading-relaxed">
-              Mobile patrol security involves security officers driving around areas to ensure everything runs smoothly. 
-              Guards operate 24/7 to protect assigned areas, preventing trespassing, violence, or vandalism. 
-              The service includes checking doors/windows that may have been left open and informing property owners.
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-[3px] bg-black"></div>
+              <div className="w-16 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <p className="text-gray-600 font-medium mb-6">
+              Keep your property safe and secure with Wise-K9 mobile patrol
+              services in London
             </p>
 
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-800">Our Mobile Patrol Services Include:</h3>
+            <ul className="space-y-4">
+              {[
+                "Designed for vast areas",
+                "Easily detect suspicious activity",
+                "Providing mobile patrol services with dogs",
+              ].map((item, index) => (
+                <li key={index} className="flex items-center gap-3 text-gray-700">
+                  <div className="w-6 h-6 flex items-center justify-center rounded-full bg-[#DA1A27]/10">
+                    <Check size={16} className="text-[#DA1A27]" />
+                  </div>
+                  {item}
+                </li>
+              ))}
+            </ul>
 
-              <ul className="space-y-3">
-                {[
-                  "Vast area coverage for large properties",
-                  "24/7 continuous protection and monitoring",
-                  "Trespassing prevention and security enforcement",
-                  "Suspicious activity detection and response",
-                  "Property checks (doors, windows, gates, fences)",
-                  "Incident reporting and documentation",
-                  "Marked security vehicles with company logo",
-                  "Vehicle security with tracking systems",
-                  "Door locks and immobilizers for safety",
-                  "Random patrol patterns for unpredictability",
-                  "Mobile patrol services with dogs available",
-                  "Integration with other security services"
-                ].map((service, index) => (
-                  <li key={index} className="flex items-start">
-                    <FaCheckCircle className="text-[#ED1D2B] mt-1 mr-3 flex-shrink-0" />
-                    <span className="text-gray-700">{service}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Dog-Assisted Patrols */}
-            <div className="bg-gray-50 p-6 rounded-xl">
-              <h3 className="text-lg font-semibold text-gray-800 mb-3 flex items-center">
-                <FaDog className="text-[#ED1D2B] mr-2" />
-                Dog-Assisted Patrols Available
-              </h3>
-              <p className="text-gray-600">
-                Mobile patrol services with dogs are also available. Our K9 units enhance surveillance capabilities 
-                and provide additional security benefits including superior detection abilities and powerful deterrent presence.
-              </p>
-            </div>
-
-            {/* Trust Indicators */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
-              <div className="flex items-center">
-                <FaShieldAlt className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">SIA Licensed Officers</span>
-              </div>
-              <div className="flex items-center">
-                <FaCar className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Marked Vehicles</span>
-              </div>
-              <div className="flex items-center">
-                <FaClock className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">24/7 Protection</span>
-              </div>
-              <div className="flex items-center">
-                <FaStar className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Quality Service</span>
-              </div>
-            </div>
-
-            {/* CTA Button */}
-            <div className="pt-6">
-              <Link
-                href="/contact"
-                className="inline-block bg-[#ED1D2B] hover:bg-[#c01522] text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg"
-              >
-                Request Mobile Patrol
-              </Link>
-            </div>
+            <button className="mt-8 px-6 py-3 bg-[#DA1A27] text-white rounded-xl shadow-lg hover:bg-[#b51620] transition duration-300">
+              Book Mobile Patrol
+            </button>
           </div>
+        </div>
+
+        {/* Divider */}
+        <div className="my-24 border-t border-gray-200"></div>
+
+        {/* Content Sections */}
+        <div className="max-w-5xl space-y-16">
+
+          {/* Section 1 */}
+          <div>
+            <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+              We address everything related to mobile patrol security services
+            </h3>
+            <p className="text-gray-600 leading-relaxed mb-4">
+              Our security officers drive around the area to ensure everything
+              runs smoothly and as usual. People forget to close their doors or
+              windows. Our security guards check and inform the property owner.
+            </p>
+            <p className="text-gray-600 leading-relaxed">
+              Mobile patrol security is a useful security option, as guards move
+              24/7 to protect the people they are assigned to keep safe.
+              Wise-K9 Mobile Patrol security services prevent any trespassing,
+              violence, or vandalism across the city they serve.
+            </p>
+          </div>
+
+          {/* Section 2 */}
+          <div>
+            <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+              Your right mobile patrol security partners
+            </h3>
+
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-8 h-[3px] bg-black"></div>
+              <div className="w-12 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <p className="text-gray-600 leading-relaxed">
+              Mobile patrol security across the UK is among the best in the
+              industry. It ranks as one of the top security services, offering
+              coverage that manned guards alone cannot. Wise-K9 approach to
+              Mobile Patrol, rooted in confidence and clarity, helps you secure
+              valuable properties and reduce stress.
+            </p>
+          </div>
+
+          {/* Section 3 */}
+          <div>
+            <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+              Mobile patrol services with dogs are also available
+            </h3>
+
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-8 h-[3px] bg-black"></div>
+              <div className="w-12 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <p className="text-gray-600 mb-6">
+              We help you experience a sense of satisfaction and rigorously
+              protect and prioritize security experiences that keep you relaxed
+              and protected.
+            </p>
+
+            <ul className="space-y-4 mb-8">
+              {[
+                "Random checks to prevent any potential intruders",
+                "Monitoring unusual activity",
+                "Inspect doors and windows, ensuring gates and fences are properly locked",
+              ].map((item, index) => (
+                <li key={index} className="flex items-start gap-3 text-gray-700">
+                  <div className="w-6 h-6 flex items-center justify-center rounded-full bg-[#DA1A27]/10 mt-1">
+                    <Check size={16} className="text-[#DA1A27]" />
+                  </div>
+                  {item}
+                </li>
+              ))}
+            </ul>
+
+            <p className="text-gray-600 mb-4">
+              We create a custom approach that suits each client’s unique
+              security needs and bring extensive protection and safety
+              experience with tested methods.
+            </p>
+
+            <ul className="space-y-4">
+              {[
+                "How can I take advantage of the most advanced security options?",
+                "What are the appropriate measures and protective techniques?",
+                "How can I better prepare for security risks?",
+              ].map((item, index) => (
+                <li key={index} className="flex items-start gap-3 text-gray-700">
+                  <div className="w-6 h-6 flex items-center justify-center rounded-full bg-[#DA1A27]/10 mt-1">
+                    <Check size={16} className="text-[#DA1A27]" />
+                  </div>
+                  {item}
+                </li>
+              ))}
+            </ul>
+
+          </div>
+
         </div>
       </div>
     </section>

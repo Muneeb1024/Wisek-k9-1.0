@@ -8,70 +8,77 @@ export default function AllServices() {
       title: "Canine Security",
       tag: "K9 Elite",
       description:
-        "Specially trained dogs for personal protection, property protection, and building searches, providing enhanced detection capabilities and a powerful deterrent presence for maximum security.",
+        "Trained security dogs handled by SIA-licensed personnel, operating under NASDU-recognised standards.",
       image: "/services/canine.jpg",
       href: "/services/canine-security",
     },
-    {
-      title: "Cleaning & Staffing",
-      tag: "Premium Service",
-      description:
-        "Professional cleaning services for offices, commercial and domestic properties with fully managed, efficient and flexible solutions operated nationwide.",
-      image: "/services/cleaning.jpg",
-      href: "/services/cleaning-staffing",
-    },
+
     {
       title: "Manned Guarding",
-      tag: "On-site Protection",
+      tag: "Premium Service",
       description:
-        "SIA-licensed security guards providing professional manned guarding services with focus on visibility, prevention, and rapid response to ensure your business remains secure.",
+        "Professional security officers providing visible deterrence, access control, and on-site presence",
       image: "/services/guards.jpg",
       href: "/services/manned-guards",
     },
     {
-      title: "Mobile Patrols",
-      tag: "24/7 Surveillance",
-      description:
-        "Mobile patrol security involving security officers driving around areas to ensure everything runs smoothly, with 24/7 protection and dog-assisted patrol options available.",
-      image: "/services/mobile-patrol.jpg",
-      href: "/services/mobile-patrols",
-    },
-    {
       title: "Construction Security",
-      tag: "Site Protection",
+      tag: "On-site Protection",
       description:
-        "Comprehensive construction site security solutions with trained guards, equipment protection, access control management, and overnight security coverage.",
+        "Security solutions designed to protect construction sites, materials, and equipment throughout all project phases.",
       image: "/services/construction-security.jpg",
       href: "/services/construction-security",
     },
     {
       title: "Event Security",
-      tag: "Event Specialist",
+      tag: "24/7 Surveillance",
       description:
-        "Professional event security services with crowd management expertise, access control, VIP protection, and first aid trained personnel for all types of events.",
+        "Licensed security personnel supporting crowd control, access management, and on-site safety for events, festivals, and temporary venues.",
       image: "/services/event-security.jpg",
       href: "/services/event-security",
     },
     {
-      title: "Temporary Staff",
-      tag: "Flexible Solutions",
+      title: "Mobile Patrols",
+      tag: "Site Protection",
       description:
-        "Short to medium-term contract staffing for door and in-store services, support service officers, help desk officers, and event security with pre-screened candidates.",
+        "Mobile security patrols delivering scheduled and responsive site checks across multiple locations.",
+      image: "/services/mobile-patrol.jpg",
+      href: "/services/mobile-patrols",
+    },
+
+    {
+      title: "Temporary Staff Support",
+      tag: "Event Specialist",
+      description:
+        "Flexible security staffing solutions for short-term projects, events, and operational peaks.",
       image: "/services/temporary-staff.jpg",
       href: "/services/temporary-staff",
+    },
+
+    {
+      title: "Cleaning & Staffing",
+      tag: "Flexible Solutions",
+      description:
+        "Support staff assisting with site cleanliness, stewarding, and operational support.",
+      image: "/services/cleaning.jpg",
+      href: "/services/cleaning-staffing",
     },
   ];
 
   return (
     <>
-      <section id="services" className="py-24 bg-gradient-to-b from-white to-gray-50">
+      <section
+        id="services"
+        className="py-24 bg-gradient-to-b from-white to-gray-50"
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
               Our <span className="text-[#ED1D2B]">Premium</span> Services
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Professional security solutions tailored to protect your business, property, and people with SIA-licensed professionals
+              Professional security solutions tailored to protect your business,
+              property, and people with SIA-licensed professionals
             </p>
           </div>
 

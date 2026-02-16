@@ -6,25 +6,17 @@ export default function MannedGuardingFAQ() {
 
   const faqs = [
     {
-      question: "Are your guards SIA-licensed?",
-      answer: "Yes, all our security personnel are properly SIA-licensed and trained to meet the highest security standards. We maintain strict licensing requirements for all our guards."
+      question: "Are your guards licensed?",
+      answer: "Yes, our guards are SIA-licensed."
     },
     {
-      question: "How quickly can you deploy guards?",
-      answer: "We can deploy guards within an hour of confirming your quote. Our rapid response capability ensures immediate security coverage when you need it."
-    },
+      question: "Can you provide uniformed or plain-clothed guards?",
+      answer: "Our guards wear green waist, and our official company is pasted on that waist."},
     {
-      question: "What types of uniforms do your guards wear?",
-      answer: "Our guards wear professional, clearly identifiable uniforms that project a first-class image. Uniforms are tailored to match the specific requirements of your location."
+      question: "How quickly can you deploy manned guards?",
+      answer: "Within an hour after you confirm the quote."
     },
-    {
-      question: "Do you provide services nationwide?",
-      answer: "Yes, we provide manned guarding services nationwide with a primary focus on Surrey. Our coverage extends to workplaces, construction sites, offices, retail shops, warehouses, and educational institutions."
-    },
-    {
-      question: "What technology do you integrate into your services?",
-      answer: "We integrate modern technologies including real-time reporting systems, effective communication protocols, and dynamic security systems to ensure comprehensive protection."
-    }
+   
   ];
 
   const toggleFAQ = (index) => {

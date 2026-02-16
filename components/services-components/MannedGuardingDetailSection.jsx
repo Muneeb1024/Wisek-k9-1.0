@@ -1,119 +1,155 @@
-import Link from 'next/link';
-import { FaCheckCircle, FaStar, FaShieldAlt, FaClock, FaUserShield, FaMapMarkerAlt, FaBullseye } from 'react-icons/fa';
+import Image from "next/image";
+import { Check, Shield, Users, MessageCircle, Award, Globe } from "lucide-react";
 
-export default function MannedGuardingDetailSection() {
+export default function MannedGuardingSection() {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
-          {/* Image Section */}
-          <div className="relative">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="/services/guards.jpg"
-                alt="Manned Guarding Services"
-                className="w-full h-auto object-cover transition-transform duration-700 hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-            </div>
+    <section className="relative w-full bg-gray-50 py-24 overflow-hidden">
 
-            {/* Stats Badge */}
-            <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
-              <div className="flex items-center">
-                <div className="mr-4">
-                  <FaUserShield className="text-[#ED1D2B] text-2xl" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-gray-900">Guard</div>
-                  <div className="text-sm text-gray-600">Elite</div>
-                </div>
-              </div>
+      {/* Decorative Blur Accent */}
+      <div className="absolute -left-24 top-40 w-80 h-80 bg-[#DA1A27]/5 rounded-full blur-3xl"></div>
+
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+
+        {/* ================= HERO GRID ================= */}
+        <div className="grid md:grid-cols-2 gap-16 items-center">
+
+          {/* Image */}
+          <div className="relative group">
+            <div className="absolute -inset-2 bg-[#DA1A27]/10 rounded-2xl blur-xl group-hover:bg-[#DA1A27]/20 transition duration-500"></div>
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <Image
+                src="/services/guards.jpg" // Replace path
+                alt="Wise-K9 Manned Guarding"
+                width={800}
+                height={600}
+                className="w-full h-full object-cover hover:scale-105 transition duration-700"
+              />
             </div>
           </div>
 
-          {/* Content Section */}
-          <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              Professional <span className="text-[#ED1D2B]">Manned Guarding</span> Solutions
+          {/* Content */}
+          <div>
+            <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              We provide reliable manned guarding in Surrey
             </h2>
 
-            <p className="text-gray-600 text-lg leading-relaxed">
-              We provide reliable manned guarding services across multiple sectors including workplaces, 
-              construction sites, offices, retail shops, warehouses, and educational institutions. 
-              Our SIA-licensed guards focus on visibility, prevention, and rapid response to ensure 
-              your business remains secure and protected.
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-[3px] bg-black"></div>
+              <div className="w-16 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <p className="text-gray-600 leading-relaxed mb-6">
+              We are based in Camberley, and provide visible deterrence against crime.
+              Wise-K9 provide professional manned guarding focused on visibility,
+              prevention, and rapid response. Our trained security personnel maintain
+              a strong on-site presence to protect people, property, and daily
+              operations, ensuring a safe and controlled environment at all times.
             </p>
 
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-800">Our Manned Guarding Services Include:</h3>
+            <ul className="grid grid-cols-2 gap-4">
+              {[
+                "Visible deterrence",
+                "Rapid response team",
+                "SIA Licensed guards",
+                "24/7 site presence",
+              ].map((item, index) => (
+                <li key={index} className="flex items-center gap-2 text-gray-700">
+                  <Check size={18} className="text-[#DA1A27]" />
+                  {item}
+                </li>
+              ))}
+            </ul>
 
-              <ul className="space-y-3">
-                {[
-                  "SIA-licensed security guards",
-                  "Dynamic security system implementation",
-                  "Effective communication protocols",
-                  "Modern technology integration",
-                  "Outstanding recruitment procedure",
-                  "First-class nationwide image",
-                  "Real-time reporting systems",
-                  "Customizable security solutions",
-                  "Rapid response capability",
-                  "Flexible contracts",
-                  "Immediate deployment within an hour",
-                  "Visible deterrence against crime"
-                ].map((service, index) => (
-                  <li key={index} className="flex items-start">
-                    <FaCheckCircle className="text-[#ED1D2B] mt-1 mr-3 flex-shrink-0" />
-                    <span className="text-gray-700">{service}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <button className="mt-8 px-6 py-3 bg-[#DA1A27] text-white rounded-xl shadow-lg hover:bg-[#b51620] transition duration-300">
+              Request Guarding Service
+            </button>
+          </div>
+        </div>
 
-            {/* Coverage Areas */}
-            <div className="bg-gray-50 p-6 rounded-xl">
-              <h3 className="text-lg font-semibold text-gray-800 mb-3 flex items-center">
-                <FaMapMarkerAlt className="text-[#ED1D2B] mr-2" />
-                Coverage Areas
-              </h3>
-              <p className="text-gray-600">
-                We provide manned guarding services across workplaces, construction sites, offices, 
-                retail shops, warehouses, educational institutions, and more. Our primary focus 
-                is on Surrey with nationwide coverage available.
-              </p>
-            </div>
+        {/* ================= FEATURE CARD ================= */}
+        <div className="my-24">
+          <div className="bg-white rounded-2xl shadow-xl p-12 text-center">
 
-            {/* Trust Indicators */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
-              <div className="flex items-center">
-                <FaShieldAlt className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">SIA Licensed Guards</span>
-              </div>
-              <div className="flex items-center">
-                <FaUserShield className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Professional Service</span>
-              </div>
-              <div className="flex items-center">
-                <FaClock className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">24/7 Protection</span>
-              </div>
-              <div className="flex items-center">
-                <FaStar className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Quality Assurance</span>
-              </div>
-            </div>
+            <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+              Reasons to choose Wise-K9 for manned guarding in London
+            </h3>
 
-            {/* CTA Button */}
-            <div className="pt-6">
-              <Link
-                href="/contact"
-                className="inline-block bg-[#ED1D2B] hover:bg-[#c01522] text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg"
-              >
-                Request Security Service
-              </Link>
+            <p className="text-gray-600 max-w-3xl mx-auto mb-12">
+              Wise-K9 pays attention to every aspect of security. Our guards
+              check who is entering or exiting the premises and assist visitors
+              when needed. We act as professional representatives of your site.
+            </p>
+
+            <div className="grid md:grid-cols-5 gap-10">
+
+              {[
+                { icon: Shield, label: "SIA Licensed Guards" },
+                { icon: Users, label: "Dynamic Security System" },
+                { icon: MessageCircle, label: "Effective Communication" },
+                { icon: Award, label: "Outstanding Recruitment" },
+                { icon: Globe, label: "Nationwide Image" },
+              ].map((item, index) => (
+                <div key={index} className="flex flex-col items-center">
+                  <div className="w-14 h-14 flex items-center justify-center rounded-full bg-[#DA1A27]/10 mb-4">
+                    <item.icon className="text-[#DA1A27]" size={26} />
+                  </div>
+                  <p className="text-sm font-medium text-gray-700 text-center">
+                    {item.label}
+                  </p>
+                </div>
+              ))}
+
             </div>
           </div>
         </div>
+
+        {/* ================= CONTENT BLOCKS ================= */}
+        <div className="max-w-5xl space-y-16">
+
+          {[
+            {
+              title: "Integration of modern technologies",
+              text: "To enhance efficiency and security we do not only rely on manpower but also on technology. With an emphasis on expertise, we have integrated a modern vigilance system to provide real-time reporting.",
+            },
+            {
+              title: "Customisable security guard services",
+              text: "Every client has a different security requirement based on their business and residence. Whether you need 24/7 security or for any specific event, we design strategies to fit your desires.",
+            },
+            {
+              title: "Our Manned Security Guards deliver a rapid response",
+              text: "Time is what matters most when unexpected events happen such as intrusions or emergencies. Our guards are alert and ready to maintain a secure environment at all times.",
+            },
+            {
+              title: "We welcome guests while maintaining a secure perimeter",
+              text: "In any event, security of attendees is essential. Wise-K9 prioritizes a safe atmosphere and utilizes expert professionals skilled in managing crowds and identifying potential threats.",
+            },
+            {
+              title: "Manned guarding contracts",
+              text: "We offer flexible contracts that suit your security needs and focus on strategies that align with client goals.",
+            },
+            {
+              title: "Instant security solutions designed to cater to your needs",
+              text: "We provide manned guarding services for immediate support. Whether for emergencies or last-minute requirements, Wise-K9 stands beside you.",
+            },
+          ].map((section, index) => (
+            <div key={index}>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+                {section.title}
+              </h3>
+
+              <div className="flex items-center gap-3 mb-6">
+                <div className="w-8 h-[3px] bg-black"></div>
+                <div className="w-12 h-[3px] bg-[#DA1A27]"></div>
+              </div>
+
+              <p className="text-gray-600 leading-relaxed">
+                {section.text}
+              </p>
+            </div>
+          ))}
+
+        </div>
+
       </div>
     </section>
   );

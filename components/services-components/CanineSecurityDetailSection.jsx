@@ -1,102 +1,119 @@
-import Link from 'next/link';
-import { FaCheckCircle, FaStar, FaShieldAlt, FaClock, FaPaw } from 'react-icons/fa';
+import Image from "next/image";
+import { Check } from "lucide-react";
 
-export default function CanineSecurityDetailSection() {
+export default function CanineSecuritySection() {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
-          {/* Image Section */}
-          <div className="relative">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="/services/canine.jpg"
-                alt="Canine Security Services"
-                className="w-full h-auto object-cover transition-transform duration-700 hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-            </div>
+    <section className="relative w-full bg-white py-24 overflow-hidden">
 
-            {/* Stats Badge */}
-            <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
-              <div className="flex items-center">
-                <div className="mr-4">
-                  <FaPaw className="text-[#ED1D2B] text-2xl" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-gray-900">K9</div>
-                  <div className="text-sm text-gray-600">Elite</div>
-                </div>
-              </div>
+      {/* Decorative Accent */}
+      <div className="absolute -left-24 top-52 w-80 h-80 bg-[#DA1A27]/5 rounded-full blur-3xl"></div>
+
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+
+        {/* ================= HERO GRID ================= */}
+        <div className="grid md:grid-cols-2 gap-16 items-center">
+
+          {/* Image */}
+          <div className="relative group">
+            <div className="absolute -inset-2 bg-[#DA1A27]/10 rounded-2xl blur-xl group-hover:bg-[#DA1A27]/20 transition duration-500"></div>
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <Image
+                src="/services/canine.jpg" // Replace with actual path
+                alt="Wise-K9 Canine Security"
+                width={800}
+                height={600}
+                className="w-full h-full object-cover hover:scale-105 transition duration-700"
+              />
             </div>
           </div>
 
-          {/* Content Section */}
-          <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              Professional <span className="text-[#ED1D2B]">Canine Security</span> Solutions
+          {/* Content */}
+          <div>
+            <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              Outstanding Canine Security
             </h2>
 
-            <p className="text-gray-600 text-lg leading-relaxed">
-              Canine security represents a unique form of vigilance that leverages the natural abilities of dogs to detect suspicious activity. 
-              Dogs possess an extraordinary sense of smell and hearing that far exceeds human capabilities, making them invaluable assets in security operations. 
-              Our canine security services are often more effective than traditional manned guarding methods, providing superior detection and deterrence capabilities.
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-[3px] bg-black"></div>
+              <div className="w-16 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <ul className="space-y-4">
+              {[
+                "Highly trained professional dog handlers",
+                "Enhanced detection and deterrence capabilities",
+                "Rapid response and proactive threat prevention",
+                "Ideal for high-risk and large premises",
+              ].map((item, index) => (
+                <li key={index} className="flex items-center gap-3 text-gray-700">
+                  <div className="w-6 h-6 flex items-center justify-center rounded-full bg-[#DA1A27]/10">
+                    <Check size={16} className="text-[#DA1A27]" />
+                  </div>
+                  {item}
+                </li>
+              ))}
+            </ul>
+
+            <button className="mt-8 px-6 py-3 bg-[#DA1A27] text-white rounded-xl shadow-lg hover:bg-[#b51620] transition duration-300">
+              Request Canine Security
+            </button>
+          </div>
+        </div>
+
+        {/* ================= CONTENT BLOCKS ================= */}
+        <div className="max-w-5xl space-y-16 mt-24">
+
+          {/* Section 1 */}
+          <div>
+            <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+              Our Canine Security Services are leading the way
+            </h3>
+
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-8 h-[3px] bg-black"></div>
+              <div className="w-12 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <p className="text-gray-600 leading-relaxed">
+              Canine security is a unique form of vigilance. Animals,
+              especially dogs, are excellent observers and have a natural
+              ability to detect suspicious activity — just like your dog at
+              home is alert at night. Contact us for professional canine
+              security and guard services.
             </p>
 
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-800">Our Canine Security Services Include:</h3>
-
-              <ul className="space-y-3">
-                {[
-                  "Professional canine security and guard services",
-                  "Police dog handlers with high standards",
-                  "Mandatory dog handler training programs",
-                  "Dog handler apprenticeships available",
-                  "Specialized services for security-related concerns",
-                  "Canine units with dogs and handlers for detection",
-                  "Detection capabilities for suspicious things, persons, or activities",
-                  "Comprehensive security solutions with advanced detection",
-                  "Patrol and perimeter security with K9 units",
-                  "Emergency response support with trained dogs"
-                ].map((service, index) => (
-                  <li key={index} className="flex items-start">
-                    <FaCheckCircle className="text-[#ED1D2B] mt-1 mr-3 flex-shrink-0" />
-                    <span className="text-gray-700">{service}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Trust Indicators */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
-              <div className="flex items-center">
-                <FaShieldAlt className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">SIA Licensed Handlers</span>
-              </div>
-              <div className="flex items-center">
-                <FaPaw className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Trained K9 Units</span>
-              </div>
-              <div className="flex items-center">
-                <FaClock className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">24/7 Availability</span>
-              </div>
-              <div className="flex items-center">
-                <FaStar className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">High Standards</span>
-              </div>
-            </div>
-
-            {/* CTA Button */}
-            <div className="pt-6">
-              <Link
-                href="/contact"
-                className="inline-block bg-[#ED1D2B] hover:bg-[#c01522] text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg"
-              >
-                Request Security Service
-              </Link>
-            </div>
+            <p className="text-gray-600 leading-relaxed mt-4">
+              Canine security is often more effective than traditional manned
+              guarding. In London, canine security provides reliable solutions
+              to all security-related concerns.
+            </p>
           </div>
+
+          {/* Section 2 */}
+          <div>
+            <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+              Wise-K9 Provides Security solutions for Everyone and Everywhere
+            </h3>
+
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-8 h-[3px] bg-black"></div>
+              <div className="w-12 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <p className="text-gray-600 leading-relaxed">
+              If you're looking for police dog handlers, we offer professionals
+              who meet the highest standards. Dog handler training is mandatory,
+              ensuring our handlers are more capable than other security
+              personnel.
+            </p>
+
+            <p className="text-gray-600 leading-relaxed mt-4">
+              We also offer dog handler apprenticeships. Want to know more about
+              police dog handler requirements in the UK? Wise-K9 Security
+              provides unique security solutions tailored to your needs.
+            </p>
+          </div>
+
         </div>
       </div>
     </section>

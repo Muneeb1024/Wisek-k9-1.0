@@ -6,25 +6,22 @@ export default function ConstructionSecurityFAQ() {
 
   const faqs = [
     {
-      question: "What are our site security services?",
-      answer: "Our construction site security services include trained guards, equipment protection, access control management, overnight security coverage, site fencing services, and security camera installation to protect your construction site."
+      question: "Can you provide overnight security for construction projects?",
+      answer: "Absolutely yes, we deploy our guard to protect the site throughout the night from unauthorized access to equipment and materials."
     },
     {
-      question: "Do you provide overnight security?",
-      answer: "Yes, we provide comprehensive overnight security coverage to ensure your construction site remains secure 24/7, protecting valuable materials and equipment from theft and vandalism."
+      question: "Do you monitor equipment and materials?",
+      answer: "Yes, our deployed guards monitor equipment and materials and protect the site from any intruder."
     },
     {
-      question: "How do you monitor equipment and materials?",
-      answer: "Our trained security personnel use a combination of physical patrols, surveillance systems, and access control measures to monitor and protect equipment and materials on your construction site."
+      question: "Can you manage access control for workers and visitors?",
+      answer: "Yes, we put a physical barrier such as perimeter fencing that helps us to deter unauthorized persons from entering the premises."
     },
     {
-      question: "What areas do you cover?",
-      answer: "We provide construction security services across the South East region, London, and UK-wide. Our primary focus is on the South East with strong coverage in areas like Camberley and surrounding regions."
+      question: "Are your guards trained to handle emergencies?",
+      answer: "Yes, they are trained to tackle emergencies and provide first-aid."
     },
-    {
-      question: "Do your guards receive special training for construction sites?",
-      answer: "Yes, our security guards receive specialized training for construction site environments, including knowledge of safety protocols, site-specific challenges, and proper procedures for construction site security."
-    }
+    
   ];
 
   const toggleFAQ = (index) => {

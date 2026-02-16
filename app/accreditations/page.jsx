@@ -7,8 +7,8 @@ import ISOCertificationsSection from "../../components/accreditation-components/
 import IndustryMembershipsSection from "../../components/accreditation-components/IndustryMembershipsSection";
 import ComplianceSafetyCertificationsSection from "../../components/accreditation-components/ComplianceSafetyCertificationsSection";
 import VerificationSection from "../../components/accreditation-components/VerificationSection";
-import Testimonials from "../../components/common-components/Testimonials";
-import PremiumAboutCTALight from "../../components/common-components/AboutCTALight";
+import Testimonials from "../../components/extra-components/Testimonials";
+import PremiumAboutCTALight from "../../components/extra-components/AboutCTALight";
 
 export default function AccreditationsPage() {
   return (

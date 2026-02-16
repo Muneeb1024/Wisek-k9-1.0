@@ -21,7 +21,7 @@ export default function AboutPage() {
         <WhoWeAre />
         <HowWeWork/>
         <WhyChooseUs />
-        <ClientSuccess/>
+        {/* <ClientSuccess/> */}
         <PremiumServicesSolution/>
         <OurCommitment/>
         <SectorsWeCover/>

@@ -4,18 +4,16 @@ import EventSecurityHero from "../../../components/services-components/EventSecu
 import EventSecurityDetailSection from "../../../components/services-components/EventSecurityDetailSection";
 import EventSecurityBenefits from "../../../components/services-components/EventSecurityBenefits";
 import EventSecurityFAQ from "../../../components/services-components/EventSecurityFAQ";
-import PremiumAboutCTALight from "../../../components/common-components/AboutCTALight";
-import Testimonials from "../../../components/common-components/Testimonials";
+import MapAndContact from "../../../components/common-components/MapAndContact";
 
 export default function EventSecurityPage() {
   return (
     <>
       <EventSecurityHero />
       <EventSecurityDetailSection />
-      <EventSecurityBenefits />
+      {/* <EventSecurityBenefits /> */}
       <EventSecurityFAQ />
-      <Testimonials />
-      <PremiumAboutCTALight />
+      <MapAndContact />
     </>
   );
 }

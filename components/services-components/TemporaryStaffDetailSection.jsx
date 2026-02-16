@@ -1,119 +1,106 @@
-import Link from 'next/link';
-import { FaCheckCircle, FaStar, FaShieldAlt, FaClock, FaUserTie, FaHardHat, FaLock } from 'react-icons/fa';
+import Image from "next/image";
 
-export default function TemporaryStaffDetailSection() {
+export default function TemporarySecuritySection() {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
-          {/* Image Section */}
-          <div className="relative">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="/services/temporary-staff.jpg"
-                alt="Temporary Staff Support Services"
-                className="w-full h-auto object-cover transition-transform duration-700 hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-            </div>
+    <section className="relative w-full bg-gray-50 py-24 overflow-hidden">
+      
+      {/* Decorative Background Shape */}
+      <div className="absolute top-0 left-0 w-72 h-72 bg-[#DA1A27]/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
 
-            {/* Stats Badge */}
-            <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
-              <div className="flex items-center">
-                <div className="mr-4">
-                  <FaUserTie className="text-[#ED1D2B] text-2xl" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-gray-900">Flex</div>
-                  <div className="text-sm text-gray-600">Staff</div>
-                </div>
-              </div>
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+
+        {/* Top Grid */}
+        <div className="grid md:grid-cols-2 gap-16 items-center">
+
+          {/* Image */}
+          <div className="relative group">
+            <div className="absolute -inset-2 bg-[#DA1A27]/10 rounded-2xl blur-xl group-hover:bg-[#DA1A27]/20 transition duration-500"></div>
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <Image
+                src="/services/temporary-staff.jpg" // replace with actual path
+                alt="Temporary Construction Site Security"
+                width={800}
+                height={600}
+                className="w-full h-full object-cover hover:scale-105 transition duration-700"
+              />
             </div>
           </div>
 
-          {/* Content Section */}
-          <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              Professional <span className="text-[#ED1D2B]">Temporary Staff</span> Solutions
+          {/* Content */}
+          <div>
+            <h2 className="text-4xl font-bold text-gray-900 leading-tight mb-6">
+              Temporary construction site security for today and tomorrow
             </h2>
 
-            <p className="text-gray-600 text-lg leading-relaxed">
-              PROVIDING TEMPORARY SECURITY FENCING IN GLASGOW WITH NEXT-LEVEL CAPABILITIES. 
-              We help fill gaps by providing short to medium-term contracts, supplying temporary staff 
-              in Glasgow for service at the door or in-store, and integrating support service and 
-              help desk officers to manage event security.
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-[3px] bg-black"></div>
+              <div className="w-16 h-[3px] bg-[#DA1A27]"></div>
+            </div>
+
+            <p className="text-gray-600 leading-relaxed mb-6">
+              Helping fill gaps by providing short to medium-term contracts to our
+              clients, supplying temporary staff in Glasgow for service at the
+              door or in-store.
             </p>
 
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-800">Our Temporary Staff Services Include:</h3>
+            <p className="text-gray-600 leading-relaxed mb-8">
+              Integrating our support service and help desk officers to manage
+              event security and maintain order, ensuring positivity and
+              professionalism.
+            </p>
 
-              <ul className="space-y-3">
-                {[
-                  "Short to medium-term contract staffing",
-                  "Temporary staff for door and in-store services",
-                  "Support service officers for events",
-                  "Help desk officers for customer service",
-                  "Event security management",
-                  "Site security systems implementation",
-                  "Security alarms for building sites",
-                  "Temporary security fencing solutions",
-                  "Pre-screened candidates for last-minute deployments",
-                  "On-site training for temporary staff",
-                  "Flexible staffing contracts",
-                  "Full guard information provided (name, SIA credentials, photo)"
-                ].map((service, index) => (
-                  <li key={index} className="flex items-start">
-                    <FaCheckCircle className="text-[#ED1D2B] mt-1 mr-3 flex-shrink-0" />
-                    <span className="text-gray-700">{service}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Key Benefits */}
-            <div className="bg-gray-50 p-6 rounded-xl">
-              <h3 className="text-lg font-semibold text-gray-800 mb-3 flex items-center">
-                <FaStar className="text-[#ED1D2B] mr-2" />
-                Key Benefits
-              </h3>
-              <p className="text-gray-600">
-                Maintaining order while ensuring positivity and professionalism. 
-                Retaining security manpower by expanding support. Providing the right guards 
-                and preventing disruptions to operations. Offering authentic security solutions 
-                with temporary security fencing as an effective way to protect premises.
-              </p>
-            </div>
-
-            {/* Trust Indicators */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
-              <div className="flex items-center">
-                <FaShieldAlt className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">SIA Licensed Staff</span>
-              </div>
-              <div className="flex items-center">
-                <FaUserTie className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Professional Service</span>
-              </div>
-              <div className="flex items-center">
-                <FaClock className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Flexible Contracts</span>
-              </div>
-              <div className="flex items-center">
-                <FaStar className="text-[#ED1D2B] mr-3 text-lg" />
-                <span className="text-gray-700">Quality Assurance</span>
-              </div>
-            </div>
-
-            {/* CTA Button */}
-            <div className="pt-6">
-              <Link
-                href="/contact"
-                className="inline-block bg-[#ED1D2B] hover:bg-[#c01522] text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg"
-              >
-                Request Staff Support
-              </Link>
-            </div>
+            <button className="px-6 py-3 bg-[#DA1A27] text-white rounded-xl shadow-lg hover:bg-[#b51620] transition duration-300">
+              Request Security Quote
+            </button>
           </div>
+        </div>
+
+        {/* Divider */}
+        <div className="my-24 border-t border-gray-200"></div>
+
+        {/* Bottom Content Section */}
+        <div className="max-w-5xl">
+
+          <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+            Providing Temporary security fencing in Glasgow with next-level capabilities
+          </h3>
+
+          <p className="text-gray-600 leading-relaxed mb-6">
+            Focused on retaining your security manpower by expanding our unparalleled
+            support, providing the right guards, and preventing disruptions to your
+            operations.
+          </p>
+
+          <p className="text-gray-600 leading-relaxed mb-6">
+            Your building site also needs security alarms, and we offer authentic
+            security solutions to fulfill the demand. Wise-K9’s site security
+            systems are stronger and more effective.
+          </p>
+
+          <p className="text-gray-600 leading-relaxed mb-10">
+            Also, temporary security fencing is an effective way to protect your
+            premises. Hiring temporary security fencing will help prevent any kind
+            of security breaches.
+          </p>
+
+          {/* Secondary Heading */}
+          <h4 className="text-2xl font-semibold text-gray-900 mb-4">
+            Most responsible site security systems
+          </h4>
+
+          <div className="flex items-center gap-3 mb-6">
+            <div className="w-8 h-[3px] bg-black"></div>
+            <div className="w-12 h-[3px] bg-[#DA1A27]"></div>
+          </div>
+
+          <p className="text-gray-600 leading-relaxed">
+            Wise-K9 excels at security solutions. We are committed to creating
+            security solutions that improve your protection and meet your evolving
+            needs. We intend to do this in ways that create peace of mind for our
+            clients. We also provide you information regarding the guard e.g.
+            full name, SIA credentials and photo.
+          </p>
+
         </div>
       </div>
     </section>

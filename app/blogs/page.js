@@ -1,8 +1,8 @@
 import { blogData } from '../../utils/blogData';
 import Link from 'next/link';
 import Image from 'next/image';
-import Testimonials from '../../components/common-components/Testimonials';
-import AboutCTALight from '../../components/common-components/AboutCTALight';
+import Testimonials from '../../components/extra-components/Testimonials';
+import AboutCTALight from '../../components/extra-components/AboutCTALight';
 
 export const metadata = {
   title: 'Blogs - Wise-K9 Security Services',

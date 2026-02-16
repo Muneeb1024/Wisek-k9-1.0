@@ -18,8 +18,8 @@ import {
   FaLandmark,
   FaCity,
 } from "react-icons/fa";
-import Testimonials from "../../../components/common-components/Testimonials";
-import AboutCTALight from "../../../components/common-components/AboutCTALight";
+import Testimonials from "../../../components/extra-components/Testimonials";
+import AboutCTALight from "../../../components/extra-components/AboutCTALight";
 
 export default function CityDetailPage() {
   const { cityId } = useParams();
