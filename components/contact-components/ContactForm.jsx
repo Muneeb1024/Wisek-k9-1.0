@@ -160,8 +160,7 @@ export default function ContactFormSection() {
                   <div className="ml-4">
                     <h4 className="font-semibold text-gray-900">Office</h4>
                     <p className="text-gray-600 mt-1">
-                      402 Silver Square, 33rd Street<br />
-                      London, UK
+                      Regional Office -{'>'} 1 Macdowall Street, Paisley PA3 2NB, Scotland
                     </p>
                   </div>
                 </div>
