@@ -1,6 +1,6 @@
 
 export const metadata = {
-  title: " Contact Local Security Consultant | Home Security Near Me",
+  title: "Contact Local Security Consultant | Home Security Near Me",
   description:
     "Contact our certified security consultant for on-site assessment, personalized home security near me plan, fast quotes, and pro installation.",
 };
