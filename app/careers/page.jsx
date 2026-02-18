@@ -7,8 +7,7 @@ import CareerBenefitsSection from "../../components/career-components/CareerBene
 // import ApplicationProcessSection from "../../components/career-components/ApplicationProcessSection";
 // import CompanyOfficesSection from "../../components/career-components/CompanyOfficesSection";
 import CareerContactSection from "../../components/career-components/CareerContactSection";
-import Testimonials from "../../components/extra-components/Testimonials";
-import PremiumAboutCTALight from "../../components/extra-components/AboutCTALight";
+import MapAndContact from "../../components/common-components/MapAndContact";
 
 export default function CareersPage() {
   return (
@@ -21,8 +20,7 @@ export default function CareersPage() {
         {/* <ApplicationProcessSection /> */}
         {/* <CompanyOfficesSection /> */}
         <CareerContactSection />
-        <Testimonials />
-        <PremiumAboutCTALight />
+        <MapAndContact />
       </main>
     </>
   );

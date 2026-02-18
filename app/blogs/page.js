@@ -1,8 +1,7 @@
 import { blogData } from '../../utils/blogData';
 import Link from 'next/link';
 import Image from 'next/image';
-import Testimonials from '../../components/extra-components/Testimonials';
-import AboutCTALight from '../../components/extra-components/AboutCTALight';
+import MapAndContact from '../../components/common-components/MapAndContact';
 
 export const metadata = {
   title: 'Blogs - Wise-K9 Security Services',
@@ -90,8 +89,7 @@ export default function BlogsPage() {
           ))}
         </div>
       </div>
-      <Testimonials/>
-      <AboutCTALight/>
+      <MapAndContact/>
     </div>
   );
 }

@@ -1,5 +1,10 @@
-import Link from 'next/link';
-import { FaShieldAlt, FaMapMarkerAlt, FaClock, FaConciergeBell } from 'react-icons/fa';
+import Link from "next/link";
+import {
+  FaShieldAlt,
+  FaMapMarkerAlt,
+  FaClock,
+  FaConciergeBell,
+} from "react-icons/fa";
 
 export default function ServiceHero() {
   return (
@@ -43,7 +48,8 @@ export default function ServiceHero() {
               <FaClock className="text-[#ED1D2B] mr-2" /> 24/7 Service
             </div>
             <div className="flex items-center text-white/90 text-sm">
-              <FaConciergeBell className="text-[#ED1D2B] mr-2" /> Professional Staff
+              <FaConciergeBell className="text-[#ED1D2B] mr-2" /> Professional
+              Staff
             </div>
           </div>
 
@@ -54,14 +60,16 @@ export default function ServiceHero() {
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
-            COMPREHENSIVE SECURITY SOLUTIONS FOR YOUR BUSINESS AND PROPERTY
+            Your Security, Backed by a Team That’s Protected Multiple Sites
+            Nationwide
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              Explore our range of professional security services designed to protect your business, 
-              property, and people with SIA-licensed professionals and cutting-edge technology.
+              Explore our range of professional security services, delivered by
+              SIA-licensed professionals, to protect your premises, personnel, &
+              assets.
             </p>
           </div>
 
@@ -74,10 +82,10 @@ export default function ServiceHero() {
               <FaShieldAlt /> Get Free Consultation
             </Link>
             <Link
-              href="/about-us"
+              href="tel:03300434152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Learn More
+              0330 043 4152
             </Link>
           </div>
         </div>
