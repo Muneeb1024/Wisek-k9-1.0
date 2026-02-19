@@ -1,7 +1,18 @@
 const Accreditation = () => {
   return (
     <section className="w-full py-16 px-4 sm:px-6 lg:px-8">
-      
+      {/* <div style={{ width: "100%" }}>
+        <iframe
+          width="100%"
+          height="600"
+          frameBorder="0"
+          scrolling="no"
+          marginHeight={0}
+          marginWidth={0}
+          src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=QUATRO%20HOUSE,%20Frimley%20Rd,%20Frimley,%20Camberley%20GU16%207ER,%20United%20Kingdom+(Wise-K9)&amp;t=&amp;z=17&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+        ></iframe>
+      </div> */}
+
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6">
           {/* Static Card 1 */}

@@ -34,7 +34,7 @@ export default function CanineSecurityHero() {
           {/* Trust Indicators */}
           <div className="flex flex-wrap justify-center gap-6 mb-4">
             <div className="flex items-center text-white/90 text-sm">
-              <FaShieldAlt className="text-[#ED1D2B] mr-2" /> SIA Licensed
+              <FaShieldAlt className="text-[#ED1D2B] mr-2" /> SIA Licensed 
             </div>
             <div className="flex items-center text-white/90 text-sm">
               <FaMapMarkerAlt className="text-[#ED1D2B] mr-2" /> 87% UK Coverage
@@ -54,15 +54,13 @@ export default function CanineSecurityHero() {
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
-            OUTSTANDING CANINE SECURITY
+            UK-Trusted K9 Security 
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              Providing canine services that are more effective than traditional security methods. 
-              Professionals who meet the highest standards. OUR CANINE SECURITY SERVICES ARE LEADING THE WAY.
-            </p>
+              Need immediate, visible security? Our rapid-deployment K9 units provide a commanding presence that ensures complete site protection and rapid response to any activity.</p>
           </div>
 
           {/* CTA Buttons */}
@@ -74,10 +72,10 @@ export default function CanineSecurityHero() {
               <FaShieldAlt /> Get Free Case Evaluation
             </Link>
             <Link
-              href="/about-us"
+              href="tel:03300434152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Learn More
+              0330 043 4152
             </Link>
           </div>
         </div>
