@@ -5,6 +5,7 @@ import Footer from "../components/common-components/Footer";
 
 export const metadata = {
   title: "Security Service | Certified SIA Security Licence Guards",
+  title: "Wise-K9 Security Services | Certified SIA Licensed Guards",
   description:
     "Security service with SIA security licence certified guards and security guard services. 24/7 patrols, rapid incident response.",
 };
