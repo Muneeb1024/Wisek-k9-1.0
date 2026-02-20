@@ -83,7 +83,7 @@ export default function WhyUS() {
           <div className="inline-flex items-center justify-center mb-6">
             <div className="w-16 h-1 bg-[#ED1D2B] rounded-full"></div>
             <span className="mx-4 text-[#ED1D2B] text-sm font-semibold tracking-widest uppercase">
-              Why Us
+              Why Us?
             </span>
             <div className="w-16 h-1 bg-[#ED1D2B] rounded-full"></div>
           </div>
