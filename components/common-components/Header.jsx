@@ -754,7 +754,7 @@ export default function NewHeader() {
             </div>
 
             {/* Sectors - Expandable */}
-            <div className="pt-4 border-t border-white/10">
+            {/* <div className="pt-4 border-t border-white/10">
               <button
                 onClick={() => setOpenSectors(!openSectors)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
@@ -799,10 +799,10 @@ export default function NewHeader() {
                   );
                 })}
               </div>
-            </div>
+            </div> */}
 
             {/* Regions - Expandable */}
-            <div className="pt-4 border-t border-white/10">
+            {/* <div className="pt-4 border-t border-white/10">
               <button
                 onClick={() => setOpenRegions(!openRegions)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
@@ -847,10 +847,10 @@ export default function NewHeader() {
                   );
                 })}
               </div>
-            </div>
+            </div> */}
 
             {/* Cities - Expandable */}
-            <div className="pt-4 border-t border-white/10">
+            {/* <div className="pt-4 border-t border-white/10">
               <button
                 onClick={() => setOpenCities(!openCities)}
                 className={`flex items-center justify-between w-full text-left text-lg font-semibold transition-colors ${
@@ -894,7 +894,7 @@ export default function NewHeader() {
                   );
                 })}
               </div>
-            </div>
+            </div> */}
 
             {/* More - Expandable */}
             <div className="pt-4 border-t border-white/10">

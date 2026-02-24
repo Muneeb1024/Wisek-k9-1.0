@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     id: 3,
-    question: 'Can services be personalized to site requirements?',
+    question: 'Can services be personalised to site requirements?',
     answer: 'Yes, Security services are planned around site-specific risks and operational needs.'
   },
   {

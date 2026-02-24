@@ -95,7 +95,7 @@ export default function PremiumHero() {
               </span>
 
               <span className="block bg-gradient-to-r from-[#ED1D2B] to-[#c01522] bg-clip-text text-transparent">
-                Premises Personnel & Assets
+                Premises, Personnel & Assets
               </span>
             </h1>
           </motion.div>

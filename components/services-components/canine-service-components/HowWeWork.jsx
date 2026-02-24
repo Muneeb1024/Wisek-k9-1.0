@@ -1,63 +1,49 @@
-import {
-  FaComments,
-  FaClipboardList,
-  FaUserShield,
-  FaEye,
-  FaBolt,
-} from "react-icons/fa";
-
 const services = [
   {
-    icon: <FaComments />,
+    icon: "/howwe/icons-1.png",
     title: "Consultation",
-    description:
-      "We begin by understanding your specific security challenges and operational requirements.",
+    description: "We begin by understanding your specific security challenges.",
   },
   {
-    icon: <FaClipboardList />,
+    icon: "/howwe/icons-2.png",
     title: "Planning",
     description:
-      "A detailed site assessment allows us to develop a strategic and structured security plan.",
+      "A detailed site assessment helps us create a comprehensive security strategy.",
   },
   {
-    icon: <FaUserShield />,
+    icon: "/howwe/icons-3.png",
     title: "Deployment",
     description:
-      "Our skilled professional and trained canine security teams are deployed to ensure effective protection.",
+      "Our skilled professional and trained guards are deployed to ensure effective protection.",
   },
   {
-    icon: <FaEye />,
+    icon: "/howwe/icons-4.png",
     title: "Deterrence",
     description:
-      "Highly visible patrols create a strong preventive presence, reducing risks before incidents occur.",
+      "Our teams patrol your site, creating a strong barrier against situations before they happen.",
   },
   {
-    icon: <FaBolt />,
+    icon: "/howwe/icons-5.png",
     title: "Swift Response",
     description:
-      "In critical situations, our rapid response teams act immediately to secure and manage the environment.",
+      "In emergencies, our teams act quickly to secure and manage any situation.",
   },
 ];
 
 function ServiceCard({ icon, title, description }) {
   return (
     <div className="flex items-start gap-4 bg-white border border-gray-200 rounded-2xl px-5 py-5 hover:shadow-md hover:border-[#ED1D2B]/20 transition-all duration-200 group">
-      {/* Icon */}
-      <div
-        className="text-[#ED1D2B] text-xl mt-0.5 flex-shrink-0 group-hover:scale-110 transition-transform duration-200"
-        aria-hidden="true"
-      >
-        {icon}
+      {/* PNG Icon */}
+      <div className="flex-shrink-0 mt-0.5">
+        <div className="w-10 h-10 bg-[#ED1D2B] rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
+          <img src={icon} alt={title} className="w-7 h-7 object-contain" />
+        </div>
       </div>
 
       {/* Text */}
       <div>
-        <h3 className="font-bold text-gray-900 text-base mb-1">
-          {title}
-        </h3>
-        <p className="text-gray-500 text-sm leading-snug">
-          {description}
-        </p>
+        <h3 className="font-bold text-gray-900 text-base mb-1">{title}</h3>
+        <p className="text-gray-500 text-sm leading-snug">{description}</p>
       </div>
     </div>
   );

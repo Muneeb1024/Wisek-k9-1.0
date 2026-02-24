@@ -195,27 +195,23 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    href="/services"
-                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
-                  >
-                    Services
-                  </Link>
+                
                 </li>
+               
                 <li>
                   <Link
-                    href="/career"
-                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
-                  >
-                    Career
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact"
+                    href="/contact-us"
                     className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
                   >
                     Contact Us
+                  </Link>
+                </li>
+                 <li>
+                  <Link
+                    href="/careers"
+                    className="text-gray-300 hover:text-red-600 transition-colors duration-300 text-base inline-block hover:translate-x-1 transform"
+                  >
+                    Career
                   </Link>
                 </li>
               </ul>
@@ -243,10 +239,10 @@ export default function Footer() {
                   </span>
                 </Link> */}
 
-                <li className="text-gray-300 text-base"><Link href={"/services"}>Services</Link></li>
-                <li className="text-gray-300 text-base"><Link href={"/services/manned-guards"}>Manned guarding</Link></li>
+                <li className="text-gray-300 text-base"><Link href={"/services/canine-security"}>Canine Security</Link></li>
+                <li className="text-gray-300 text-base"><Link href={"/services/manned-guards"}>Manned Guarding</Link></li>
                 <li className="text-gray-300 text-base"><Link href={"/services/construction-security"}>Construction Security</Link></li>
-                <li className="text-gray-300 text-base"><Link href={"/services/temporary-staff"}>Temporary staff support services</Link></li>
+                <li className="text-gray-300 text-base"><Link href={"/services"}>Services</Link></li>
                 
 
                 <Link href={"/construction-security"}>

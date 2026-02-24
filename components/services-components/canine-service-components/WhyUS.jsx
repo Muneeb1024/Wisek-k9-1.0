@@ -1,39 +1,33 @@
 "use client";
 import { motion } from "framer-motion";
-import {
-  FaShieldAlt,
-  FaCertificate,
-  FaMapMarkerAlt,
-  FaClock,
-} from "react-icons/fa";
 
 const achievements = [
   {
     title: "Handler Excellence",
     description:
       "Every handler receives training and certification to meet the highest industry standards.",
-    icon: <FaShieldAlt className="w-8 h-8" />,
+    icon: "/whyus/icons-1.png", // Dummy PNG
     color: "from-[#ED1D2B] to-[#c01522]",
   },
   {
     title: "Swift Action",
     description:
       "Wise-K9 teams are trained to respond quickly and effectively to any security situation.",
-    icon: <FaCertificate className="w-8 h-8" />,
+    icon: "/whyus/icons-2.png",
     color: "from-[#ED1D2B] to-[#c01522]",
   },
   {
     title: "Custom Solutions",
     description:
       "We understand that every client has unique security needs, which is why we offer flexible services from event safety to property patrols and emergency response.",
-    icon: <FaMapMarkerAlt className="w-8 h-8" />,
+    icon: "/whyus/icons-3.png",
     color: "from-[#ED1D2B] to-[#c01522]",
   },
   {
     title: "24/7 Assurance",
     description:
       "Security threats don’t follow a schedule, and neither do we. Wise-K9 operates around the clock, ensuring your property, assets, and people are protected at all times.",
-    icon: <FaClock className="w-8 h-8" />,
+    icon: "/whyus/icons-4.png",
     color: "from-[#ED1D2B] to-[#c01522]",
   },
 ];
@@ -67,12 +61,10 @@ export default function WhyUS() {
       id="excellence"
       className="relative overflow-hidden bg-gradient-to-b from-white to-gray-50 py-16"
     >
-      {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#ED1D2B] to-white opacity-20"></div>
-      {/* <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-white to-[#ED1D2B] opacity-20"></div> */}
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        {/* Premium Heading */}
+        {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -89,14 +81,17 @@ export default function WhyUS() {
           </div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Why Choose <span className="text-[#ED1D2B]">Canine Service?</span> 
+            Why Choose Our <span className="text-[#ED1D2B]">Canine Service?</span>
           </h2>
 
           <p className="text-md text-gray-600 max-w-3xl mx-auto leading-relaxed">
-         When you choose Wise-K9, you choose a smarter approach to protection, where SIA-licensed handlers and professionally trained dogs work as one proactive team.  </p>
+            When you choose Wise-K9, you choose a smarter approach to protection,
+            where SIA-licensed handlers and professionally trained dogs work as
+            one proactive team.
+          </p>
         </motion.div>
 
-        {/* Achievements Grid with Premium Design */}
+        {/* Cards */}
         <motion.div
           variants={container}
           initial="hidden"
@@ -110,36 +105,35 @@ export default function WhyUS() {
               variants={item}
               className="group relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#ED1D2B]/30"
             >
-              {/* Gradient border effect */}
               <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-[#ED1D2B] to-[#c01522] opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10 blur-sm"></div>
 
               <div className="h-full p-6 text-center">
-                {/* Icon Circle with Premium Gradient */}
+                {/* PNG Image Circle */}
                 <div
                   className={`w-16 h-16 bg-gradient-to-r ${achievement.color} rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg transition-all duration-500 group-hover:scale-110 group-hover:shadow-xl`}
                 >
                   <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
-                    <div className="text-white">{achievement.icon}</div>
+                    <img
+                      src={achievement.icon}
+                      alt={achievement.title}
+                      className="w-10 h-10 object-contain"
+                    />
                   </div>
                 </div>
 
                 <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-[#ED1D2B] transition-colors duration-300">
                   {achievement.title}
                 </h3>
+
                 <p className="text-gray-600 text-xs leading-relaxed">
                   {achievement.description}
                 </p>
 
-                {/* Hover effect line */}
                 <div className="mt-4 h-0.5 bg-gradient-to-r from-transparent via-[#ED1D2B] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
             </motion.div>
           ))}
         </motion.div>
-
-        {/* Subtle background elements */}
-        {/* <div className="absolute top-1/4 left-10 w-32 h-32 bg-[#ED1D2B]/5 rounded-full blur-2xl -z-10"></div> */}
-        {/* <div className="absolute bottom-1/4 right-10 w-48 h-48 bg-[#ED1D2B]/5 rounded-full blur-2xl -z-10"></div> */}
       </div>
     </section>
   );

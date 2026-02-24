@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { FaShieldAlt, FaCheckCircle, FaGlobeEurope } from 'react-icons/fa';
 
+
 export default function AboutHero() {
   return (
     <section
@@ -91,16 +92,16 @@ export default function AboutHero() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
             <Link
-              href="/contact"
+              href="/contact-us"
               className="px-8 py-3 bg-[#ED1D2B] hover:bg-[#c01522] text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105"
             >
               Contact Us
             </Link>
             <Link
-              href="/contact"
+              href="tel:0330 043 4152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Request a Quote
+              0330 043 4152
             </Link>
           </div>
         </div>

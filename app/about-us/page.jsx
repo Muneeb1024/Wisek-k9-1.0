@@ -8,7 +8,7 @@ import ClientSuccess from "../../components/common-components/ClientSuccess";
 import AboutFaqSection from "../../components/about-components/AboutFaqSection";
 import MapAndContact from "../../components/common-components/MapAndContact";
 import OurCommitment from "../../components/about-components/OurCommitment";
-import SectorsWeCover from "../../components/common-components/SectorsWeCover";
+import SectorsWeCover from "../../components/common-components/Sectors";
 import GlimpseOfInstagram from "../../components/common-components/GlimpseOfInstagram";
 // import ContactForm from "../../components/Contactform";
 

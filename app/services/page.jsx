@@ -2,7 +2,7 @@ import ServiceHero from "../../components/services-components/main-service-compo
 import ServiceExcellence from "../../components/services-components/main-service-components/Service-Excellence";
 import Accreditation from "../../components/common-components/Accreditation";
 import AllServices from "../../components/services-components/main-service-components/AllServices";
-import SectorsWeCover from "../../components/common-components/SectorsWeCover";
+import SectorsWeCover from "../../components/common-components/Sectors";
 import WhyUsService from "../../components/services-components/main-service-components/WhyUsService";
 import ServiceFAQ from "../../components/services-components/main-service-components/ServiceFAQ";
 import MapAndContact from "../../components/common-components/MapAndContact"

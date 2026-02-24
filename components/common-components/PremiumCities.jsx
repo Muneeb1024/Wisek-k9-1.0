@@ -185,7 +185,7 @@ export default function PremiumCities() {
             <div className="relative z-10">
               <h3 className="text-3xl font-bold mb-4">Don't See Your City?</h3>
               <p className="text-xl mb-6 text-white/90">
-                We cover 87% of the UK. Contact us to discuss tailored security
+                We cover 87% of the UK. Contact us to discuss personlised security
                 solutions.
               </p>
                   <a

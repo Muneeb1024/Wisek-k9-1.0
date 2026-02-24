@@ -1,11 +1,16 @@
-import Link from 'next/link';
-import { FaShieldAlt, FaMapMarkerAlt, FaClock, FaUserShield } from 'react-icons/fa';
+import Link from "next/link";
+import {
+  FaShieldAlt,
+  FaMapMarkerAlt,
+  FaClock,
+  FaHardHat,
+} from "react-icons/fa";
 
-export default function MannedGuardingHero() {
+export default function ConstructionSecurityHero() {
   return (
     <section
       className="relative w-full h-[70vh] flex items-center justify-center overflow-hidden"
-      aria-label="Manned Guarding Hero Section"
+      aria-label="Construction Security Hero Section"
     >
       {/* Background Video with Overlay */}
       <div className="absolute inset-0 z-0">
@@ -37,31 +42,30 @@ export default function MannedGuardingHero() {
               <FaShieldAlt className="text-[#ED1D2B] mr-2" /> SIA Licensed
             </div>
             <div className="flex items-center text-white/90 text-sm">
-              <FaMapMarkerAlt className="text-[#ED1D2B] mr-2" /> Nationwide Coverage
+              <FaMapMarkerAlt className="text-[#ED1D2B] mr-2" /> 87% UK Coverage
             </div>
             <div className="flex items-center text-white/90 text-sm">
               <FaClock className="text-[#ED1D2B] mr-2" /> 24/7 Service
             </div>
             <div className="flex items-center text-white/90 text-sm">
-              <FaUserShield className="text-[#ED1D2B] mr-2" /> Professional Guards
+              <FaHardHat className="text-[#ED1D2B] mr-2" /> Professional Guards
             </div>
           </div>
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            MANNED <span className='text-[#ED1D2B]'>GUARDING</span>
+            Construction <span className="text-[#ED1D2B]">Security</span>
           </h1>
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
-            WANT TO PROTECT YOUR BUSINESS? WE PROVIDE SIA-LICENSED SECURITY GUARDS NATIONALLY.
+            Specialist Guards for Construction Sites
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              WE PROVIDE RELIABLE MANNED GUARDING IN SURREY. Professional manned guarding focused on visibility, 
-              prevention, and rapid response to ensure your business remains secure and protected.
+              Need reliable construction site protection? Our guards conduct systematic patrols checking perimeters, monitoring equipment storage, and controlling site access, providing detailed security coverage protecting your tools, materials, and machinery throughout your project.
             </p>
           </div>
 
@@ -74,10 +78,10 @@ export default function MannedGuardingHero() {
               <FaShieldAlt /> Get Free Case Evaluation
             </Link>
             <Link
-              href="/about-us"
+              href="tel:0330 043 4152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Learn More
+              0330 043 4152
             </Link>
           </div>
         </div>

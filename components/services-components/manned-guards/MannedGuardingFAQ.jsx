@@ -5,23 +5,23 @@ import { ChevronDown } from 'lucide-react';
 const faqs = [
   {
     id: 1,
-    question: "How do K9 units enhance security compared to traditional methods?",
-    answer: "We understand that choosing the right security solution can be challenging. That’s why we offer a free consultation to assess your needs and recommend the best services for your situation. Whether you need canine security, mobile patrols, or event management, we’ll guide you every step of the way."
+    question: "How does Manned Guarding improve site security compared to technology alone?",
+    answer: "While CCTV is useful for recording, Manned Guarding provides a physical, proactive presence. Our guards can intervene in real time, conduct physical checks of entry points, and use their judgment to de-escalate situations that cameras or alarms might miss."
   },
   {
     id: 2,
-    question: "Are the dogs trained to handle specific security tasks?",
-    answer: "We understand that security needs can arise unexpectedly. That’s why we offer rapid deployment services to ensure you get the protection you need as quickly as possible."
+    question: "Are your security guards fully qualified?",
+    answer: "Yes, all Wise-K9 security personnel are SIA-licensed (Security Industry Authority) and undergo rigorous background checks. They are trained in systematic patrol routes, access control management, and emergency response protocols to ensure professional coverage."
   },
   {
     id: 3,
-    question: "Can K9 units respond to emergencies or unexpected threats??",
-    answer: 'Yes, we provide flexible staffing solutions for short-term needs, such as events, construction projects, or operational peaks. Whether you need security for a single day or a few weeks, we can accommodate your requirements.'
+    question: "Can your guards handle specific site requirements like construction or retail?",
+    answer: "Absolutely. We customise our guarding procedures to your industry. Whether it’s managing delivery logs at a warehouse, performing perimeter checks on a construction site, or providing a visible deterrent in a retail environment, our guards follow documented site-specific procedures."
   },
   {
     id: 4,
-    question: "How quickly can Wise-K9 teams be deployed?",
-    answer: 'Our combination of expertise, technology, and dedication to solving your security problems sets us apart. We don’t just provide security, we build partnerships based on trust, reliability, and results.'
+    question: "How quickly can Wise-K9 deploy Manned Guarding teams?",
+    answer: 'We pride ourselves on our responsiveness. Depending on your location and specific requirements, we can often deploy professional guards quickly to handle emergency security breaches or planned long-term contracts across our 87% UK coverage area.'
   }
 ];
 

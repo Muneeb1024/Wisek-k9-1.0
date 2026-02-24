@@ -1,9 +1,10 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Check } from "lucide-react";
 
 export default function CanineSecuritySection() {
   return (
-    <section className="relative w-full bg-white py-24 overflow-hidden">
+    <section className="relative w-full bg-white py-16 overflow-hidden">
       {/* Decorative Accent */}
       <div className="absolute -left-24 top-52 w-80 h-80 bg-[#DA1A27]/5 rounded-full blur-3xl"></div>
 
@@ -92,9 +93,9 @@ export default function CanineSecuritySection() {
               ))}
             </ul>
 
-            {/* <button className="mt-8 px-6 py-3 bg-[#DA1A27] text-white rounded-xl shadow-lg hover:bg-[#b51620] transition duration-300">
-              Request Canine Security
-            </button> */}
+            <button className="mt-8 px-6 py-3 bg-[#DA1A27] text-white rounded-xl shadow-lg hover:bg-[#b51620] transition duration-300">
+               <Link href={"/contact-us"}>Request Canine Security</Link>
+            </button>
           </div>
         </div>
       </div>

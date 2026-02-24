@@ -3,7 +3,7 @@ import Accreditation from "../components/common-components/Accreditation";
 import Excellence from "../components/home-components/Excellence";
 import PremiumServicesSection from "../components/common-components/PremiumServicesSolution";
 import WhyChoose from "../components/common-components/WhyChoose";
-import SectorsWeCover from "../components/common-components/SectorsWeCover";
+import SectorsWeCover from "../components/common-components/Sectors";
 import PremiumCities from "../components/common-components/PremiumCities";
 import ClientSuccess from "../components/common-components/ClientSuccess";
 import FeaturedBlogs from "../components/home-components/FeauturedBlogs";

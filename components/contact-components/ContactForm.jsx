@@ -1,4 +1,11 @@
-import { FaUser, FaEnvelope, FaPhoneAlt, FaComment, FaPaperPlane,FaMapMarkerAlt } from 'react-icons/fa';
+import {
+  FaUser,
+  FaEnvelope,
+  FaPhoneAlt,
+  FaComment,
+  FaPaperPlane,
+  FaMapMarkerAlt,
+} from "react-icons/fa";
 
 export default function ContactFormSection() {
   return (
@@ -10,9 +17,9 @@ export default function ContactFormSection() {
           </h2>
           <div className="w-20 h-1 bg-[#ED1D2B] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-           Let's talk about security, your ideas, your concerns, and your next steps. We'll provide the expertise to help you move forward with confidence.
-
-
+            Let's talk about security, your ideas, your concerns, and your next
+            steps. We'll provide the expertise to help you move forward with
+            confidence.
           </p>
         </div>
 
@@ -22,8 +29,11 @@ export default function ContactFormSection() {
             <form className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="relative">
-                  <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                    Full Name 
+                  <label
+                    htmlFor="name"
+                    className="block text-sm font-medium text-gray-700 mb-2"
+                  >
+                    Full Name
                   </label>
                   <div className="relative">
                     <input
@@ -39,8 +49,11 @@ export default function ContactFormSection() {
                 </div>
 
                 <div className="relative">
-                  <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                    Email Address 
+                  <label
+                    htmlFor="email"
+                    className="block text-sm font-medium text-gray-700 mb-2"
+                  >
+                    Email Address
                   </label>
                   <div className="relative">
                     <input
@@ -58,7 +71,10 @@ export default function ContactFormSection() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="relative">
-                  <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
+                  <label
+                    htmlFor="phone"
+                    className="block text-sm font-medium text-gray-700 mb-2"
+                  >
                     Phone Number
                   </label>
                   <div className="relative">
@@ -74,8 +90,11 @@ export default function ContactFormSection() {
                 </div>
 
                 <div className="relative">
-                  <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-2">
-                    Subject 
+                  <label
+                    htmlFor="subject"
+                    className="block text-sm font-medium text-gray-700 mb-2"
+                  >
+                    Subject
                   </label>
                   <div className="relative">
                     <input
@@ -92,7 +111,10 @@ export default function ContactFormSection() {
               </div>
 
               <div className="relative">
-                <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
+                <label
+                  htmlFor="message"
+                  className="block text-sm font-medium text-gray-700 mb-2"
+                >
                   Your Message *
                 </label>
                 <div className="relative">
@@ -122,8 +144,10 @@ export default function ContactFormSection() {
           {/* Contact Information */}
           <div className="space-y-8">
             <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Contact Information</h3>
-              
+              <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                Contact Information
+              </h3>
+
               <div className="space-y-6">
                 <div className="flex items-start">
                   <div className="flex-shrink-0 w-12 h-12 bg-[#ED1D2B]/10 rounded-lg flex items-center justify-center">
@@ -132,7 +156,10 @@ export default function ContactFormSection() {
                   <div className="ml-4">
                     <h4 className="font-semibold text-gray-900">Phone</h4>
                     <p className="text-gray-600 mt-1">
-                      <a href="tel:03300434152" className="hover:text-[#ED1D2B] transition-colors">
+                      <a
+                        href="tel:03300434152"
+                        className="hover:text-[#ED1D2B] transition-colors"
+                      >
                         0330 043 4152
                       </a>
                     </p>
@@ -146,7 +173,10 @@ export default function ContactFormSection() {
                   <div className="ml-4">
                     <h4 className="font-semibold text-gray-900">Email</h4>
                     <p className="text-gray-600 mt-1">
-                      <a href="mailto:info@wisek9.co.uk" className="hover:text-[#ED1D2B] transition-colors">
+                      <a
+                        href="mailto:info@wisek9.co.uk"
+                        className="hover:text-[#ED1D2B] transition-colors"
+                      >
                         info@wisek9.co.uk
                       </a>
                     </p>
@@ -160,32 +190,32 @@ export default function ContactFormSection() {
                   <div className="ml-4">
                     <h4 className="font-semibold text-gray-900">Office</h4>
                     <p className="text-gray-600 mt-1">
-                      Regional Office -{'>'} 1 Macdowall Street, Paisley PA3 2NB, Scotland
+                      Regional Office -{">"} 1 Macdowall Street, Paisley PA3
+                      2NB, Scotland
                     </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="bg-gradient-to-r from-[#ED1D2B] to-[#c01522] text-white p-8 rounded-2xl">
-              <h3 className="text-xl font-bold mb-4">Business Hours</h3>
-              <ul className="space-y-2">
-                <li className="flex justify-between">
-                  <span>Monday - Friday</span>
-                  <span>8:00 AM - 6:00 PM</span>
-                </li>
-                <li className="flex justify-between">
-                  <span>Saturday</span>
-                  <span>9:00 AM - 4:00 PM</span>
-                </li>
-                <li className="flex justify-between">
-                  <span>Sunday</span>
-                  <span>Emergency Only</span>
-                </li>
-              </ul>
-              <p className="mt-4 text-sm">
-                For emergency services, please call our 24/7 hotline.
-              </p>
+            {/* Google Map */}
+            <div className="bg-white rounded-2xl shadow-lg border border-gray-200">
+              {/* <h3 className="text-xl font-bold text-gray-900 mb-4">
+                Our Location
+              </h3> */}
+
+              <div className="w-full h-[300px] rounded-xl overflow-hidden">
+                <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2493.7137778912243!2d-0.7499815!3d51.31639!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22599750db13bfeb%3A0x78773208ca71e601!2sWise-K9%20LTD!5e0!3m2!1sen!2s!4v1771852926803!5m2!1sen!2s"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Wise-K9 Security Location"
+              />
+              </div>
             </div>
           </div>
         </div>

@@ -1,18 +1,16 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Check } from "lucide-react";
 
 export default function ConstructionSecuritySection() {
   return (
-    <section className="relative w-full bg-white py-24 overflow-hidden">
-
+    <section className="relative w-full bg-white py-16 overflow-hidden">
       {/* Decorative Background Accent */}
       <div className="absolute -left-24 top-60 w-80 h-80 bg-[#DA1A27]/5 rounded-full blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-
         {/* Top Grid */}
         <div className="grid md:grid-cols-2 gap-16 items-center">
-
           {/* Image */}
           <div className="relative group">
             <div className="absolute -inset-2 bg-[#DA1A27]/10 rounded-2xl blur-xl group-hover:bg-[#DA1A27]/20 transition duration-500"></div>
@@ -30,7 +28,7 @@ export default function ConstructionSecuritySection() {
           {/* Content */}
           <div>
             <h2 className="text-4xl font-bold text-gray-900 leading-tight mb-6">
-              Wise-K9 Offers All-in-one Construction Security
+              Professional Construction Site Security Service
             </h2>
 
             <div className="flex items-center gap-3 mb-6">
@@ -39,9 +37,21 @@ export default function ConstructionSecuritySection() {
             </div>
 
             <p className="text-gray-600 leading-relaxed mb-6">
-              What are our site security services? We provide comprehensive
-              solutions tailored to the unique needs of your construction site
-              in the South East region.
+              Construction sites need security personnel who understand
+              construction environments and know what to protect. Wise-K9
+              provides exactly that.
+            </p>
+            <p className="text-gray-600 leading-relaxed mb-6">
+              Our guards control site access, verify credentials before allowing
+              entry, patrol perimeters checking fencing and gates, monitor
+              equipment storage areas, and maintain detailed visitor logs
+              throughout all shifts.
+            </p>
+            <p className="text-gray-600 leading-relaxed mb-6">
+              Our personnel stay assigned to your site, becoming familiar with
+              your layout and operations, which makes their protection stronger
+              over time. Reach out today for a free site assessment and
+              personalised quote.
             </p>
 
             <ul className="space-y-4">
@@ -50,7 +60,10 @@ export default function ConstructionSecuritySection() {
                 "Safeguard your construction site and enhance protection.",
                 "Making advanced security crucial.",
               ].map((item, index) => (
-                <li key={index} className="flex items-start gap-3 text-gray-700">
+                <li
+                  key={index}
+                  className="flex items-start gap-3 text-gray-700"
+                >
                   <div className="w-6 h-6 flex items-center justify-center rounded-full bg-[#DA1A27]/10 mt-1">
                     <Check size={16} className="text-[#DA1A27]" />
                   </div>
@@ -60,18 +73,17 @@ export default function ConstructionSecuritySection() {
             </ul>
 
             <button className="mt-8 px-6 py-3 bg-[#DA1A27] text-white rounded-xl shadow-lg hover:bg-[#b51620] transition duration-300">
-              Request Site Security
+               <Link href={"/contact-us"}>Request Site Security</Link>
             </button>
           </div>
         </div>
 
         {/* Divider */}
-        <div className="my-24 border-t border-gray-200"></div>
+        {/* <div className="my-24 border-t border-gray-200"></div> */}
 
-        <div className="max-w-5xl space-y-16">
-
+        {/* <div className="max-w-5xl space-y-16"> */}
           {/* Feel Safe Section */}
-          <div>
+          {/* <div>
             <h3 className="text-3xl font-semibold text-gray-900 mb-4">
               Feel Safe with Us at Your Construction Site
             </h3>
@@ -89,12 +101,13 @@ export default function ConstructionSecuritySection() {
               easy and it needs heavy investment. So, we offer services to make
               sure your construction should not stop.
             </p>
-          </div>
+          </div> */}
 
           {/* Quote Process Section */}
-          <div>
+          {/* <div>
             <h3 className="text-2xl font-semibold text-gray-900 mb-4">
-              What Happens After You Request a Quote for Wise-K9 Security Guard Services?
+              What Happens After You Request a Quote for Wise-K9 Security Guard
+              Services?
             </h3>
 
             <div className="flex items-center gap-3 mb-6">
@@ -109,10 +122,10 @@ export default function ConstructionSecuritySection() {
               manage your budget. We maintain regular contact with our clients
               to provide even better services.
             </p>
-          </div>
+          </div> */}
 
           {/* Temporary Security Section */}
-          <div>
+          {/* <div>
             <h3 className="text-2xl font-semibold text-gray-900 mb-4">
               Temporary Construction Site Security
             </h3>
@@ -128,9 +141,8 @@ export default function ConstructionSecuritySection() {
               reduces financial loss, prevents site breaches, and enhances the
               site's importance, making it more prestigious.
             </p>
-          </div>
-
-        </div>
+          </div> */}
+        {/* </div> */}
       </div>
     </section>
   );
