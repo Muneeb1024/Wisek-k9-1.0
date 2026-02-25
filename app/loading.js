@@ -21,9 +21,9 @@ export default function Loading() {
               scale: { duration: 1.5, repeat: Infinity, repeatType: "reverse", ease: "easeInOut" },
             }}
           >
+
             <FaShieldAlt className="text-[#ED1C2A] text-5xl" />
           </motion.div>
-
           {/* Loading text with animation */}
           <motion.p
             className="text-white text-xl font-semibold"

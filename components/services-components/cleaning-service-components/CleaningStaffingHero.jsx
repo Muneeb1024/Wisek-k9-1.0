@@ -1,11 +1,11 @@
 import Link from 'next/link';
-import { FaShieldAlt, FaMapMarkerAlt, FaClock, FaUsers } from 'react-icons/fa';
+import { FaShieldAlt, FaMapMarkerAlt, FaClock, FaBroom } from 'react-icons/fa';
 
-export default function EventSecurityHero() {
+export default function CleaningStaffingHero() {
   return (
     <section
       className="relative w-full h-[70vh] flex items-center justify-center overflow-hidden"
-      aria-label="Event Security Hero Section"
+      aria-label="Cleaning & Staffing Services Hero Section"
     >
       {/* Background Video with Overlay */}
       <div className="absolute inset-0 z-0">
@@ -43,28 +43,32 @@ export default function EventSecurityHero() {
               <FaClock className="text-[#ED1D2B] mr-2" /> 24/7 Service
             </div>
             <div className="flex items-center text-white/90 text-sm">
-              <FaUsers className="text-[#ED1D2B] mr-2" /> Event Specialists
+              <FaBroom className="text-[#ED1D2B] mr-2" /> Professional Cleaners
             </div>
           </div>
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            EVENT <span className='text-[#ED1D2B]'>SECURITY</span>
+            CLEANING & <span className='text-[#ED1D2B]'>STAFFING</span>
           </h1>
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
-            BEST OF A KIND EVENT SECURITY
+            Cleaning and Staffing Solutions for Offices, Sites, and Properties
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              Are you planning a gathering or party and looking for Event security? Do not worry, 
-              Wise-K9 assure to keep every attendee safe so you can have fun with your guests and friends. 
-              Our professional team assesses risks and monitors suspicious activities.
-            </p>
+              We offer comprehensive, fully managed cleaning services for corporate offices, industrial premises, and residential properties throughout the UK. Our cleaning staff is deployed on a structured schedule, ensuring every site is maintained to a consistently high standard.</p>
           </div>
+
+          {/* Tagline */}
+          {/* <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg max-w-2xl mx-auto">
+            <p className="text-white font-semibold">
+              WE PARTNER WITH CLIENTS FROM DIFFERENT BUSINESSES, LOOKING TO CREATE THE BEST LEGACY.
+            </p>
+          </div> */}
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
@@ -75,10 +79,10 @@ export default function EventSecurityHero() {
               <FaShieldAlt /> Get Free Case Evaluation
             </Link>
             <Link
-              href="/about-us"
+              href="tel:0330 043 4152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Learn More
+              0330 043 4152
             </Link>
           </div>
         </div>

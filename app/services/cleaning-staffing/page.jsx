@@ -1,20 +1,24 @@
 "use client";
-
-import CleaningStaffingHero from "../../../components/services-components/CleaningStaffingHero";
-import CleaningStaffingDetailSection from "../../../components/services-components/CleaningStaffingDetailSection";
-import CleaningStaffingBenefits from "../../../components/services-components/CleaningStaffingBenefits";
-import CleaningStaffingFAQ from "../../../components/services-components/CleaningStaffingFAQ";
+import CanineSecurityHero from "../../../components/services-components/cleaning-service-components/CleaningStaffingHero";
+import Accreditation from "../../../components/common-components/Accreditation";
+import CanineSecurityDetailSection from "../../../components/services-components/cleaning-service-components/CleaningStaffingDetailSection";
+import WhyUs from "../../../components/services-components/cleaning-service-components/WhyUS";
+import HowWeWork from "../../../components/services-components/cleaning-service-components/HowWeWork";
+import SectorsWeCover from "../../../components/common-components/Sectors";
+import CanineSecurityFAQ from "../../../components/services-components/cleaning-service-components/CleaningStaffingFAQ";
 import MapAndContact from "../../../components/common-components/MapAndContact";
 
-
-export default function CleaningStaffingPage() {
+export default function CLEANINGSecurityPage() {
   return (
     <>
-      <CleaningStaffingHero />
-      <CleaningStaffingDetailSection />
-      {/* <CleaningStaffingBenefits /> */}
-      <CleaningStaffingFAQ />
-      <MapAndContact/>
+      <CanineSecurityHero />
+      <Accreditation />
+      <CanineSecurityDetailSection />
+      <WhyUs />
+      <HowWeWork/>
+      <SectorsWeCover/>
+      <CanineSecurityFAQ />
+      <MapAndContact />
     </>
   );
 }

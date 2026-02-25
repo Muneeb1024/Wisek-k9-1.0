@@ -98,7 +98,7 @@ export default function Footer() {
                 <div className="text-sm text-gray-300 leading-relaxed">
                   <Link
                     href={
-                      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2493.7162146736955!2d-0.7500331874937569!3d51.31634517165279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4875d533afe0a42b%3A0xc62652e32d3c74e7!2sRegus%20-%20Camberley%20Frimley%20Rd!5e0!3m2!1sen!2s!4v1770245709456!5m2!1sen!2s"
+                      "https://maps.app.goo.gl/NMtC1gYVPKjBQmpZ6"
                     }
                     target="_blank"
                   >
@@ -116,7 +116,7 @@ export default function Footer() {
                 <div className="text-sm text-gray-300 leading-relaxed">
                   <Link
                     href={
-                      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2493.7162146736955!2d-0.7500331874937569!3d51.31634517165279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4875d533afe0a42b%3A0xc62652e32d3c74e7!2sRegus%20-%20Camberley%20Frimley%20Rd!5e0!3m2!1sen!2s!4v1770245709456!5m2!1sen!2s"
+                      "https://maps.app.goo.gl/1dhhJaGCeXdzbi1m7"
                     }
                     target="_blank"
                   >

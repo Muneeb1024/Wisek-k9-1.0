@@ -54,15 +54,13 @@ export default function MobilePatrolsHero() {
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
-            STRATEGIC APPROACH TO MOBILE PATROL SECURITY
+            Strategic Mobile Patrol Security with Immediate Response
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              Keep your property safe and secure with Wise-K9 mobile patrol services in London. 
-              We address everything related to mobile patrol security services with our strategic approach.
-            </p>
+             At Wise-K9, we understand that every property faces different security challenges. Our mobile patrol services provide flexible, personalised protection to suit your specific requirements.</p>
           </div>
 
           {/* Key Benefits */}
@@ -90,10 +88,10 @@ export default function MobilePatrolsHero() {
               <FaShieldAlt /> Get Free Case Evaluation
             </Link>
             <Link
-              href="/about-us"
+              href="tel:0330 043 4152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Learn More
+              0330 043 4152
             </Link>
           </div>
         </div>

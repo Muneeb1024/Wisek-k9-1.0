@@ -1,11 +1,11 @@
 import Link from 'next/link';
-import { FaShieldAlt, FaMapMarkerAlt, FaClock, FaUserTie } from 'react-icons/fa';
+import { FaShieldAlt, FaMapMarkerAlt, FaClock, FaUsers } from 'react-icons/fa';
 
-export default function TemporaryStaffHero() {
+export default function EventSecurityHero() {
   return (
     <section
       className="relative w-full h-[70vh] flex items-center justify-center overflow-hidden"
-      aria-label="Temporary Staff Support Services Hero Section"
+      aria-label="Event Security Hero Section"
     >
       {/* Background Video with Overlay */}
       <div className="absolute inset-0 z-0">
@@ -43,27 +43,25 @@ export default function TemporaryStaffHero() {
               <FaClock className="text-[#ED1D2B] mr-2" /> 24/7 Service
             </div>
             <div className="flex items-center text-white/90 text-sm">
-              <FaUserTie className="text-[#ED1D2B] mr-2" /> Professional Staff
+              <FaUsers className="text-[#ED1D2B] mr-2" /> Event Specialists
             </div>
           </div>
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            TEMPORARY STAFF <span className='text-[#ED1D2B]'>SUPPORT</span> 
+             
+            Event <span className='text-[#ED1D2B]'>Security</span>
           </h1>
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
-            TEMPORARY CONSTRUCTION SITE SECURITY FOR TODAY AND TOMORROW
+            Trained Event Security Officers Deployed Across the UK
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              Helping fill gaps by providing short to medium-term contracts. 
-              Supplying temporary staff for door and in-store services, 
-              integrating support service and help desk officers to manage event security.
-            </p>
+              Organising an event and need security? Let's talk. Our professional team will listen to your requirements, visit your venue, and provide a clear, personalised security plan. Contact us for a free site assessment.</p>
           </div>
 
           {/* CTA Buttons */}
@@ -75,10 +73,10 @@ export default function TemporaryStaffHero() {
               <FaShieldAlt /> Get Free Case Evaluation
             </Link>
             <Link
-              href="/about-us"
+              href="tel:0330 043 4152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Learn More
+              0330 043 4152
             </Link>
           </div>
         </div>

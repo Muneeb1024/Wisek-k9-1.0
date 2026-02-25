@@ -5,8 +5,8 @@ const Accreditation = () => {
         <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6">
           {/* Static Card 1 */}
           <a
-            href="https://www.services.sia.homeoffice.gov.uk/Pages/acs-roac.aspx?contractor=WK9LTDSC01"
-            target="_blank"
+            href="#"
+            // target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="SIA Approved Contractor"
           >
@@ -24,7 +24,7 @@ const Accreditation = () => {
           {/* Static Card 2 */}
           <a
             href="#"
-            target="_blank"
+            // target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="NASDU"
           >
@@ -42,7 +42,7 @@ const Accreditation = () => {
           {/* Static Card 3 */}
           <a
             href="#"
-            target="_blank"
+            // target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="Disability Confident Committed"
           >
@@ -60,7 +60,7 @@ const Accreditation = () => {
           {/* Static Card 4 */}
           <a
             href="#"
-            target="_blank"
+            // target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="ICO Registration"
           >
@@ -77,7 +77,7 @@ const Accreditation = () => {
 
           {/* Static Card 5 */}
           <a
-            href="https://wisek9.co.uk/wp-content/uploads/2025/02/cop-certf.pdf"
+            href="/certificates/C4.pdf"
             target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="British Assessment Bureau"
@@ -95,7 +95,7 @@ const Accreditation = () => {
 
           {/* Static Card 6 */}
           <a
-            href="https://wisek9.co.uk/wp-content/uploads/2025/02/Gold.pdf"
+            href="/certificates/C5.pdf"
             target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="Constructionline Gold Member"
@@ -113,7 +113,7 @@ const Accreditation = () => {
 
           {/* Static Card 7 */}
           <a
-            href="https://wisek9.co.uk/wp-content/uploads/2025/06/WISE-K9-LTD-14001-ASCB.pdf"
+            href="/certificates/C3.pdf"
             target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="ISO 9001:2015 Certified"
@@ -131,7 +131,7 @@ const Accreditation = () => {
 
           {/* Static Card 8 */}
           <a
-            href="https://wisek9.co.uk/wp-content/uploads/2025/06/WISE-K9-LTD-9001-ASCB.pdf"
+            href="/certificates/C2.pdf"
             target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="ISO 14001:2015 Certified"
@@ -149,7 +149,7 @@ const Accreditation = () => {
 
           {/* Static Card 9 */}
           <a
-            href="https://wisek9.co.uk/wp-content/uploads/2025/08/SC_Certificate.pdf"
+            href="/certificates/C1.pdf"
             target="_blank"
             className="group block transition-transform duration-300 hover:scale-110 flex-shrink-0"
             aria-label="SafeContractor Approved"

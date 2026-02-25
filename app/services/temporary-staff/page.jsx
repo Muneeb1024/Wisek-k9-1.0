@@ -1,19 +1,23 @@
 "use client";
-
-import TemporaryStaffHero from "../../../components/services-components/TemporaryStaffHero";
-import TemporaryStaffDetailSection from "../../../components/services-components/TemporaryStaffDetailSection";
-import TemporaryStaffBenefits from "../../../components/services-components/TemporaryStaffBenefits";
-import TemporaryStaffFAQ from "../../../components/services-components/TemporaryStaffFAQ";
+import CanineSecurityHero from "../../../components/services-components/temporarystaff-service-components/TemporaryStaffHero";
+import Accreditation from "../../../components/common-components/Accreditation";
+import CanineSecurityDetailSection from "../../../components/services-components/temporarystaff-service-components/TemporaryStaffDetailSection";
+import WhyUs from "../../../components/services-components/temporarystaff-service-components/WhyUS";
+import HowWeWork from "../../../components/services-components/temporarystaff-service-components/HowWeWork";
+import SectorsWeCover from "../../../components/common-components/Sectors";
+import CanineSecurityFAQ from "../../../components/services-components/temporarystaff-service-components/TemporaryStaffFAQ";
 import MapAndContact from "../../../components/common-components/MapAndContact";
 
-
-export default function TemporaryStaffPage() {
+export default function TEMPORARYSecurityPage() {
   return (
     <>
-      <TemporaryStaffHero />
-      <TemporaryStaffDetailSection />
-      {/* <TemporaryStaffBenefits /> */}
-      <TemporaryStaffFAQ />
+      <CanineSecurityHero />
+      <Accreditation />
+      <CanineSecurityDetailSection />
+      <WhyUs />
+      <HowWeWork/>
+      <SectorsWeCover/>
+      <CanineSecurityFAQ />
       <MapAndContact />
     </>
   );

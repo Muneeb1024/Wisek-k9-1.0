@@ -6,7 +6,7 @@ import {
   FaPaperPlane,
   FaMapMarkerAlt,
 } from "react-icons/fa";
-
+import Link from "next/link";
 export default function ContactFormSection() {
   return (
     <section className="py-20 bg-gray-50" aria-label="Contact Form Section">
@@ -189,9 +189,12 @@ export default function ContactFormSection() {
                   </div>
                   <div className="ml-4">
                     <h4 className="font-semibold text-gray-900">Office</h4>
+
                     <p className="text-gray-600 mt-1">
-                      Regional Office -{">"} 1 Macdowall Street, Paisley PA3
-                      2NB, Scotland
+                      <Link href={"/https://maps.app.goo.gl/1dhhJaGCeXdzbi1m7"}>
+                        Regional Office -{">"} 1 Macdowall Street, Paisley PA3
+                        2NB, Scotland
+                      </Link>
                     </p>
                   </div>
                 </div>
@@ -206,15 +209,15 @@ export default function ContactFormSection() {
 
               <div className="w-full h-[300px] rounded-xl overflow-hidden">
                 <iframe
-                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2493.7137778912243!2d-0.7499815!3d51.31639!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22599750db13bfeb%3A0x78773208ca71e601!2sWise-K9%20LTD!5e0!3m2!1sen!2s!4v1771852926803!5m2!1sen!2s"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Wise-K9 Security Location"
-              />
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2493.7137778912243!2d-0.7499815!3d51.31639!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22599750db13bfeb%3A0x78773208ca71e601!2sWise-K9%20LTD!5e0!3m2!1sen!2s!4v1771852926803!5m2!1sen!2s"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Wise-K9 Security Location"
+                />
               </div>
             </div>
           </div>

@@ -1,11 +1,16 @@
-import Link from 'next/link';
-import { FaShieldAlt, FaMapMarkerAlt, FaClock, FaBroom } from 'react-icons/fa';
+import Link from "next/link";
+import {
+  FaShieldAlt,
+  FaMapMarkerAlt,
+  FaClock,
+  FaUserTie,
+} from "react-icons/fa";
 
-export default function CleaningStaffingHero() {
+export default function TemporaryStaffHero() {
   return (
     <section
       className="relative w-full h-[70vh] flex items-center justify-center overflow-hidden"
-      aria-label="Cleaning & Staffing Services Hero Section"
+      aria-label="Temporary Staff Support Services Hero Section"
     >
       {/* Background Video with Overlay */}
       <div className="absolute inset-0 z-0">
@@ -37,40 +42,35 @@ export default function CleaningStaffingHero() {
               <FaShieldAlt className="text-[#ED1D2B] mr-2" /> SIA Licensed
             </div>
             <div className="flex items-center text-white/90 text-sm">
-              <FaMapMarkerAlt className="text-[#ED1D2B] mr-2" /> Nationwide Coverage
+              <FaMapMarkerAlt className="text-[#ED1D2B] mr-2" /> Nationwide
+              Coverage
             </div>
             <div className="flex items-center text-white/90 text-sm">
               <FaClock className="text-[#ED1D2B] mr-2" /> 24/7 Service
             </div>
             <div className="flex items-center text-white/90 text-sm">
-              <FaBroom className="text-[#ED1D2B] mr-2" /> Professional Cleaners
+              <FaUserTie className="text-[#ED1D2B] mr-2" /> Professional Staff
             </div>
           </div>
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            CLEANING & <span className='text-[#ED1D2B]'>STAFFING</span>
+            TEMPORARY <span className="text-[#ED1D2B]"> STAFF SUPPORT</span>
           </h1>
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
-            WISE-K9 CLEANING SERVICES
+            Trusted Temporary Security Solutions for Any Operational Demand
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
             <p className="text-white/90 text-base md:text-lg">
-              We are a leading distributor of office cleaners who are also serving commercial and domestic properties. 
-              Delivering fully managed, efficient and flexible cleaning services. We operate nationwide.
+              Flexible Staffing Solutions for Short and Medium-Term Contracts,
+              Including Door Security, In-Store Support, and Help Desk
+              Officers.{" "}
             </p>
           </div>
-
-          {/* Tagline */}
-          {/* <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg max-w-2xl mx-auto">
-            <p className="text-white font-semibold">
-              WE PARTNER WITH CLIENTS FROM DIFFERENT BUSINESSES, LOOKING TO CREATE THE BEST LEGACY.
-            </p>
-          </div> */}
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
@@ -81,10 +81,10 @@ export default function CleaningStaffingHero() {
               <FaShieldAlt /> Get Free Case Evaluation
             </Link>
             <Link
-              href="/about-US"
+              href="tel:0330 043 4152"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold rounded-full border border-white/30 transition-all duration-300 transform hover:scale-105"
             >
-              Learn More
+              0330 043 4152
             </Link>
           </div>
         </div>
