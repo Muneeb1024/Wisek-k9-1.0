@@ -83,13 +83,13 @@ export default function PremiumExcellence() {
           <div className="inline-flex items-center justify-center mb-6">
             <div className="w-16 h-1 bg-[#ED1D2B] rounded-full"></div>
             <span className="mx-4 text-[#ED1D2B] text-sm font-semibold tracking-widest uppercase">
-              Why Us
+              Why Us?
             </span>
             <div className="w-16 h-1 bg-[#ED1D2B] rounded-full"></div>
           </div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Why Choose <span className="text-[#ED1D2B]">Wise-K9 Services</span> 
+            Why Choose <span className="text-[#ED1D2B]">Wise-K9 Services?</span> 
           </h2>
 
           <p className="text-md text-gray-600 max-w-3xl mx-auto leading-relaxed">

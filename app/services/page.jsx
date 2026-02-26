@@ -3,7 +3,7 @@ import ServiceExcellence from "../../components/services-components/main-service
 import Accreditation from "../../components/common-components/Accreditation";
 import AllServices from "../../components/services-components/main-service-components/AllServices";
 import SectorsWeCover from "../../components/common-components/Sectors";
-import WhyUsService from "../../components/services-components/main-service-components/WhyUsService";
+import WhyUsService from "../../components/services-components/main-service-components/WhyUs";
 import ServiceFAQ from "../../components/services-components/main-service-components/ServiceFAQ";
 import MapAndContact from "../../components/common-components/MapAndContact"
 export default function ServicesUs() {

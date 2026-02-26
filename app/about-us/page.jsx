@@ -3,7 +3,7 @@ import Accreditation from "../../components/common-components/Accreditation";
 import WhoWeAre from "../../components/about-components/WhoWeAre";
 import HowWeWork from "../../components/about-components/HowWeWork";
 import PremiumServicesSolution from "../../components/common-components/PremiumServicesSolution";
-import WhyChooseUs from "../../components/common-components/WhyChoose";
+import WhyChoose from "../../components/common-components/WhyChoose";
 import ClientSuccess from "../../components/common-components/ClientSuccess";
 import AboutFaqSection from "../../components/about-components/AboutFaqSection";
 import MapAndContact from "../../components/common-components/MapAndContact";
@@ -20,7 +20,7 @@ export default function AboutPage() {
         <Accreditation/>
         <WhoWeAre />
         <HowWeWork/>
-        <WhyChooseUs />
+        <WhyChoose />
         {/* <ClientSuccess/> */}
         <PremiumServicesSolution/>
         <OurCommitment/>

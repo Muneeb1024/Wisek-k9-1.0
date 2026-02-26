@@ -89,7 +89,7 @@ export default function PremiumExcellence() {
           </div>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Why Choose <span className="text-[#ED1D2B]">Wise-K9</span>
+            Why Choose <span className="text-[#ED1D2B]">Wise-K9?</span>
           </h2>
 
           <p className="text-md text-gray-600 max-w-3xl mx-auto leading-relaxed">
