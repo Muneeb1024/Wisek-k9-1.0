@@ -48,18 +48,18 @@ export default function MobilePatrolsHero() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            MOBILE <span className='text-[#ED1D2B]'>PATROLS</span>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+            Mobile <span className='text-[#ED1D2B]'>Patrols</span>
           </h1>
 
           {/* Subheading */}
-          <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
+          <p className="text-sm md:text-lg text-white max-w-3xl mx-auto leading-tight">
             Strategic Mobile Patrol Security with Immediate Response
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
-            <p className="text-white/90 text-base md:text-lg">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">
              At Wise-K9, we understand that every property faces different security challenges. Our mobile patrol services provide flexible, personalised protection to suit your specific requirements.</p>
           </div>
 

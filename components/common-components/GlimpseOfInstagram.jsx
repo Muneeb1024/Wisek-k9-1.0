@@ -118,12 +118,16 @@ export default function PremiumServicesSolution() {
             Glimpses <span className="text-[#ED1D2B]">Of Instagram</span>
           </h2>
 
+{/* <!-- Elfsight Instagram Feed | Untitled Instagram Feed --> */}
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-e8561a0f-48d8-42d5-9c09-80807f8c1cfe" data-elfsight-app-lazy></div>
+
           {/* <!-- Elfsight Instagram Feed | Untitled Instagram Feed --> */}
-          <script src="https://elfsightcdn.com/platform.js" async></script>
+          {/* <script src="https://elfsightcdn.com/platform.js" async></script>
           <div
             className="elfsight-app-005641b6-60b6-4238-b19e-dd199e558624"
             data-elfsight-app-lazy
-          ></div>
+          ></div> */}
         </motion.div>
       </div>
 

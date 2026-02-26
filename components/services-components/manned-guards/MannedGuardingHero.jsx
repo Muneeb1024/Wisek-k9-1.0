@@ -55,18 +55,18 @@ export default function MannedGuardingHero() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
             Manned <span className="text-[#ED1D2B]">Guarding</span>
           </h1>
 
           {/* Subheading */}
-          <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
+          <p className="text-sm md:text-lg text-white max-w-3xl mx-auto leading-tight">
             Professional Security Guards Across the UK
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
-            <p className="text-white/90 text-base md:text-lg">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">
               Need reliable on-site protection? Our guards maintain constant vigilance through regular perimeter checks, access control management, and immediate incident response, delivering a professional security presence.
             </p>
           </div>

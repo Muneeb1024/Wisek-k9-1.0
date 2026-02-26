@@ -55,17 +55,17 @@ export default function TemporaryStaffHero() {
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            TEMPORARY <span className="text-[#ED1D2B]"> STAFF SUPPORT</span>
+            Temporary <span className="text-[#ED1D2B]"> Staff Support</span>
           </h1>
 
           {/* Subheading */}
-          <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
+          <p className="text-sm md:text-lg text-white max-w-3xl mx-auto leading-tight">
             Trusted Temporary Security Solutions for Any Operational Demand
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
-            <p className="text-white/90 text-base md:text-lg">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">
               Flexible Staffing Solutions for Short and Medium-Term Contracts,
               Including Door Security, In-Store Support, and Help Desk
               Officers.{" "}

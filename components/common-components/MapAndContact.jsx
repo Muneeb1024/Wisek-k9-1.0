@@ -146,8 +146,10 @@ export default function MapAndContact() {
 
             {/* Embedded Google Map */}
             <div className="relative w-full h-[360px]">
+{/* <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5454.999245861995!2d-0.747407!3d51.316387!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22599750db13bfeb%3A0x78773208ca71e601!2sWise-K9%20LTD!5e1!3m2!1sen!2sus!4v1772107886450!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> */}
+
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2493.7137778912243!2d-0.7499815!3d51.31639!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22599750db13bfeb%3A0x78773208ca71e601!2sWise-K9%20LTD!5e0!3m2!1sen!2s!4v1771852926803!5m2!1sen!2s"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5454.999245861995!2d-0.747407!3d51.316387!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22599750db13bfeb%3A0x78773208ca71e601!2sWise-K9%20LTD!5e1!3m2!1sen!2sus!4v1772107886450!5m2!1sen!2sus"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}

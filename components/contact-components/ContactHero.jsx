@@ -57,14 +57,14 @@ export default function ContactHero() {
 
           {/* Subheading */}
           <p
-            className="text-xs md:text-lg text-white max-w-3xl mx-auto leading-relaxed"
+            className="text-sm md:text-lg text-white max-w-3xl mx-auto leading-tight"
           >
             Speak to Wise-K9 for Security Services You Can Trust
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto px-2">
-            <p className="text-white/90 text-xs sm:text-sm md:text-base">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">
               Have questions about our security services? Contact our team for a free consultation. We're available 24/7 to discuss your security requirements.
             </p>
           </div>

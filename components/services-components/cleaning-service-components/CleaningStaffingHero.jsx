@@ -48,18 +48,18 @@ export default function CleaningStaffingHero() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            CLEANING & <span className='text-[#ED1D2B]'>STAFFING</span>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+            Cleaning & <span className='text-[#ED1D2B]'>Staffing</span>
           </h1>
 
           {/* Subheading */}
-          <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
+          <p className="text-sm md:text-lg text-white max-w-3xl mx-auto leading-tight">
             Cleaning and Staffing Solutions for Offices, Sites, and Properties
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
-            <p className="text-white/90 text-base md:text-lg">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">
               We offer comprehensive, fully managed cleaning services for corporate offices, industrial premises, and residential properties throughout the UK. Our cleaning staff is deployed on a structured schedule, ensuring every site is maintained to a consistently high standard.</p>
           </div>
 

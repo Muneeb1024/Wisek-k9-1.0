@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { FaArrowRight } from "react-icons/fa6";
 import {
   FaFacebookF,
   FaInstagram,
@@ -11,8 +12,9 @@ import {
   FaWhatsapp,
   FaEnvelope,
   FaMapMarkerAlt,
-  FaArrowRight,
+  // FaArrowRight,
   FaArrowUp,
+  // FaArrowRightLong,
 } from "react-icons/fa";
 
 export default function Footer() {
@@ -52,7 +54,7 @@ export default function Footer() {
                 src="/logos/wise-k9-logo1.gif"
                 width={160}
                 height={50}
-                alt="Wise-K9 Logo"
+                alt="Wise-K9 Security Services | Certified SIA Security Licence Guards"
               />
             </Link>
 
@@ -242,7 +244,7 @@ export default function Footer() {
                 <li className="text-gray-300 text-base"><Link href={"/services/canine-security"}>Canine Security</Link></li>
                 <li className="text-gray-300 text-base"><Link href={"/services/manned-guards"}>Manned Guarding</Link></li>
                 <li className="text-gray-300 text-base"><Link href={"/services/construction-security"}>Construction Security</Link></li>
-                <li className="text-gray-300 text-base"><Link href={"/services"}>Services</Link></li>
+                <li className="text-gray-300 text-base"><Link className="flex items-center gap-2" href={"/services"}><FaArrowRight/> <span>Services</span></Link></li>
                 
 
                 <Link href={"/construction-security"}>

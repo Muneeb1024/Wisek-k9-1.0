@@ -48,19 +48,19 @@ export default function EventSecurityHero() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
              
             Event <span className='text-[#ED1D2B]'>Security</span>
           </h1>
 
           {/* Subheading */}
-          <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
+          <p className="text-sm md:text-lg text-white max-w-3xl mx-auto leading-tight">
             Trained Event Security Officers Deployed Across the UK
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
-            <p className="text-white/90 text-base md:text-lg">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">
               Organising an event and need security? Let's talk. Our professional team will listen to your requirements, visit your venue, and provide a clear, personalised security plan. Contact us for a free site assessment.</p>
           </div>
 

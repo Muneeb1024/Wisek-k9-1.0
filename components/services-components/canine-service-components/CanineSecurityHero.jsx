@@ -49,18 +49,18 @@ export default function CanineSecurityHero() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-            CANINE <span className='text-[#ED1D2B]'>SECURITY</span>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+            Canine <span className='text-[#ED1D2B]'>Security</span>
           </h1>
 
           {/* Subheading */}
-          <p className="text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed">
+          <p className="text-sm md:text-lg text-white max-w-3xl mx-auto leading-tight">
             UK-Trusted K9 Security 
           </p>
 
           {/* Description */}
           <div className="max-w-4xl mx-auto">
-            <p className="text-white/90 text-base md:text-lg">
+            <p className="text-white/90 text-xs sm:text-sm md:text-base lg:text-lg">
               Need immediate, visible security? Our rapid-deployment K9 units provide a commanding presence that ensures complete site protection and rapid response to any activity.</p>
           </div>
 

@@ -258,7 +258,7 @@ export default function NewHeader() {
                     src="/logos/wise-k9-logo1.gif"
                     width={200}
                     height={60}
-                    alt="Wise-K9 Logo"
+                    alt="Wise-k9 Security Services | Certified Security Licence Gaurds"
                     className="object-contain max-w-full max-h-full"
                     priority
                   />
@@ -274,7 +274,7 @@ export default function NewHeader() {
                     src="/logos/wise-k9-logo1.gif"
                     width={200}
                     height={60}
-                    alt="Wise-K9 Logo"
+                    alt="Wise-k9 Security Services | Certified Security Licence Gaurds"
                     className="object-contain max-w-full max-h-full"
                     priority
                   />
@@ -670,7 +670,7 @@ export default function NewHeader() {
                   src="/logos/wise-k9-logo1.gif"
                   width={180}
                   height={70}
-                  alt="Logo"
+                  alt="Wise-k9 Security Services | Certified Security Licence Gaurds"
                   className="object-contain h-full w-full"
                 />
               </Link>
@@ -716,6 +716,7 @@ export default function NewHeader() {
                 }`}
               >
                 <div className="flex items-center space-x-4">
+
                   <FaConciergeBell
                     className={`text-2xl ${
                       pathname === "/services" ||
@@ -724,7 +725,7 @@ export default function NewHeader() {
                         : ""
                     }`}
                   />
-                  <span>Services</span>
+                  <Link href={"/services"}><span>Services</span></Link>
                 </div>
                 <FaChevronDown
                   className={`text-xl transition-transform ${openServices ? "rotate-180" : ""}`}
