@@ -191,7 +191,7 @@ export default function ContactFormSection() {
                     <h4 className="font-semibold text-gray-900">Office</h4>
 
                     <p className="text-gray-600 mt-1">
-                      <Link href={"/https://maps.app.goo.gl/1dhhJaGCeXdzbi1m7"}>
+                      <Link href={"https://maps.app.goo.gl/1dhhJaGCeXdzbi1m7"}>
                         Regional Office -{">"} 1 Macdowall Street, Paisley PA3
                         2NB, Scotland
                       </Link>
