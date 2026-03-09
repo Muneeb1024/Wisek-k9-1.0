@@ -441,7 +441,7 @@ export default function NewHeader() {
                 </div> */}
 
                 {/* Regions Dropdown */}
-                {/* <div className="relative group">
+                <div className="relative group">
                   <Link href={"/regions"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
@@ -501,10 +501,10 @@ export default function NewHeader() {
                       })}
                     </div>
                   </div>
-                </div> */}
+                </div>
 
                 {/* Cities Dropdown */}
-                {/* <div className="relative group">
+                <div className="relative group">
                   <Link href={"/cities"}>
                     <button
                       className={`flex flex-col items-center px-4 py-2 text-sm font-bold transition-colors ${
@@ -565,7 +565,7 @@ export default function NewHeader() {
                       })}
                     </div>
                   </div>
-                </div> */}
+                </div>
 
                 {/* More Dropdown */}
                 <div className="relative group">
@@ -716,7 +716,6 @@ export default function NewHeader() {
                 }`}
               >
                 <div className="flex items-center space-x-4">
-
                   <FaConciergeBell
                     className={`text-2xl ${
                       pathname === "/services" ||
@@ -725,7 +724,9 @@ export default function NewHeader() {
                         : ""
                     }`}
                   />
-                  <Link href={"/services"}><span>Services</span></Link>
+                  <Link href={"/services"}>
+                    <span>Services</span>
+                  </Link>
                 </div>
                 <FaChevronDown
                   className={`text-xl transition-transform ${openServices ? "rotate-180" : ""}`}
